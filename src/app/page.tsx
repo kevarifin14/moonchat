@@ -1,65 +1,169 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+import { useChat } from "@ai-sdk/react";
+import {
+  Conversation,
+  ConversationContent,
+  ConversationScrollButton,
+} from "@/components/ai-elements/conversation";
+import {
+  Message,
+  MessageContent,
+  MessageResponse,
+} from "@/components/ai-elements/message";
+import {
+  PromptInputProvider,
+  PromptInput,
+  PromptInputTextarea,
+  PromptInputSubmit,
+} from "@/components/ai-elements/prompt-input";
+import { Suggestions, Suggestion } from "@/components/ai-elements/suggestion";
+import {
+  Tool,
+  ToolHeader,
+  ToolContent,
+  ToolOutput,
+} from "@/components/ai-elements/tool";
+
+const SUGGESTIONS = [
+  "What are my wallet balances?",
+  "Show me trending tokens on Solana",
+  "What prediction markets are hot?",
+  "List my wallets",
+  "What stores accept crypto?",
+  "Check my virtual account status",
+];
+
+export default function Chat() {
+  const chat = useChat({ chatOptions: { maxSteps: 10 } } as any);
+  const { messages, status } = chat;
+  const isLoading = status === "streaming" || status === "submitted";
+  const isEmpty = messages.length === 0;
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+    <div className="flex h-screen flex-col bg-background">
+      {/* Header */}
+      <div className="border-b px-6 py-3">
+        <div className="mx-auto flex max-w-3xl items-center gap-3">
+          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-bold">
+            M
+          </div>
+          <div>
+            <h1 className="text-sm font-semibold">MoonChat</h1>
+            <p className="text-xs text-muted-foreground">
+              Chat with your crypto — powered by MoonPay CLI
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* Conversation */}
+      <Conversation className="flex-1">
+        <ConversationContent className="mx-auto max-w-3xl px-6 py-6">
+          {isEmpty ? (
+            <div className="flex flex-col items-center justify-center pt-20">
+              <div className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-2xl font-bold text-primary mb-6">
+                M
+              </div>
+              <h2 className="text-xl font-semibold mb-2">
+                What can I help you with?
+              </h2>
+              <p className="text-sm text-muted-foreground mb-8 text-center max-w-md">
+                I can check balances, swap tokens, bridge across chains, explore
+                prediction markets, shop with crypto, and manage fiat ramps.
+              </p>
+              <Suggestions className="justify-center flex-wrap">
+                {SUGGESTIONS.map((s) => (
+                  <Suggestion
+                    key={s}
+                    suggestion={s}
+                    onClick={() =>
+                      chat.sendMessage({ text: s })
+                    }
+                  >
+                    {s}
+                  </Suggestion>
+                ))}
+              </Suggestions>
+            </div>
+          ) : (
+            <div className="space-y-6">
+              {messages.map((m) => (
+                <Message key={m.id} from={m.role}>
+                  <MessageContent>
+                    {m.parts?.map((part, i) => {
+                      if (part.type.startsWith("tool-")) {
+                        const p = part as any;
+                        const toolName = p.toolName || p.toolCallId || "tool";
+                        const state = p.state;
+                        return (
+                          <Tool key={`tool-${i}`}>
+                            <ToolHeader
+                              title={toolName.replace(/_/g, " ")}
+                              type={part.type as any}
+                              state={
+                                state === "output-available"
+                                  ? "output-available"
+                                  : state === "output-error"
+                                    ? "output-error"
+                                    : "input-available"
+                              }
+                            />
+                            {(state === "output-available" || p.output) && (
+                              <ToolContent>
+                                <ToolOutput
+                                  output={
+                                    typeof p.output === "string"
+                                      ? p.output
+                                      : JSON.stringify(p.output, null, 2)
+                                  }
+                                  errorText={p.errorText}
+                                />
+                              </ToolContent>
+                            )}
+                          </Tool>
+                        );
+                      }
+                      if (part.type === "text" && (part as any).text) {
+                        return (
+                          <MessageResponse key={`text-${i}`}>
+                            {(part as any).text}
+                          </MessageResponse>
+                        );
+                      }
+                      return null;
+                    })}
+                  </MessageContent>
+                </Message>
+              ))}
+            </div>
+          )}
+          <ConversationScrollButton />
+        </ConversationContent>
+      </Conversation>
+
+      {/* Prompt Input */}
+      <div className="border-t px-6 py-4">
+        <div className="mx-auto max-w-3xl">
+          <PromptInputProvider>
+            <PromptInput
+              onSubmit={(message) => {
+                chat.sendMessage({ text: message.text || "" });
+              }}
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+              <PromptInputTextarea
+                placeholder="Ask about your crypto..."
+                autoFocus
+              />
+              <PromptInputSubmit disabled={isLoading} />
+            </PromptInput>
+          </PromptInputProvider>
+          <p className="mt-2 text-center text-[10px] text-muted-foreground">
+            MoonChat uses MoonPay CLI locally. Swaps and transfers require
+            confirmation.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </div>
     </div>
   );
 }

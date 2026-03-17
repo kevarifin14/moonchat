@@ -1,0 +1,3 @@
+module.exports=[95002,a=>{"use strict";var b=a.i(225942),c=a.i(406188),d=a.i(653862),e=({code:a,language:e,raw:f,className:g,startLine:h,lineNumbers:i,...j})=>{let{shikiTheme:k}=(0,c.useContext)(b.A),l=(0,b.f)(),[m,n]=(0,c.useState)(f);return(0,c.useEffect)(()=>{if(!l)return void n(f);let b=l.highlight({code:a,language:e,themes:k},a=>{n(a)});b&&n(b)},[a,e,k,l,f]),(0,d.jsx)(b.c,{className:g,language:e,lineNumbers:i,result:m,startLine:h,...j})};a.s(["HighlightedCodeBlockBody",()=>e])}];
+
+//# sourceMappingURL=f13aa_streamdown_dist_highlighted-body-OFNGDK62_67ed21f8.js.map

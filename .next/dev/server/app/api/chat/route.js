@@ -1,0 +1,12 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/chat/route.js")
+R.c("server/chunks/f13aa_@vercel_oidc_dist_b3614917._.js")
+R.c("server/chunks/f13aa_next_dist_54532bb9._.js")
+R.c("server/chunks/f13aa_@opentelemetry_api_build_esm_19eca44c._.js")
+R.c("server/chunks/f13aa_zod_18b037bf._.js")
+R.c("server/chunks/f13aa_@ai-sdk_openai_dist_index_mjs_83473c99._.js")
+R.c("server/chunks/f13aa_ai_dist_index_mjs_fded695d._.js")
+R.c("server/chunks/f13aa_416e4ebd._.js")
+R.c("server/chunks/[root-of-the-server]__62d29d77._.js")
+R.c("server/chunks/953a0_hackathon_moonchat__next-internal_server_app_api_chat_route_actions_fbe5371b.js")
+R.m("[project]/workspace/hackathon/moonchat/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/workspace/hackathon/moonchat/src/app/api/chat/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/workspace/hackathon/moonchat/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/workspace/hackathon/moonchat/src/app/api/chat/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

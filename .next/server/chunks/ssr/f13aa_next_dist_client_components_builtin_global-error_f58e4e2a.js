@@ -1,0 +1,3 @@
+module.exports=[188536,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(657412);a.n(d("[project]/workspace/hackathon/moonchat/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},655025,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(657412);a.n(d("[project]/workspace/hackathon/moonchat/node_modules/next/dist/client/components/builtin/global-error.js"))},423571,a=>{"use strict";a.i(188536);var b=a.i(655025);a.n(b)}];
+
+//# sourceMappingURL=f13aa_next_dist_client_components_builtin_global-error_f58e4e2a.js.map

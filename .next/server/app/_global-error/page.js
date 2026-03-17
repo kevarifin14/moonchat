@@ -1,0 +1,11 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_global-error/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__8dc61308._.js")
+R.c("server/chunks/ssr/workspace_hackathon_moonchat_cac497a6._.js")
+R.c("server/chunks/ssr/f13aa_next_dist_7be63908._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__68780f87._.js")
+R.c("server/chunks/ssr/f13aa_18878955._.js")
+R.c("server/chunks/ssr/f13aa_274f1b20._.js")
+R.c("server/chunks/ssr/workspace_hackathon_moonchat_src_app_01a54300._.js")
+R.c("server/chunks/ssr/7b621_moonchat__next-internal_server_app__global-error_page_actions_23f163a3.js")
+R.m(923465)
+module.exports=R.m(923465).exports

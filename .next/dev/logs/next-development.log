@@ -1,0 +1,6 @@
+[00:00:00.667] Server  LOG     ✓ Ready in 533ms
+[00:00:01.639] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:03.222] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:34:51.521] Server  ERROR   AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+[01:35:28.542] Server  ERROR   AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+[01:35:32.287] Server  ERROR   AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.

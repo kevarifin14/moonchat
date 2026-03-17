@@ -1,0 +1,30 @@
+(globalThis.TURBOPACK_CHUNK_LISTS || (globalThis.TURBOPACK_CHUNK_LISTS = [])).push({
+    script: typeof document === "object" ? document.currentScript : undefined,
+    chunks: [
+  "static/chunks/f13aa_8856a9d2._.js",
+  "static/chunks/workspace_hackathon_moonchat_src_ed3246e1._.js",
+  "static/chunks/f13aa_zod-to-json-schema_dist_esm_9453c4fb._.js",
+  "static/chunks/f13aa_zod_v3_56f291f6._.js",
+  "static/chunks/f13aa_@base-ui_react_esm_utils_3cf41d8e._.js",
+  "static/chunks/f13aa_@base-ui_react_esm_floating-ui-react_34c23966._.js",
+  "static/chunks/f13aa_@base-ui_react_esm_menu_f73a8cd8._.js",
+  "static/chunks/f13aa_@base-ui_react_esm_select_986f301a._.js",
+  "static/chunks/f13aa_@base-ui_react_esm_scroll-area_20a40d6b._.js",
+  "static/chunks/f13aa_@base-ui_react_esm_29442543._.js",
+  "static/chunks/f13aa_tailwind-merge_dist_bundle-mjs_mjs_31f1bbd1._.js",
+  "static/chunks/f13aa_9db8b24e._.js",
+  "static/chunks/f13aa_f390d9e9._.js",
+  "static/chunks/f13aa_katex_dist_katex_mjs_6ec1b078._.js",
+  "static/chunks/f13aa_mermaid_dist_7ab5c5e9._.js",
+  "static/chunks/f13aa_lodash-es_7e87944b._.js",
+  "static/chunks/f13aa_parse5_dist_72af46fe._.js",
+  "static/chunks/f13aa_micromark-core-commonmark_dev_lib_588e95ad._.js",
+  "static/chunks/f13aa_streamdown_dist_938cd5cf._.js",
+  "static/chunks/f13aa_@ai-sdk_327c9cdf._.js",
+  "static/chunks/f13aa_@floating-ui_51b48522._.js",
+  "static/chunks/f13aa_@shikijs_260c7525._.js",
+  "static/chunks/f13aa_@radix-ui_a53f73d4._.js",
+  "static/chunks/f13aa_a6ac0454._.js"
+],
+    source: "dynamic"
+});

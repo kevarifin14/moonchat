@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,712483,e=>{"use strict";var a=e.i(672959);e.i(594144),e.s([],570216),e.i(570216),e.s(["RadarModule",()=>a.RadarModule,"createRadarServices",()=>a.createRadarServices],712483)}]);

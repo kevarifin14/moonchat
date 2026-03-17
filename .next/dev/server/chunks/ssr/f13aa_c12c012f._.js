@@ -1,0 +1,16970 @@
+module.exports = [
+"[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+;
+else {
+    if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+    ;
+    else {
+        if ("TURBOPACK compile-time truthy", 1) {
+            if ("TURBOPACK compile-time truthy", 1) {
+                module.exports = __turbopack_context__.r("[externals]/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js [external] (next/dist/compiled/next-server/app-page-turbo.runtime.dev.js, cjs)");
+            } else //TURBOPACK unreachable
+            ;
+        } else //TURBOPACK unreachable
+        ;
+    }
+} //# sourceMappingURL=module.compiled.js.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+module.exports = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].ReactJsxDevRuntime; //# sourceMappingURL=react-jsx-dev-runtime.js.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/index.parts.js [app-ssr] (ecmascript) <locals>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([]);
+;
+;
+;
+;
+;
+;
+;
+;
+;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+module.exports = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].React; //# sourceMappingURL=react.js.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useRefWithInit",
+    ()=>useRefWithInit
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+const UNINITIALIZED = {};
+function useRefWithInit(init, initArg) {
+    const ref = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](UNINITIALIZED);
+    if (ref.current === UNINITIALIZED) {
+        ref.current = init(initArg);
+    }
+    return ref;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/fastHooks.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "fastComponent",
+    ()=>fastComponent,
+    "fastComponentRef",
+    ()=>fastComponentRef,
+    "getInstance",
+    ()=>getInstance,
+    "register",
+    ()=>register,
+    "setInstance",
+    ()=>setInstance
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+;
+;
+const hooks = [];
+let currentInstance = undefined;
+function getInstance() {
+    return currentInstance;
+}
+function setInstance(instance) {
+    currentInstance = instance;
+}
+function register(hook) {
+    hooks.push(hook);
+}
+function fastComponent(fn) {
+    const FastComponent = (props, forwardedRef)=>{
+        const instance = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(createInstance).current;
+        let result;
+        try {
+            currentInstance = instance;
+            for (const hook of hooks){
+                hook.before(instance);
+            }
+            result = fn(props, forwardedRef);
+            for (const hook of hooks){
+                hook.after(instance);
+            }
+            instance.didInitialize = true;
+        } finally{
+            currentInstance = undefined;
+        }
+        return result;
+    };
+    FastComponent.displayName = fn.displayName || fn.name;
+    return FastComponent;
+}
+function fastComponentRef(fn) {
+    return /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](fastComponent(fn));
+}
+function createInstance() {
+    return {
+        didInitialize: false
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useOnFirstRender.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useOnFirstRender",
+    ()=>useOnFirstRender
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+function useOnFirstRender(fn) {
+    const ref = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](true);
+    if (ref.current) {
+        ref.current = false;
+        fn();
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useIsoLayoutEffect",
+    ()=>useIsoLayoutEffect
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+const noop = ()=>{};
+const useIsoLayoutEffect = typeof document !== 'undefined' ? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLayoutEffect"] : noop;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipRootContext",
+    ()=>TooltipRootContext,
+    "useTooltipRootContext",
+    ()=>useTooltipRootContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+const TooltipRootContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](undefined);
+if ("TURBOPACK compile-time truthy", 1) TooltipRootContext.displayName = "TooltipRootContext";
+function useTooltipRootContext(optional) {
+    const context = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](TooltipRootContext);
+    if (context === undefined && !optional) {
+        throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Base UI: TooltipRootContext is missing. Tooltip parts must be placed within <Tooltip.Root>.' : "TURBOPACK unreachable");
+    }
+    return context;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getComputedStyle",
+    ()=>getComputedStyle,
+    "getContainingBlock",
+    ()=>getContainingBlock,
+    "getDocumentElement",
+    ()=>getDocumentElement,
+    "getFrameElement",
+    ()=>getFrameElement,
+    "getNearestOverflowAncestor",
+    ()=>getNearestOverflowAncestor,
+    "getNodeName",
+    ()=>getNodeName,
+    "getNodeScroll",
+    ()=>getNodeScroll,
+    "getOverflowAncestors",
+    ()=>getOverflowAncestors,
+    "getParentNode",
+    ()=>getParentNode,
+    "getWindow",
+    ()=>getWindow,
+    "isContainingBlock",
+    ()=>isContainingBlock,
+    "isElement",
+    ()=>isElement,
+    "isHTMLElement",
+    ()=>isHTMLElement,
+    "isLastTraversableNode",
+    ()=>isLastTraversableNode,
+    "isNode",
+    ()=>isNode,
+    "isOverflowElement",
+    ()=>isOverflowElement,
+    "isShadowRoot",
+    ()=>isShadowRoot,
+    "isTableElement",
+    ()=>isTableElement,
+    "isTopLayer",
+    ()=>isTopLayer,
+    "isWebKit",
+    ()=>isWebKit
+]);
+function hasWindow() {
+    return ("TURBOPACK compile-time value", "undefined") !== 'undefined';
+}
+function getNodeName(node) {
+    if (isNode(node)) {
+        return (node.nodeName || '').toLowerCase();
+    }
+    // Mocked nodes in testing environments may not be instances of Node. By
+    // returning `#document` an infinite loop won't occur.
+    // https://github.com/floating-ui/floating-ui/issues/2317
+    return '#document';
+}
+function getWindow(node) {
+    var _node$ownerDocument;
+    return (node == null || (_node$ownerDocument = node.ownerDocument) == null ? void 0 : _node$ownerDocument.defaultView) || window;
+}
+function getDocumentElement(node) {
+    var _ref;
+    return (_ref = (isNode(node) ? node.ownerDocument : node.document) || window.document) == null ? void 0 : _ref.documentElement;
+}
+function isNode(value) {
+    if (!hasWindow()) {
+        return false;
+    }
+    //TURBOPACK unreachable
+    ;
+}
+function isElement(value) {
+    if (!hasWindow()) {
+        return false;
+    }
+    //TURBOPACK unreachable
+    ;
+}
+function isHTMLElement(value) {
+    if (!hasWindow()) {
+        return false;
+    }
+    //TURBOPACK unreachable
+    ;
+}
+function isShadowRoot(value) {
+    if (!hasWindow() || typeof ShadowRoot === 'undefined') {
+        return false;
+    }
+    //TURBOPACK unreachable
+    ;
+}
+function isOverflowElement(element) {
+    const { overflow, overflowX, overflowY, display } = getComputedStyle(element);
+    return /auto|scroll|overlay|hidden|clip/.test(overflow + overflowY + overflowX) && display !== 'inline' && display !== 'contents';
+}
+function isTableElement(element) {
+    return /^(table|td|th)$/.test(getNodeName(element));
+}
+function isTopLayer(element) {
+    try {
+        if (element.matches(':popover-open')) {
+            return true;
+        }
+    } catch (_e) {
+    // no-op
+    }
+    try {
+        return element.matches(':modal');
+    } catch (_e) {
+        return false;
+    }
+}
+const willChangeRe = /transform|translate|scale|rotate|perspective|filter/;
+const containRe = /paint|layout|strict|content/;
+const isNotNone = (value)=>!!value && value !== 'none';
+let isWebKitValue;
+function isContainingBlock(elementOrCss) {
+    const css = isElement(elementOrCss) ? getComputedStyle(elementOrCss) : elementOrCss;
+    // https://developer.mozilla.org/en-US/docs/Web/CSS/Containing_block#identifying_the_containing_block
+    // https://drafts.csswg.org/css-transforms-2/#individual-transforms
+    return isNotNone(css.transform) || isNotNone(css.translate) || isNotNone(css.scale) || isNotNone(css.rotate) || isNotNone(css.perspective) || !isWebKit() && (isNotNone(css.backdropFilter) || isNotNone(css.filter)) || willChangeRe.test(css.willChange || '') || containRe.test(css.contain || '');
+}
+function getContainingBlock(element) {
+    let currentNode = getParentNode(element);
+    while(isHTMLElement(currentNode) && !isLastTraversableNode(currentNode)){
+        if (isContainingBlock(currentNode)) {
+            return currentNode;
+        } else if (isTopLayer(currentNode)) {
+            return null;
+        }
+        currentNode = getParentNode(currentNode);
+    }
+    return null;
+}
+function isWebKit() {
+    if (isWebKitValue == null) {
+        isWebKitValue = typeof CSS !== 'undefined' && CSS.supports && CSS.supports('-webkit-backdrop-filter', 'none');
+    }
+    return isWebKitValue;
+}
+function isLastTraversableNode(node) {
+    return /^(html|body|#document)$/.test(getNodeName(node));
+}
+function getComputedStyle(element) {
+    return getWindow(element).getComputedStyle(element);
+}
+function getNodeScroll(element) {
+    if (isElement(element)) {
+        return {
+            scrollLeft: element.scrollLeft,
+            scrollTop: element.scrollTop
+        };
+    }
+    return {
+        scrollLeft: element.scrollX,
+        scrollTop: element.scrollY
+    };
+}
+function getParentNode(node) {
+    if (getNodeName(node) === 'html') {
+        return node;
+    }
+    const result = // Step into the shadow DOM of the parent of a slotted node.
+    node.assignedSlot || // DOM Element detected.
+    node.parentNode || // ShadowRoot detected.
+    isShadowRoot(node) && node.host || // Fallback.
+    getDocumentElement(node);
+    return isShadowRoot(result) ? result.host : result;
+}
+function getNearestOverflowAncestor(node) {
+    const parentNode = getParentNode(node);
+    if (isLastTraversableNode(parentNode)) {
+        return node.ownerDocument ? node.ownerDocument.body : node.body;
+    }
+    if (isHTMLElement(parentNode) && isOverflowElement(parentNode)) {
+        return parentNode;
+    }
+    return getNearestOverflowAncestor(parentNode);
+}
+function getOverflowAncestors(node, list, traverseIframes) {
+    var _node$ownerDocument2;
+    if (list === void 0) {
+        list = [];
+    }
+    if (traverseIframes === void 0) {
+        traverseIframes = true;
+    }
+    const scrollableAncestor = getNearestOverflowAncestor(node);
+    const isBody = scrollableAncestor === ((_node$ownerDocument2 = node.ownerDocument) == null ? void 0 : _node$ownerDocument2.body);
+    const win = getWindow(scrollableAncestor);
+    if (isBody) {
+        const frameElement = getFrameElement(win);
+        return list.concat(win, win.visualViewport || [], isOverflowElement(scrollableAncestor) ? scrollableAncestor : [], frameElement && traverseIframes ? getOverflowAncestors(frameElement) : []);
+    } else {
+        return list.concat(scrollableAncestor, getOverflowAncestors(scrollableAncestor, [], traverseIframes));
+    }
+}
+function getFrameElement(win) {
+    return win.parent && Object.getPrototypeOf(win.parent) ? win.frameElement : null;
+}
+;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useStableCallback",
+    ()=>useStableCallback
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+// https://github.com/mui/material-ui/issues/41190#issuecomment-2040873379
+const useInsertionEffect = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__[`useInsertionEffect${Math.random().toFixed(1)}`.slice(0, -3)];
+const useSafeInsertionEffect = // React 17 doesn't have useInsertionEffect.
+useInsertionEffect && // Preact replaces useInsertionEffect with useLayoutEffect and fires too late.
+useInsertionEffect !== __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__.useLayoutEffect ? useInsertionEffect : (fn)=>fn();
+function useStableCallback(callback) {
+    const stable = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(createStableCallback).current;
+    stable.next = callback;
+    useSafeInsertionEffect(stable.effect);
+    return stable.trampoline;
+}
+function createStableCallback() {
+    const stable = {
+        next: undefined,
+        callback: assertNotCalled,
+        trampoline: (...args)=>stable.callback?.(...args),
+        effect: ()=>{
+            stable.callback = stable.next;
+        }
+    };
+    return stable;
+}
+function assertNotCalled() {
+    if ("TURBOPACK compile-time truthy", 1) {
+        throw /* minify-error-disabled */ new Error('Base UI: Cannot call an event handler while rendering.');
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/detectBrowser.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "isAndroid",
+    ()=>isAndroid,
+    "isEdge",
+    ()=>isEdge,
+    "isFirefox",
+    ()=>isFirefox,
+    "isIOS",
+    ()=>isIOS,
+    "isJSDOM",
+    ()=>isJSDOM,
+    "isMac",
+    ()=>isMac,
+    "isSafari",
+    ()=>isSafari,
+    "isWebKit",
+    ()=>isWebKit
+]);
+const hasNavigator = typeof navigator !== 'undefined';
+const nav = getNavigatorData();
+const platform = getPlatform();
+const userAgent = getUserAgent();
+const isWebKit = typeof CSS === 'undefined' || !CSS.supports ? false : CSS.supports('-webkit-backdrop-filter:none');
+const isIOS = // iPads can claim to be MacIntel
+nav.platform === 'MacIntel' && nav.maxTouchPoints > 1 ? true : /iP(hone|ad|od)|iOS/.test(nav.platform);
+const isFirefox = hasNavigator && /firefox/i.test(userAgent);
+const isSafari = hasNavigator && /apple/i.test(navigator.vendor);
+const isEdge = hasNavigator && /Edg/i.test(userAgent);
+const isAndroid = hasNavigator && /android/i.test(platform) || /android/i.test(userAgent);
+const isMac = hasNavigator && platform.toLowerCase().startsWith('mac') && !navigator.maxTouchPoints;
+const isJSDOM = userAgent.includes('jsdom/');
+// Avoid Chrome DevTools blue warning.
+function getNavigatorData() {
+    if (!hasNavigator) {
+        return {
+            platform: '',
+            maxTouchPoints: -1
+        };
+    }
+    const uaData = navigator.userAgentData;
+    if (uaData?.platform) {
+        return {
+            platform: uaData.platform,
+            maxTouchPoints: navigator.maxTouchPoints
+        };
+    }
+    return {
+        platform: navigator.platform ?? '',
+        maxTouchPoints: navigator.maxTouchPoints ?? -1
+    };
+}
+function getUserAgent() {
+    if (!hasNavigator) {
+        return '';
+    }
+    const uaData = navigator.userAgentData;
+    if (uaData && Array.isArray(uaData.brands)) {
+        return uaData.brands.map(({ brand, version })=>`${brand}/${version}`).join(' ');
+    }
+    return navigator.userAgent;
+}
+function getPlatform() {
+    if (!hasNavigator) {
+        return '';
+    }
+    const uaData = navigator.userAgentData;
+    if (uaData?.platform) {
+        return uaData.platform;
+    }
+    return navigator.platform ?? '';
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/constants.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ACTIVE_KEY",
+    ()=>ACTIVE_KEY,
+    "ARROW_DOWN",
+    ()=>ARROW_DOWN,
+    "ARROW_LEFT",
+    ()=>ARROW_LEFT,
+    "ARROW_RIGHT",
+    ()=>ARROW_RIGHT,
+    "ARROW_UP",
+    ()=>ARROW_UP,
+    "FOCUSABLE_ATTRIBUTE",
+    ()=>FOCUSABLE_ATTRIBUTE,
+    "SELECTED_KEY",
+    ()=>SELECTED_KEY,
+    "TYPEABLE_SELECTOR",
+    ()=>TYPEABLE_SELECTOR
+]);
+const FOCUSABLE_ATTRIBUTE = 'data-base-ui-focusable';
+const ACTIVE_KEY = 'active';
+const SELECTED_KEY = 'selected';
+const TYPEABLE_SELECTOR = "input:not([type='hidden']):not([disabled])," + "[contenteditable]:not([contenteditable='false']),textarea:not([disabled])";
+const ARROW_LEFT = 'ArrowLeft';
+const ARROW_RIGHT = 'ArrowRight';
+const ARROW_UP = 'ArrowUp';
+const ARROW_DOWN = 'ArrowDown';
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "activeElement",
+    ()=>activeElement,
+    "contains",
+    ()=>contains,
+    "getFloatingFocusElement",
+    ()=>getFloatingFocusElement,
+    "getTarget",
+    ()=>getTarget,
+    "isEventTargetWithin",
+    ()=>isEventTargetWithin,
+    "isRootElement",
+    ()=>isRootElement,
+    "isTargetInsideEnabledTrigger",
+    ()=>isTargetInsideEnabledTrigger,
+    "isTypeableCombobox",
+    ()=>isTypeableCombobox,
+    "isTypeableElement",
+    ()=>isTypeableElement,
+    "matchesFocusVisible",
+    ()=>matchesFocusVisible
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/detectBrowser.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/constants.js [app-ssr] (ecmascript)");
+;
+;
+;
+function activeElement(doc) {
+    let element = doc.activeElement;
+    while(element?.shadowRoot?.activeElement != null){
+        element = element.shadowRoot.activeElement;
+    }
+    return element;
+}
+function contains(parent, child) {
+    if (!parent || !child) {
+        return false;
+    }
+    const rootNode = child.getRootNode?.();
+    // First, attempt with faster native method
+    if (parent.contains(child)) {
+        return true;
+    }
+    // then fallback to custom implementation with Shadow DOM support
+    if (rootNode && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isShadowRoot"])(rootNode)) {
+        let next = child;
+        while(next){
+            if (parent === next) {
+                return true;
+            }
+            next = next.parentNode || next.host;
+        }
+    }
+    // Give up, the result is false
+    return false;
+}
+function isTargetInsideEnabledTrigger(target, triggerElements) {
+    if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(target)) {
+        return false;
+    }
+    const targetElement = target;
+    if (triggerElements.hasElement(targetElement)) {
+        return !targetElement.hasAttribute('data-trigger-disabled');
+    }
+    for (const [, trigger] of triggerElements.entries()){
+        if (contains(trigger, targetElement)) {
+            return !trigger.hasAttribute('data-trigger-disabled');
+        }
+    }
+    return false;
+}
+function getTarget(event) {
+    if ('composedPath' in event) {
+        return event.composedPath()[0];
+    }
+    // TS thinks `event` is of type never as it assumes all browsers support
+    // `composedPath()`, but browsers without shadow DOM don't.
+    return event.target;
+}
+function isEventTargetWithin(event, node) {
+    if (node == null) {
+        return false;
+    }
+    if ('composedPath' in event) {
+        return event.composedPath().includes(node);
+    }
+    // TS thinks `event` is of type never as it assumes all browsers support composedPath, but browsers without shadow dom don't
+    const eventAgain = event;
+    return eventAgain.target != null && node.contains(eventAgain.target);
+}
+function isRootElement(element) {
+    return element.matches('html,body');
+}
+function isTypeableElement(element) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(element) && element.matches(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TYPEABLE_SELECTOR"]);
+}
+function isTypeableCombobox(element) {
+    if (!element) {
+        return false;
+    }
+    return element.getAttribute('role') === 'combobox' && isTypeableElement(element);
+}
+function matchesFocusVisible(element) {
+    // We don't want to block focus from working with `visibleOnly`
+    // (JSDOM doesn't match `:focus-visible` when the element has `:focus`)
+    if (!element || __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isJSDOM"]) {
+        return true;
+    }
+    try {
+        return element.matches(':focus-visible');
+    } catch (_e) {
+        return true;
+    }
+}
+function getFloatingFocusElement(floatingElement) {
+    if (!floatingElement) {
+        return null;
+    }
+    // Try to find the element that has `{...getFloatingProps()}` spread on it.
+    // This indicates the floating element is acting as a positioning wrapper, and
+    // so focus should be managed on the child element with the event handlers and
+    // aria props.
+    return floatingElement.hasAttribute(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FOCUSABLE_ATTRIBUTE"]) ? floatingElement : floatingElement.querySelector(`[${__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FOCUSABLE_ATTRIBUTE"]}]`) || floatingElement;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/event.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "isClickLikeEvent",
+    ()=>isClickLikeEvent,
+    "isMouseLikePointerType",
+    ()=>isMouseLikePointerType,
+    "isReactEvent",
+    ()=>isReactEvent,
+    "isVirtualClick",
+    ()=>isVirtualClick,
+    "isVirtualPointerEvent",
+    ()=>isVirtualPointerEvent,
+    "stopEvent",
+    ()=>stopEvent
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/detectBrowser.js [app-ssr] (ecmascript)");
+;
+function stopEvent(event) {
+    event.preventDefault();
+    event.stopPropagation();
+}
+function isReactEvent(event) {
+    return 'nativeEvent' in event;
+}
+function isVirtualClick(event) {
+    if (event.pointerType === '' && event.isTrusted) {
+        return true;
+    }
+    if (__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isAndroid"] && event.pointerType) {
+        return event.type === 'click' && event.buttons === 1;
+    }
+    return event.detail === 0 && !event.pointerType;
+}
+function isVirtualPointerEvent(event) {
+    if (__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isJSDOM"]) {
+        return false;
+    }
+    return !__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isAndroid"] && event.width === 0 && event.height === 0 || __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isAndroid"] && event.width === 1 && event.height === 1 && event.pressure === 0 && event.detail === 0 && event.pointerType === 'mouse' || // iOS VoiceOver returns 0.333• for width/height.
+    event.width < 1 && event.height < 1 && event.pressure === 0 && event.detail === 0 && event.pointerType === 'touch';
+}
+function isMouseLikePointerType(pointerType, strict) {
+    // On some Linux machines with Chromium, mouse inputs return a `pointerType`
+    // of "pen": https://github.com/floating-ui/floating-ui/issues/2015
+    const values = [
+        'mouse',
+        'pen'
+    ];
+    if (!strict) {
+        values.push('', undefined);
+    }
+    return values.includes(pointerType);
+}
+function isClickLikeEvent(event) {
+    const type = event.type;
+    return type === 'click' || type === 'mousedown' || type === 'keydown' || type === 'keyup';
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useClientPoint.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useClientPoint",
+    ()=>useClientPoint
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/event.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+function createVirtualElement(domElement, data) {
+    let offsetX = null;
+    let offsetY = null;
+    let isAutoUpdateEvent = false;
+    return {
+        contextElement: domElement || undefined,
+        getBoundingClientRect () {
+            const domRect = domElement?.getBoundingClientRect() || {
+                width: 0,
+                height: 0,
+                x: 0,
+                y: 0
+            };
+            const isXAxis = data.axis === 'x' || data.axis === 'both';
+            const isYAxis = data.axis === 'y' || data.axis === 'both';
+            const canTrackCursorOnAutoUpdate = [
+                'mouseenter',
+                'mousemove'
+            ].includes(data.dataRef.current.openEvent?.type || '') && data.pointerType !== 'touch';
+            let width = domRect.width;
+            let height = domRect.height;
+            let x = domRect.x;
+            let y = domRect.y;
+            if (offsetX == null && data.x && isXAxis) {
+                offsetX = domRect.x - data.x;
+            }
+            if (offsetY == null && data.y && isYAxis) {
+                offsetY = domRect.y - data.y;
+            }
+            x -= offsetX || 0;
+            y -= offsetY || 0;
+            width = 0;
+            height = 0;
+            if (!isAutoUpdateEvent || canTrackCursorOnAutoUpdate) {
+                width = data.axis === 'y' ? domRect.width : 0;
+                height = data.axis === 'x' ? domRect.height : 0;
+                x = isXAxis && data.x != null ? data.x : x;
+                y = isYAxis && data.y != null ? data.y : y;
+            } else if (isAutoUpdateEvent && !canTrackCursorOnAutoUpdate) {
+                height = data.axis === 'x' ? domRect.height : height;
+                width = data.axis === 'y' ? domRect.width : width;
+            }
+            isAutoUpdateEvent = true;
+            return {
+                width,
+                height,
+                x,
+                y,
+                top: y,
+                right: x + width,
+                bottom: y + height,
+                left: x
+            };
+        }
+    };
+}
+function isMouseBasedEvent(event) {
+    return event != null && event.clientX != null;
+}
+function useClientPoint(context, props = {}) {
+    const store = 'rootStore' in context ? context.rootStore : context;
+    const open = store.useState('open');
+    const floating = store.useState('floatingElement');
+    const domReference = store.useState('domReferenceElement');
+    const dataRef = store.context.dataRef;
+    const { enabled = true, axis = 'both' } = props;
+    const initialRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    const cleanupListenerRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const [pointerType, setPointerType] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"]();
+    const [reactive, setReactive] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"]([]);
+    const setReference = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((newX, newY, referenceElement)=>{
+        if (initialRef.current) {
+            return;
+        }
+        // Prevent setting if the open event was not a mouse-like one
+        // (e.g. focus to open, then hover over the reference element).
+        // Only apply if the event exists.
+        if (dataRef.current.openEvent && !isMouseBasedEvent(dataRef.current.openEvent)) {
+            return;
+        }
+        store.set('positionReference', createVirtualElement(referenceElement ?? domReference, {
+            x: newX,
+            y: newY,
+            axis,
+            dataRef,
+            pointerType
+        }));
+    });
+    const handleReferenceEnterOrMove = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((event)=>{
+        if (!open) {
+            setReference(event.clientX, event.clientY, event.currentTarget);
+        } else if (!cleanupListenerRef.current) {
+            // If there's no cleanup, there's no listener, but we want to ensure
+            // we add the listener if the cursor landed on the floating element and
+            // then back on the reference (i.e. it's interactive).
+            setReactive([]);
+        }
+    });
+    // If the pointer is a mouse-like pointer, we want to continue following the
+    // mouse even if the floating element is transitioning out. On touch
+    // devices, this is undesirable because the floating element will move to
+    // the dismissal touch point.
+    const openCheck = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isMouseLikePointerType"])(pointerType) ? floating : open;
+    const addListener = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"](()=>{
+        if (!openCheck || !enabled) {
+            return undefined;
+        }
+        const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(floating);
+        function handleMouseMove(event) {
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(floating, target)) {
+                setReference(event.clientX, event.clientY);
+            } else {
+                win.removeEventListener('mousemove', handleMouseMove);
+                cleanupListenerRef.current = null;
+            }
+        }
+        if (!dataRef.current.openEvent || isMouseBasedEvent(dataRef.current.openEvent)) {
+            win.addEventListener('mousemove', handleMouseMove);
+            const cleanup = ()=>{
+                win.removeEventListener('mousemove', handleMouseMove);
+                cleanupListenerRef.current = null;
+            };
+            cleanupListenerRef.current = cleanup;
+            return cleanup;
+        }
+        store.set('positionReference', domReference);
+        return undefined;
+    }, [
+        openCheck,
+        enabled,
+        floating,
+        dataRef,
+        domReference,
+        store,
+        setReference
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        return addListener();
+    }, [
+        addListener,
+        reactive
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (enabled && !floating) {
+            initialRef.current = false;
+        }
+    }, [
+        enabled,
+        floating
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!enabled && open) {
+            initialRef.current = true;
+        }
+    }, [
+        enabled,
+        open
+    ]);
+    const reference = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>{
+        function setPointerTypeRef(event) {
+            setPointerType(event.pointerType);
+        }
+        return {
+            onPointerDown: setPointerTypeRef,
+            onPointerEnter: setPointerTypeRef,
+            onMouseMove: handleReferenceEnterOrMove,
+            onMouseEnter: handleReferenceEnterOrMove
+        };
+    }, [
+        handleReferenceEnterOrMove
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>enabled ? {
+            reference,
+            trigger: reference
+        } : {}, [
+        enabled,
+        reference
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useOnMount.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useOnMount",
+    ()=>useOnMount
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+const EMPTY = [];
+function useOnMount(fn) {
+    // TODO: uncomment once we enable eslint-plugin-react-compiler // eslint-disable-next-line react-compiler/react-compiler -- no need to put `fn` in the dependency array
+    /* eslint-disable react-hooks/exhaustive-deps */ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](fn, EMPTY);
+/* eslint-enable react-hooks/exhaustive-deps */ }
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Timeout",
+    ()=>Timeout,
+    "useTimeout",
+    ()=>useTimeout
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnMount$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useOnMount.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+const EMPTY = 0;
+class Timeout {
+    static create() {
+        return new Timeout();
+    }
+    currentId = EMPTY;
+    /**
+   * Executes `fn` after `delay`, clearing any previously scheduled call.
+   */ start(delay, fn) {
+        this.clear();
+        this.currentId = setTimeout(()=>{
+            this.currentId = EMPTY;
+            fn();
+        }, delay); /* Node.js types are enabled in development */ 
+    }
+    isStarted() {
+        return this.currentId !== EMPTY;
+    }
+    clear = ()=>{
+        if (this.currentId !== EMPTY) {
+            clearTimeout(this.currentId);
+            this.currentId = EMPTY;
+        }
+    };
+    disposeEffect = ()=>{
+        return this.clear;
+    };
+}
+function useTimeout() {
+    const timeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(Timeout.create).current;
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnMount$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOnMount"])(timeout.disposeEffect);
+    return timeout;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ownerDocument",
+    ()=>ownerDocument
+]);
+;
+function ownerDocument(node) {
+    return node?.ownerDocument || document;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/nodes.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/* eslint-disable @typescript-eslint/no-loop-func */ __turbopack_context__.s([
+    "getDeepestNode",
+    ()=>getDeepestNode,
+    "getNodeAncestors",
+    ()=>getNodeAncestors,
+    "getNodeChildren",
+    ()=>getNodeChildren
+]);
+function getNodeChildren(nodes, id, onlyOpenChildren = true) {
+    const directChildren = nodes.filter((node)=>node.parentId === id && (!onlyOpenChildren || node.context?.open));
+    return directChildren.flatMap((child)=>[
+            child,
+            ...getNodeChildren(nodes, child.id, onlyOpenChildren)
+        ]);
+}
+function getDeepestNode(nodes, id) {
+    let deepestNodeId;
+    let maxDepth = -1;
+    function findDeepest(nodeId, depth) {
+        if (depth > maxDepth) {
+            deepestNodeId = nodeId;
+            maxDepth = depth;
+        }
+        const children = getNodeChildren(nodes, nodeId);
+        children.forEach((child)=>{
+            findDeepest(child.id, depth + 1);
+        });
+    }
+    findDeepest(id, 0);
+    return nodes.find((node)=>node.id === deepestNodeId);
+}
+function getNodeAncestors(nodes, id) {
+    let allAncestors = [];
+    let currentParentId = nodes.find((node)=>node.id === id)?.parentId;
+    while(currentParentId){
+        const currentNode = nodes.find((node)=>node.id === currentParentId);
+        currentParentId = currentNode?.parentId;
+        if (currentNode) {
+            allAncestors = allAncestors.concat(currentNode);
+        }
+    }
+    return allAncestors;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/safeReact.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "SafeReact",
+    ()=>SafeReact
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+;
+const SafeReact = {
+    ...__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useId.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useId",
+    ()=>useId
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$safeReact$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/safeReact.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+let globalId = 0;
+// TODO React 17: Remove `useGlobalId` once React 17 support is removed
+function useGlobalId(idOverride, prefix = 'mui') {
+    const [defaultId, setDefaultId] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](idOverride);
+    const id = idOverride || defaultId;
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (defaultId == null) {
+            // Fallback to this default id when possible.
+            // Use the incrementing value for client-side rendering only.
+            // We can't use it server-side.
+            // If you want to use random values please consider the Birthday Problem: https://en.wikipedia.org/wiki/Birthday_problem
+            globalId += 1;
+            setDefaultId(`${prefix}-${globalId}`);
+        }
+    }, [
+        defaultId,
+        prefix
+    ]);
+    return id;
+}
+const maybeReactUseId = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$safeReact$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SafeReact"].useId;
+function useId(idOverride, prefix) {
+    // React.useId() is only available from React 17.0.0.
+    if (maybeReactUseId !== undefined) {
+        const reactId = maybeReactUseId();
+        return idOverride ?? (prefix ? `${prefix}-${reactId}` : reactId);
+    }
+    // TODO: uncomment once we enable eslint-plugin-react-compiler // eslint-disable-next-line react-compiler/react-compiler
+    // eslint-disable-next-line react-hooks/rules-of-hooks -- `React.useId` is invariant at runtime.
+    return useGlobalId(idOverride, prefix);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createEventEmitter.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createEventEmitter",
+    ()=>createEventEmitter
+]);
+function createEventEmitter() {
+    const map = new Map();
+    return {
+        emit (event, data) {
+            map.get(event)?.forEach((listener)=>listener(data));
+        },
+        on (event, listener) {
+            if (!map.has(event)) {
+                map.set(event, new Set());
+            }
+            map.get(event).add(listener);
+        },
+        off (event, listener) {
+            map.get(event)?.delete(listener);
+        }
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTreeStore.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FloatingTreeStore",
+    ()=>FloatingTreeStore
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createEventEmitter$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createEventEmitter.js [app-ssr] (ecmascript)");
+;
+class FloatingTreeStore {
+    nodesRef = {
+        current: []
+    };
+    events = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createEventEmitter$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createEventEmitter"])();
+    addNode(node) {
+        this.nodesRef.current.push(node);
+    }
+    removeNode(node) {
+        const index = this.nodesRef.current.findIndex((n)=>n === node);
+        if (index !== -1) {
+            this.nodesRef.current.splice(index, 1);
+        }
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+module.exports = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].ReactJsxRuntime; //# sourceMappingURL=react-jsx-runtime.js.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FloatingNode",
+    ()=>FloatingNode,
+    "FloatingTree",
+    ()=>FloatingTree,
+    "useFloatingNodeId",
+    ()=>useFloatingNodeId,
+    "useFloatingParentNodeId",
+    ()=>useFloatingParentNodeId,
+    "useFloatingTree",
+    ()=>useFloatingTree
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useId.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTreeStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTreeStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+const FloatingNodeContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](null);
+if ("TURBOPACK compile-time truthy", 1) FloatingNodeContext.displayName = "FloatingNodeContext";
+const FloatingTreeContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](null);
+/**
+ * Returns the parent node id for nested floating elements, if available.
+ * Returns `null` for top-level floating elements.
+ */ if ("TURBOPACK compile-time truthy", 1) FloatingTreeContext.displayName = "FloatingTreeContext";
+const useFloatingParentNodeId = ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](FloatingNodeContext)?.id || null;
+const useFloatingTree = (externalTree)=>{
+    const contextTree = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](FloatingTreeContext);
+    return externalTree ?? contextTree;
+};
+function useFloatingNodeId(externalTree) {
+    const id = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
+    const tree = useFloatingTree(externalTree);
+    const parentId = useFloatingParentNodeId();
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!id) {
+            return undefined;
+        }
+        const node = {
+            id,
+            parentId
+        };
+        tree?.addNode(node);
+        return ()=>{
+            tree?.removeNode(node);
+        };
+    }, [
+        tree,
+        id,
+        parentId
+    ]);
+    return id;
+}
+function FloatingNode(props) {
+    const { children, id } = props;
+    const parentId = useFloatingParentNodeId();
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(FloatingNodeContext.Provider, {
+        value: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+                id,
+                parentId
+            }), [
+            id,
+            parentId
+        ]),
+        children: children
+    });
+}
+function FloatingTree(props) {
+    const { children, externalTree } = props;
+    const tree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(()=>externalTree ?? new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTreeStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FloatingTreeStore"]()).current;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(FloatingTreeContext.Provider, {
+        value: tree,
+        children: children
+    });
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "EMPTY_ARRAY",
+    ()=>EMPTY_ARRAY,
+    "EMPTY_OBJECT",
+    ()=>EMPTY_OBJECT,
+    "NOOP",
+    ()=>NOOP
+]);
+function NOOP() {}
+const EMPTY_ARRAY = Object.freeze([]);
+const EMPTY_OBJECT = Object.freeze({});
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createChangeEventDetails",
+    ()=>createChangeEventDetails,
+    "createGenericEventDetails",
+    ()=>createGenericEventDetails
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+;
+;
+function createChangeEventDetails(reason, event, trigger, customProperties) {
+    let canceled = false;
+    let allowPropagation = false;
+    const custom = customProperties ?? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    const details = {
+        reason,
+        event: event ?? new Event('base-ui'),
+        cancel () {
+            canceled = true;
+        },
+        allowPropagation () {
+            allowPropagation = true;
+        },
+        get isCanceled () {
+            return canceled;
+        },
+        get isPropagationAllowed () {
+            return allowPropagation;
+        },
+        trigger,
+        ...custom
+    };
+    return details;
+}
+function createGenericEventDetails(reason, event, customProperties) {
+    const custom = customProperties ?? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    const details = {
+        reason,
+        event: event ?? new Event('base-ui'),
+        ...custom
+    };
+    return details;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "cancelOpen",
+    ()=>cancelOpen,
+    "chipRemovePress",
+    ()=>chipRemovePress,
+    "clearPress",
+    ()=>clearPress,
+    "closePress",
+    ()=>closePress,
+    "closeWatcher",
+    ()=>closeWatcher,
+    "decrementPress",
+    ()=>decrementPress,
+    "disabled",
+    ()=>disabled,
+    "drag",
+    ()=>drag,
+    "escapeKey",
+    ()=>escapeKey,
+    "focusOut",
+    ()=>focusOut,
+    "imperativeAction",
+    ()=>imperativeAction,
+    "incrementPress",
+    ()=>incrementPress,
+    "inputBlur",
+    ()=>inputBlur,
+    "inputChange",
+    ()=>inputChange,
+    "inputClear",
+    ()=>inputClear,
+    "inputPaste",
+    ()=>inputPaste,
+    "inputPress",
+    ()=>inputPress,
+    "itemPress",
+    ()=>itemPress,
+    "keyboard",
+    ()=>keyboard,
+    "linkPress",
+    ()=>linkPress,
+    "listNavigation",
+    ()=>listNavigation,
+    "none",
+    ()=>none,
+    "outsidePress",
+    ()=>outsidePress,
+    "pointer",
+    ()=>pointer,
+    "scrub",
+    ()=>scrub,
+    "siblingOpen",
+    ()=>siblingOpen,
+    "swipe",
+    ()=>swipe,
+    "trackPress",
+    ()=>trackPress,
+    "triggerFocus",
+    ()=>triggerFocus,
+    "triggerHover",
+    ()=>triggerHover,
+    "triggerPress",
+    ()=>triggerPress,
+    "wheel",
+    ()=>wheel,
+    "windowResize",
+    ()=>windowResize
+]);
+const none = 'none';
+const triggerPress = 'trigger-press';
+const triggerHover = 'trigger-hover';
+const triggerFocus = 'trigger-focus';
+const outsidePress = 'outside-press';
+const itemPress = 'item-press';
+const closePress = 'close-press';
+const linkPress = 'link-press';
+const clearPress = 'clear-press';
+const chipRemovePress = 'chip-remove-press';
+const trackPress = 'track-press';
+const incrementPress = 'increment-press';
+const decrementPress = 'decrement-press';
+const inputChange = 'input-change';
+const inputClear = 'input-clear';
+const inputBlur = 'input-blur';
+const inputPaste = 'input-paste';
+const inputPress = 'input-press';
+const focusOut = 'focus-out';
+const escapeKey = 'escape-key';
+const closeWatcher = 'close-watcher';
+const listNavigation = 'list-navigation';
+const keyboard = 'keyboard';
+const pointer = 'pointer';
+const drag = 'drag';
+const wheel = 'wheel';
+const scrub = 'scrub';
+const cancelOpen = 'cancel-open';
+const siblingOpen = 'sibling-open';
+const disabled = 'disabled';
+const imperativeAction = 'imperative-action';
+const swipe = 'swipe';
+const windowResize = 'window-resize';
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "REASONS",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript)");
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createAttribute.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createAttribute",
+    ()=>createAttribute
+]);
+function createAttribute(name) {
+    return `data-base-ui-${name}`;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useDismiss.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "normalizeProp",
+    ()=>normalizeProp,
+    "useDismiss",
+    ()=>useDismiss
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/event.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/nodes.js [app-ssr] (ecmascript)");
+/* eslint-disable no-underscore-dangle */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createAttribute$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createAttribute.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const bubbleHandlerKeys = {
+    intentional: 'onClick',
+    sloppy: 'onPointerDown'
+};
+function alwaysFalse() {
+    return false;
+}
+function normalizeProp(normalizable) {
+    return {
+        escapeKey: typeof normalizable === 'boolean' ? normalizable : normalizable?.escapeKey ?? false,
+        outsidePress: typeof normalizable === 'boolean' ? normalizable : normalizable?.outsidePress ?? true
+    };
+}
+function useDismiss(context, props = {}) {
+    const store = 'rootStore' in context ? context.rootStore : context;
+    const open = store.useState('open');
+    const floatingElement = store.useState('floatingElement');
+    const { dataRef } = store.context;
+    const { enabled = true, escapeKey = true, outsidePress: outsidePressProp = true, outsidePressEvent = 'sloppy', referencePress = alwaysFalse, referencePressEvent = 'sloppy', bubbles, externalTree } = props;
+    const tree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingTree"])(externalTree);
+    const outsidePressFn = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(typeof outsidePressProp === 'function' ? outsidePressProp : ()=>false);
+    const outsidePress = typeof outsidePressProp === 'function' ? outsidePressFn : outsidePressProp;
+    const outsidePressEnabled = outsidePress !== false;
+    const getOutsidePressEventProp = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>outsidePressEvent);
+    const pressStartedInsideRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    const pressStartPreventedRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    // Ignore only the very next outside click after dragging from inside to outside.
+    const suppressNextOutsideClickRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    const { escapeKey: escapeKeyBubbles, outsidePress: outsidePressBubbles } = normalizeProp(bubbles);
+    const touchStateRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const cancelDismissOnEndTimeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTimeout"])();
+    const clearInsideReactTreeTimeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTimeout"])();
+    const clearInsideReactTree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        clearInsideReactTreeTimeout.clear();
+        dataRef.current.insideReactTree = false;
+    });
+    const isComposingRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    const currentPointerTypeRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"]('');
+    const isReferencePressEnabled = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(referencePress);
+    const closeOnEscapeKeyDown = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((event)=>{
+        if (!open || !enabled || !escapeKey || event.key !== 'Escape') {
+            return;
+        }
+        // Wait until IME is settled. Pressing `Escape` while composing should
+        // close the compose menu, but not the floating element.
+        if (isComposingRef.current) {
+            return;
+        }
+        const nodeId = dataRef.current.floatingContext?.nodeId;
+        const children = tree ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeChildren"])(tree.nodesRef.current, nodeId) : [];
+        if (!escapeKeyBubbles) {
+            if (children.length > 0) {
+                let shouldDismiss = true;
+                children.forEach((child)=>{
+                    if (child.context?.open && !child.context.dataRef.current.__escapeKeyBubbles) {
+                        shouldDismiss = false;
+                    }
+                });
+                if (!shouldDismiss) {
+                    return;
+                }
+            }
+        }
+        const native = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isReactEvent"])(event) ? event.nativeEvent : event;
+        const eventDetails = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].escapeKey, native);
+        store.setOpen(false, eventDetails);
+        if (!escapeKeyBubbles && !eventDetails.isPropagationAllowed) {
+            event.stopPropagation();
+        }
+    });
+    const markInsideReactTree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        dataRef.current.insideReactTree = true;
+        clearInsideReactTreeTimeout.start(0, clearInsideReactTree);
+    });
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!open || !enabled) {
+            return undefined;
+        }
+        dataRef.current.__escapeKeyBubbles = escapeKeyBubbles;
+        dataRef.current.__outsidePressBubbles = outsidePressBubbles;
+        const compositionTimeout = new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Timeout"]();
+        const preventedPressSuppressionTimeout = new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Timeout"]();
+        function handleCompositionStart() {
+            compositionTimeout.clear();
+            isComposingRef.current = true;
+        }
+        function handleCompositionEnd() {
+            // Safari fires `compositionend` before `keydown`, so we need to wait
+            // until the next tick to set `isComposing` to `false`.
+            // https://bugs.webkit.org/show_bug.cgi?id=165004
+            compositionTimeout.start(// 0ms or 1ms don't work in Safari. 5ms appears to consistently work.
+            // Only apply to WebKit for the test to remain 0ms.
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isWebKit"])() ? 5 : 0, ()=>{
+                isComposingRef.current = false;
+            });
+        }
+        function suppressImmediateOutsideClickAfterPreventedStart() {
+            suppressNextOutsideClickRef.current = true;
+            // Firefox can emit the synthetic outside click in a later task after
+            // pointer lock exit, so microtask clearing is too early here.
+            preventedPressSuppressionTimeout.start(0, ()=>{
+                suppressNextOutsideClickRef.current = false;
+            });
+        }
+        function resetPressStartState() {
+            pressStartedInsideRef.current = false;
+            pressStartPreventedRef.current = false;
+        }
+        function getOutsidePressEvent() {
+            const type = currentPointerTypeRef.current;
+            const computedType = type === 'pen' || !type ? 'mouse' : type;
+            const outsidePressEventValue = getOutsidePressEventProp();
+            const resolved = typeof outsidePressEventValue === 'function' ? outsidePressEventValue() : outsidePressEventValue;
+            if (typeof resolved === 'string') {
+                return resolved;
+            }
+            return resolved[computedType];
+        }
+        function shouldIgnoreEvent(event) {
+            const computedOutsidePressEvent = getOutsidePressEvent();
+            return computedOutsidePressEvent === 'intentional' && event.type !== 'click' || computedOutsidePressEvent === 'sloppy' && event.type === 'click';
+        }
+        function isEventWithinFloatingTree(event) {
+            const nodeId = dataRef.current.floatingContext?.nodeId;
+            const targetIsInsideChildren = tree && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeChildren"])(tree.nodesRef.current, nodeId).some((node)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, node.context?.elements.floating));
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('floatingElement')) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('domReferenceElement')) || targetIsInsideChildren;
+        }
+        function closeOnPressOutside(event) {
+            if (shouldIgnoreEvent(event)) {
+                clearInsideReactTree();
+                return;
+            }
+            if (dataRef.current.insideReactTree) {
+                clearInsideReactTree();
+                return;
+            }
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            const inertSelector = `[${(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createAttribute$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createAttribute"])('inert')}]`;
+            let markers = Array.from((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(store.select('floatingElement')).querySelectorAll(inertSelector));
+            const targetRoot = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(target) ? target.getRootNode() : null;
+            if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isShadowRoot"])(targetRoot)) {
+                markers = markers.concat(Array.from(targetRoot.querySelectorAll(inertSelector)));
+            }
+            const triggers = store.context.triggerElements;
+            // If another trigger is clicked, don't close the floating element.
+            if (target && (triggers.hasElement(target) || triggers.hasMatchingElement((trigger)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(trigger, target)))) {
+                return;
+            }
+            let targetRootAncestor = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(target) ? target : null;
+            while(targetRootAncestor && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(targetRootAncestor)){
+                const nextParent = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getParentNode"])(targetRootAncestor);
+                if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(nextParent) || !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(nextParent)) {
+                    break;
+                }
+                targetRootAncestor = nextParent;
+            }
+            // Check if the click occurred on a third-party element injected after the
+            // floating element rendered.
+            if (markers.length && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(target) && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isRootElement"])(target) && // Clicked on a direct ancestor (e.g. FloatingOverlay).
+            !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(target, store.select('floatingElement')) && // If the target root element contains none of the markers, then the
+            // element was injected after the floating element rendered.
+            markers.every((marker)=>!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(targetRootAncestor, marker))) {
+                return;
+            }
+            // Check if the click occurred on the scrollbar
+            // Skip for touch events: scrollbars don't receive touch events on most platforms
+            if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(target) && !('touches' in event)) {
+                const lastTraversableNode = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(target);
+                const style = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(target);
+                const scrollRe = /auto|scroll/;
+                const isScrollableX = lastTraversableNode || scrollRe.test(style.overflowX);
+                const isScrollableY = lastTraversableNode || scrollRe.test(style.overflowY);
+                const canScrollX = isScrollableX && target.clientWidth > 0 && target.scrollWidth > target.clientWidth;
+                const canScrollY = isScrollableY && target.clientHeight > 0 && target.scrollHeight > target.clientHeight;
+                const isRTL = style.direction === 'rtl';
+                // Check click position relative to scrollbar.
+                // In some browsers it is possible to change the <body> (or window)
+                // scrollbar to the left side, but is very rare and is difficult to
+                // check for. Plus, for modal dialogs with backdrops, it is more
+                // important that the backdrop is checked but not so much the window.
+                const pressedVerticalScrollbar = canScrollY && (isRTL ? event.offsetX <= target.offsetWidth - target.clientWidth : event.offsetX > target.clientWidth);
+                const pressedHorizontalScrollbar = canScrollX && event.offsetY > target.clientHeight;
+                if (pressedVerticalScrollbar || pressedHorizontalScrollbar) {
+                    return;
+                }
+            }
+            if (isEventWithinFloatingTree(event)) {
+                return;
+            }
+            // In intentional mode, a press that starts inside and ends outside gets
+            // one suppressed outside click. Run this after inside-target checks so
+            // inside clicks don't consume the one-shot suppression.
+            if (getOutsidePressEvent() === 'intentional' && suppressNextOutsideClickRef.current) {
+                preventedPressSuppressionTimeout.clear();
+                suppressNextOutsideClickRef.current = false;
+                return;
+            }
+            if (typeof outsidePress === 'function' && !outsidePress(event)) {
+                return;
+            }
+            const nodeId = dataRef.current.floatingContext?.nodeId;
+            const children = tree ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeChildren"])(tree.nodesRef.current, nodeId) : [];
+            if (children.length > 0) {
+                let shouldDismiss = true;
+                children.forEach((child)=>{
+                    if (child.context?.open && !child.context.dataRef.current.__outsidePressBubbles) {
+                        shouldDismiss = false;
+                    }
+                });
+                if (!shouldDismiss) {
+                    return;
+                }
+            }
+            store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].outsidePress, event));
+            clearInsideReactTree();
+        }
+        function handlePointerDown(event) {
+            if (getOutsidePressEvent() !== 'sloppy' || event.pointerType === 'touch' || !store.select('open') || !enabled || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('floatingElement')) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('domReferenceElement'))) {
+                return;
+            }
+            closeOnPressOutside(event);
+        }
+        function handleTouchStart(event) {
+            if (getOutsidePressEvent() !== 'sloppy' || !store.select('open') || !enabled || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('floatingElement')) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('domReferenceElement'))) {
+                return;
+            }
+            const touch = event.touches[0];
+            if (touch) {
+                touchStateRef.current = {
+                    startTime: Date.now(),
+                    startX: touch.clientX,
+                    startY: touch.clientY,
+                    dismissOnTouchEnd: false,
+                    dismissOnMouseDown: true
+                };
+                cancelDismissOnEndTimeout.start(1000, ()=>{
+                    if (touchStateRef.current) {
+                        touchStateRef.current.dismissOnTouchEnd = false;
+                        touchStateRef.current.dismissOnMouseDown = false;
+                    }
+                });
+            }
+        }
+        function handleTouchStartCapture(event) {
+            currentPointerTypeRef.current = 'touch';
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            function callback() {
+                handleTouchStart(event);
+                target?.removeEventListener(event.type, callback);
+            }
+            target?.addEventListener(event.type, callback);
+        }
+        function closeOnPressOutsideCapture(event) {
+            cancelDismissOnEndTimeout.clear();
+            if (event.type === 'pointerdown') {
+                currentPointerTypeRef.current = event.pointerType;
+            }
+            if (event.type === 'mousedown' && touchStateRef.current && !touchStateRef.current.dismissOnMouseDown) {
+                return;
+            }
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            function callback() {
+                if (event.type === 'pointerdown') {
+                    handlePointerDown(event);
+                } else {
+                    closeOnPressOutside(event);
+                }
+                target?.removeEventListener(event.type, callback);
+            }
+            target?.addEventListener(event.type, callback);
+        }
+        function handlePressEndCapture(event) {
+            if (!pressStartedInsideRef.current) {
+                return;
+            }
+            const pressStartedInsideDefaultPrevented = pressStartPreventedRef.current;
+            resetPressStartState();
+            if (getOutsidePressEvent() !== 'intentional') {
+                return;
+            }
+            if (event.type === 'pointercancel') {
+                if (pressStartedInsideDefaultPrevented) {
+                    suppressImmediateOutsideClickAfterPreventedStart();
+                }
+                return;
+            }
+            if (isEventWithinFloatingTree(event)) {
+                return;
+            }
+            // If pointerdown was prevented, no click may be generated for that
+            // interaction. However, Firefox may still emit an immediate click after
+            // pointerup (e.g. NumberField scrub with pointer lock), so suppress for
+            // one tick to absorb that synthetic click only.
+            if (pressStartedInsideDefaultPrevented) {
+                suppressImmediateOutsideClickAfterPreventedStart();
+                return;
+            }
+            // Avoid suppressing when outsidePress explicitly ignores this target.
+            if (typeof outsidePress === 'function' && !outsidePress(event)) {
+                return;
+            }
+            preventedPressSuppressionTimeout.clear();
+            suppressNextOutsideClickRef.current = true;
+            clearInsideReactTree();
+        }
+        function handleTouchMove(event) {
+            if (getOutsidePressEvent() !== 'sloppy' || !touchStateRef.current || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('floatingElement')) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('domReferenceElement'))) {
+                return;
+            }
+            const touch = event.touches[0];
+            if (!touch) {
+                return;
+            }
+            const deltaX = Math.abs(touch.clientX - touchStateRef.current.startX);
+            const deltaY = Math.abs(touch.clientY - touchStateRef.current.startY);
+            const distance = Math.sqrt(deltaX * deltaX + deltaY * deltaY);
+            if (distance > 5) {
+                touchStateRef.current.dismissOnTouchEnd = true;
+            }
+            if (distance > 10) {
+                closeOnPressOutside(event);
+                cancelDismissOnEndTimeout.clear();
+                touchStateRef.current = null;
+            }
+        }
+        function handleTouchMoveCapture(event) {
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            function callback() {
+                handleTouchMove(event);
+                target?.removeEventListener(event.type, callback);
+            }
+            target?.addEventListener(event.type, callback);
+        }
+        function handleTouchEnd(event) {
+            if (getOutsidePressEvent() !== 'sloppy' || !touchStateRef.current || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('floatingElement')) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isEventTargetWithin"])(event, store.select('domReferenceElement'))) {
+                return;
+            }
+            if (touchStateRef.current.dismissOnTouchEnd) {
+                closeOnPressOutside(event);
+            }
+            cancelDismissOnEndTimeout.clear();
+            touchStateRef.current = null;
+        }
+        function handleTouchEndCapture(event) {
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            function callback() {
+                handleTouchEnd(event);
+                target?.removeEventListener(event.type, callback);
+            }
+            target?.addEventListener(event.type, callback);
+        }
+        const doc = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(floatingElement);
+        if (escapeKey) {
+            doc.addEventListener('keydown', closeOnEscapeKeyDown);
+            doc.addEventListener('compositionstart', handleCompositionStart);
+            doc.addEventListener('compositionend', handleCompositionEnd);
+        }
+        if (outsidePressEnabled) {
+            doc.addEventListener('click', closeOnPressOutsideCapture, true);
+            doc.addEventListener('pointerdown', closeOnPressOutsideCapture, true);
+            doc.addEventListener('pointerup', handlePressEndCapture, true);
+            doc.addEventListener('pointercancel', handlePressEndCapture, true);
+            doc.addEventListener('mousedown', closeOnPressOutsideCapture, true);
+            doc.addEventListener('mouseup', handlePressEndCapture, true);
+            doc.addEventListener('touchstart', handleTouchStartCapture, true);
+            doc.addEventListener('touchmove', handleTouchMoveCapture, true);
+            doc.addEventListener('touchend', handleTouchEndCapture, true);
+        }
+        return ()=>{
+            if (escapeKey) {
+                doc.removeEventListener('keydown', closeOnEscapeKeyDown);
+                doc.removeEventListener('compositionstart', handleCompositionStart);
+                doc.removeEventListener('compositionend', handleCompositionEnd);
+            }
+            if (outsidePressEnabled) {
+                doc.removeEventListener('click', closeOnPressOutsideCapture, true);
+                doc.removeEventListener('pointerdown', closeOnPressOutsideCapture, true);
+                doc.removeEventListener('pointerup', handlePressEndCapture, true);
+                doc.removeEventListener('pointercancel', handlePressEndCapture, true);
+                doc.removeEventListener('mousedown', closeOnPressOutsideCapture, true);
+                doc.removeEventListener('mouseup', handlePressEndCapture, true);
+                doc.removeEventListener('touchstart', handleTouchStartCapture, true);
+                doc.removeEventListener('touchmove', handleTouchMoveCapture, true);
+                doc.removeEventListener('touchend', handleTouchEndCapture, true);
+            }
+            compositionTimeout.clear();
+            preventedPressSuppressionTimeout.clear();
+            resetPressStartState();
+            suppressNextOutsideClickRef.current = false;
+        };
+    }, [
+        dataRef,
+        floatingElement,
+        escapeKey,
+        outsidePressEnabled,
+        outsidePress,
+        open,
+        enabled,
+        escapeKeyBubbles,
+        outsidePressBubbles,
+        closeOnEscapeKeyDown,
+        clearInsideReactTree,
+        getOutsidePressEventProp,
+        tree,
+        store,
+        cancelDismissOnEndTimeout
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](clearInsideReactTree, [
+        outsidePress,
+        clearInsideReactTree
+    ]);
+    const reference = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            onKeyDown: closeOnEscapeKeyDown,
+            [bubbleHandlerKeys[referencePressEvent]]: (event)=>{
+                if (!isReferencePressEnabled()) {
+                    return;
+                }
+                store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerPress, event.nativeEvent));
+            },
+            ...referencePressEvent !== 'intentional' && {
+                onClick (event) {
+                    if (!isReferencePressEnabled()) {
+                        return;
+                    }
+                    store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerPress, event.nativeEvent));
+                }
+            }
+        }), [
+        closeOnEscapeKeyDown,
+        store,
+        referencePressEvent,
+        isReferencePressEnabled
+    ]);
+    const markPressStartedInsideReactTree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((event)=>{
+        if (!open || !enabled || event.button !== 0) {
+            return;
+        }
+        const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event.nativeEvent);
+        // Only treat presses that start within the floating DOM subtree as inside.
+        // This avoids suppressing parent dismissal when interacting with nested portals.
+        if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(store.select('floatingElement'), target)) {
+            return;
+        }
+        if (!pressStartedInsideRef.current) {
+            pressStartedInsideRef.current = true;
+            pressStartPreventedRef.current = false;
+        }
+    });
+    const markInsidePressStartPrevented = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((event)=>{
+        if (!open || !enabled) {
+            return;
+        }
+        if (!(event.defaultPrevented || event.nativeEvent.defaultPrevented)) {
+            return;
+        }
+        if (pressStartedInsideRef.current) {
+            pressStartPreventedRef.current = true;
+        }
+    });
+    const floating = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            onKeyDown: closeOnEscapeKeyDown,
+            // `onMouseDown` may be blocked if `event.preventDefault()` is called in
+            // `onPointerDown`, such as with <NumberField.ScrubArea>.
+            // See https://github.com/mui/base-ui/pull/3379
+            onPointerDown: markInsidePressStartPrevented,
+            onMouseDown: markInsidePressStartPrevented,
+            onClickCapture: markInsideReactTree,
+            onMouseDownCapture (event) {
+                markInsideReactTree();
+                markPressStartedInsideReactTree(event);
+            },
+            onPointerDownCapture (event) {
+                markInsideReactTree();
+                markPressStartedInsideReactTree(event);
+            },
+            onMouseUpCapture: markInsideReactTree,
+            onTouchEndCapture: markInsideReactTree,
+            onTouchMoveCapture: markInsideReactTree
+        }), [
+        closeOnEscapeKeyDown,
+        markInsideReactTree,
+        markPressStartedInsideReactTree,
+        markInsidePressStartPrevented
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>enabled ? {
+            reference,
+            floating,
+            trigger: reference
+        } : {}, [
+        enabled,
+        reference,
+        floating
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useInteractions.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useInteractions",
+    ()=>useInteractions
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/constants.js [app-ssr] (ecmascript)");
+;
+;
+function useInteractions(propsList = []) {
+    const referenceDeps = propsList.map((key)=>key?.reference);
+    const floatingDeps = propsList.map((key)=>key?.floating);
+    const itemDeps = propsList.map((key)=>key?.item);
+    const triggerDeps = propsList.map((key)=>key?.trigger);
+    const getReferenceProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((userProps)=>mergeProps(userProps, propsList, 'reference'), // eslint-disable-next-line react-hooks/exhaustive-deps
+    referenceDeps);
+    const getFloatingProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((userProps)=>mergeProps(userProps, propsList, 'floating'), // eslint-disable-next-line react-hooks/exhaustive-deps
+    floatingDeps);
+    const getItemProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((userProps)=>mergeProps(userProps, propsList, 'item'), // eslint-disable-next-line react-hooks/exhaustive-deps
+    itemDeps);
+    const getTriggerProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((userProps)=>mergeProps(userProps, propsList, 'trigger'), // eslint-disable-next-line react-hooks/exhaustive-deps
+    triggerDeps);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            getReferenceProps,
+            getFloatingProps,
+            getItemProps,
+            getTriggerProps
+        }), [
+        getReferenceProps,
+        getFloatingProps,
+        getItemProps,
+        getTriggerProps
+    ]);
+}
+/* eslint-disable guard-for-in */ function mergeProps(userProps, propsList, elementKey) {
+    const eventHandlers = new Map();
+    const isItem = elementKey === 'item';
+    const outputProps = {};
+    if (elementKey === 'floating') {
+        outputProps.tabIndex = -1;
+        outputProps[__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FOCUSABLE_ATTRIBUTE"]] = '';
+    }
+    for(const key in userProps){
+        if (isItem && userProps) {
+            if (key === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ACTIVE_KEY"] || key === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SELECTED_KEY"]) {
+                continue;
+            }
+        }
+        outputProps[key] = userProps[key];
+    }
+    for(let i = 0; i < propsList.length; i += 1){
+        let props;
+        const propsOrGetProps = propsList[i]?.[elementKey];
+        if (typeof propsOrGetProps === 'function') {
+            props = userProps ? propsOrGetProps(userProps) : null;
+        } else {
+            props = propsOrGetProps;
+        }
+        if (!props) {
+            continue;
+        }
+        mutablyMergeProps(outputProps, props, isItem, eventHandlers);
+    }
+    mutablyMergeProps(outputProps, userProps, isItem, eventHandlers);
+    return outputProps;
+}
+function mutablyMergeProps(outputProps, props, isItem, eventHandlers) {
+    for(const key in props){
+        const value = props[key];
+        if (isItem && (key === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ACTIVE_KEY"] || key === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SELECTED_KEY"])) {
+            continue;
+        }
+        if (!key.startsWith('on')) {
+            outputProps[key] = value;
+        } else {
+            if (!eventHandlers.has(key)) {
+                eventHandlers.set(key, []);
+            }
+            if (typeof value === 'function') {
+                eventHandlers.get(key)?.push(value);
+                outputProps[key] = (...args)=>{
+                    return eventHandlers.get(key)?.map((fn)=>fn(...args)).find((val)=>val !== undefined);
+                };
+            }
+        }
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useAnimationFrame.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "AnimationFrame",
+    ()=>AnimationFrame,
+    "useAnimationFrame",
+    ()=>useAnimationFrame
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnMount$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useOnMount.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+/** Unlike `setTimeout`, rAF doesn't guarantee a positive integer return value, so we can't have
+ * a monomorphic `uint` type with `0` meaning empty.
+ * See warning note at:
+ * https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame#return_value */ const EMPTY = null;
+let LAST_RAF = globalThis.requestAnimationFrame;
+class Scheduler {
+    /* This implementation uses an array as a backing data-structure for frame callbacks.
+   * It allows `O(1)` callback cancelling by inserting a `null` in the array, though it
+   * never calls the native `cancelAnimationFrame` if there are no frames left. This can
+   * be much more efficient if there is a call pattern that alterns as
+   * "request-cancel-request-cancel-…".
+   * But in the case of "request-request-…-cancel-cancel-…", it leaves the final animation
+   * frame to run anyway. We turn that frame into a `O(1)` no-op via `callbacksCount`. */ callbacks = [];
+    callbacksCount = 0;
+    nextId = 1;
+    startId = 1;
+    isScheduled = false;
+    tick = (timestamp)=>{
+        this.isScheduled = false;
+        const currentCallbacks = this.callbacks;
+        const currentCallbacksCount = this.callbacksCount;
+        // Update these before iterating, callbacks could call `requestAnimationFrame` again.
+        this.callbacks = [];
+        this.callbacksCount = 0;
+        this.startId = this.nextId;
+        if (currentCallbacksCount > 0) {
+            for(let i = 0; i < currentCallbacks.length; i += 1){
+                currentCallbacks[i]?.(timestamp);
+            }
+        }
+    };
+    request(fn) {
+        const id = this.nextId;
+        this.nextId += 1;
+        this.callbacks.push(fn);
+        this.callbacksCount += 1;
+        /* In a test environment with fake timers, a fake `requestAnimationFrame` can be called
+     * but there's no guarantee that the animation frame will actually run before the fake
+     * timers are teared, which leaves `isScheduled` set, but won't run our `tick()`. */ const didRAFChange = ("TURBOPACK compile-time value", "development") !== 'production' && LAST_RAF !== requestAnimationFrame && (LAST_RAF = requestAnimationFrame, true);
+        if (!this.isScheduled || didRAFChange) {
+            requestAnimationFrame(this.tick);
+            this.isScheduled = true;
+        }
+        return id;
+    }
+    cancel(id) {
+        const index = id - this.startId;
+        if (index < 0 || index >= this.callbacks.length) {
+            return;
+        }
+        this.callbacks[index] = null;
+        this.callbacksCount -= 1;
+    }
+}
+const scheduler = new Scheduler();
+class AnimationFrame {
+    static create() {
+        return new AnimationFrame();
+    }
+    static request(fn) {
+        return scheduler.request(fn);
+    }
+    static cancel(id) {
+        return scheduler.cancel(id);
+    }
+    currentId = EMPTY;
+    /**
+   * Executes `fn` after `delay`, clearing any previously scheduled call.
+   */ request(fn) {
+        this.cancel();
+        this.currentId = scheduler.request(()=>{
+            this.currentId = EMPTY;
+            fn();
+        });
+    }
+    cancel = ()=>{
+        if (this.currentId !== EMPTY) {
+            scheduler.cancel(this.currentId);
+            this.currentId = EMPTY;
+        }
+    };
+    disposeEffect = ()=>{
+        return this.cancel;
+    };
+}
+function useAnimationFrame() {
+    const timeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(AnimationFrame.create).current;
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnMount$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOnMount"])(timeout.disposeEffect);
+    return timeout;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useTransitionStatus.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useTransitionStatus",
+    ()=>useTransitionStatus
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useAnimationFrame.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+function useTransitionStatus(open, enableIdleState = false, deferEndingState = false) {
+    const [transitionStatus, setTransitionStatus] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](open && enableIdleState ? 'idle' : undefined);
+    const [mounted, setMounted] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](open);
+    if (open && !mounted) {
+        setMounted(true);
+        setTransitionStatus('starting');
+    }
+    if (!open && mounted && transitionStatus !== 'ending' && !deferEndingState) {
+        setTransitionStatus('ending');
+    }
+    if (!open && !mounted && transitionStatus === 'ending') {
+        setTransitionStatus(undefined);
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!open && mounted && transitionStatus !== 'ending' && deferEndingState) {
+            const frame = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimationFrame"].request(()=>{
+                setTransitionStatus('ending');
+            });
+            return ()=>{
+                __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimationFrame"].cancel(frame);
+            };
+        }
+        return undefined;
+    }, [
+        open,
+        mounted,
+        transitionStatus,
+        deferEndingState
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!open || enableIdleState) {
+            return undefined;
+        }
+        const frame = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimationFrame"].request(()=>{
+            // Avoid `flushSync` here due to Firefox.
+            // See https://github.com/mui/base-ui/pull/3424
+            setTransitionStatus(undefined);
+        });
+        return ()=>{
+            __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimationFrame"].cancel(frame);
+        };
+    }, [
+        enableIdleState,
+        open
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!open || !enableIdleState) {
+            return undefined;
+        }
+        if (open && mounted && transitionStatus !== 'idle') {
+            setTransitionStatus('starting');
+        }
+        const frame = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimationFrame"].request(()=>{
+            setTransitionStatus('idle');
+        });
+        return ()=>{
+            __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AnimationFrame"].cancel(frame);
+        };
+    }, [
+        enableIdleState,
+        open,
+        mounted,
+        setTransitionStatus,
+        transitionStatus
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            mounted,
+            setMounted,
+            transitionStatus
+        }), [
+        mounted,
+        transitionStatus
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+module.exports = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-ssr] (ecmascript)").vendored['react-ssr'].ReactDOM; //# sourceMappingURL=react-dom.js.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/resolveRef.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * If the provided argument is a ref object, returns its `current` value.
+ * Otherwise, returns the argument itself.
+ */ __turbopack_context__.s([
+    "resolveRef",
+    ()=>resolveRef
+]);
+function resolveRef(maybeRef) {
+    if (maybeRef == null) {
+        return maybeRef;
+    }
+    return 'current' in maybeRef ? maybeRef.current : maybeRef;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/stateAttributesMapping.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TransitionStatusDataAttributes",
+    ()=>TransitionStatusDataAttributes,
+    "transitionStatusMapping",
+    ()=>transitionStatusMapping
+]);
+let TransitionStatusDataAttributes = /*#__PURE__*/ function(TransitionStatusDataAttributes) {
+    /**
+   * Present when the component is animating in.
+   */ TransitionStatusDataAttributes["startingStyle"] = "data-starting-style";
+    /**
+   * Present when the component is animating out.
+   */ TransitionStatusDataAttributes["endingStyle"] = "data-ending-style";
+    return TransitionStatusDataAttributes;
+}({});
+const STARTING_HOOK = {
+    [TransitionStatusDataAttributes.startingStyle]: ''
+};
+const ENDING_HOOK = {
+    [TransitionStatusDataAttributes.endingStyle]: ''
+};
+const transitionStatusMapping = {
+    transitionStatus (value) {
+        if (value === 'starting') {
+            return STARTING_HOOK;
+        }
+        if (value === 'ending') {
+            return ENDING_HOOK;
+        }
+        return null;
+    }
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useAnimationsFinished.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useAnimationsFinished",
+    ()=>useAnimationsFinished
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useAnimationFrame.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$resolveRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/resolveRef.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/stateAttributesMapping.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+function useAnimationsFinished(elementOrRef, waitForStartingStyleRemoved = false, treatAbortedAsFinished = true) {
+    const frame = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnimationFrame"])();
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((fnToExecute, /**
+   * An optional [AbortSignal](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal) that
+   * can be used to abort `fnToExecute` before all the animations have finished.
+   * @default null
+   */ signal = null)=>{
+        frame.cancel();
+        function done() {
+            // Synchronously flush the unmounting of the component so that the browser doesn't
+            // paint: https://github.com/mui/base-ui/issues/979
+            __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["flushSync"](fnToExecute);
+        }
+        const element = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$resolveRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["resolveRef"])(elementOrRef);
+        if (element == null) {
+            return;
+        }
+        const resolvedElement = element;
+        if (typeof resolvedElement.getAnimations !== 'function' || globalThis.BASE_UI_ANIMATIONS_DISABLED) {
+            fnToExecute();
+        } else {
+            function execWaitForStartingStyleRemoved() {
+                const startingStyleAttribute = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TransitionStatusDataAttributes"].startingStyle;
+                // If `[data-starting-style]` isn't present, fall back to waiting one more frame
+                // to give "open" animations a chance to be registered.
+                if (!resolvedElement.hasAttribute(startingStyleAttribute)) {
+                    frame.request(exec);
+                    return;
+                }
+                // Wait for `[data-starting-style]` to have been removed.
+                const attributeObserver = new MutationObserver(()=>{
+                    if (!resolvedElement.hasAttribute(startingStyleAttribute)) {
+                        attributeObserver.disconnect();
+                        exec();
+                    }
+                });
+                attributeObserver.observe(resolvedElement, {
+                    attributes: true,
+                    attributeFilter: [
+                        startingStyleAttribute
+                    ]
+                });
+                signal?.addEventListener('abort', ()=>attributeObserver.disconnect(), {
+                    once: true
+                });
+            }
+            function exec() {
+                Promise.all(resolvedElement.getAnimations().map((anim)=>anim.finished)).then(()=>{
+                    if (signal?.aborted) {
+                        return;
+                    }
+                    done();
+                }).catch(()=>{
+                    const currentAnimations = resolvedElement.getAnimations();
+                    if (treatAbortedAsFinished) {
+                        if (signal?.aborted) {
+                            return;
+                        }
+                        done();
+                    } else if (currentAnimations.length > 0 && currentAnimations.some((anim)=>anim.pending || anim.playState !== 'finished')) {
+                        // Sometimes animations can be aborted because a property they depend on changes while the animation plays.
+                        // In such cases, we need to re-check if any new animations have started.
+                        exec();
+                    }
+                });
+            }
+            if (waitForStartingStyleRemoved) {
+                execWaitForStartingStyleRemoved();
+                return;
+            }
+            frame.request(exec);
+        }
+    });
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useOpenChangeComplete.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useOpenChangeComplete",
+    ()=>useOpenChangeComplete
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnimationsFinished$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useAnimationsFinished.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+function useOpenChangeComplete(parameters) {
+    const { enabled = true, open, ref, onComplete: onCompleteParam } = parameters;
+    const onComplete = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(onCompleteParam);
+    const runOnceAnimationsFinish = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnimationsFinished$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnimationsFinished"])(ref, open, false);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        const abortController = new AbortController();
+        runOnceAnimationsFinish(onComplete, abortController.signal);
+        return ()=>{
+            abortController.abort();
+        };
+    }, [
+        enabled,
+        open,
+        onComplete,
+        runOnceAnimationsFinish
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupStoreUtils.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useImplicitActiveTrigger",
+    ()=>useImplicitActiveTrigger,
+    "useOpenStateTransitions",
+    ()=>useOpenStateTransitions,
+    "useTriggerDataForwarding",
+    ()=>useTriggerDataForwarding,
+    "useTriggerRegistration",
+    ()=>useTriggerRegistration
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useTransitionStatus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useTransitionStatus.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useOpenChangeComplete$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useOpenChangeComplete.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+function useTriggerRegistration(id, store) {
+    // Keep track of the currently registered element to unregister it on unmount or id change.
+    const registeredElementIdRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const registeredElementRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((element)=>{
+        if (id === undefined) {
+            return;
+        }
+        if (registeredElementIdRef.current !== null) {
+            const registeredId = registeredElementIdRef.current;
+            const registeredElement = registeredElementRef.current;
+            const currentElement = store.context.triggerElements.getById(registeredId);
+            if (registeredElement && currentElement === registeredElement) {
+                store.context.triggerElements.delete(registeredId);
+            }
+            registeredElementIdRef.current = null;
+            registeredElementRef.current = null;
+        }
+        if (element !== null) {
+            registeredElementIdRef.current = id;
+            registeredElementRef.current = element;
+            store.context.triggerElements.add(id, element);
+        }
+    }, [
+        store,
+        id
+    ]);
+}
+function useTriggerDataForwarding(triggerId, triggerElementRef, store, stateUpdates) {
+    const isMountedByThisTrigger = store.useState('isMountedByTrigger', triggerId);
+    const baseRegisterTrigger = useTriggerRegistration(triggerId, store);
+    const registerTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((element)=>{
+        baseRegisterTrigger(element);
+        if (!element || !store.select('open')) {
+            return;
+        }
+        const activeTriggerId = store.select('activeTriggerId');
+        if (activeTriggerId === triggerId) {
+            store.update({
+                activeTriggerElement: element,
+                ...stateUpdates
+            });
+            return;
+        }
+        if (activeTriggerId == null) {
+            // This runs when popup is open, but no active trigger is set.
+            // It can happen when using controlled mode and the trigger is mounted after opening or if `triggerId` prop is not set explicitly.
+            // In such cases the first trigger to run this code becomes the active trigger (store.select('activeTriggerId') should not return null after that).
+            // This is mostly for compatibility with contained triggers where no explicit `triggerId` was required in controlled mode.
+            store.update({
+                activeTriggerId: triggerId,
+                activeTriggerElement: element,
+                ...stateUpdates
+            });
+        }
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (isMountedByThisTrigger) {
+            store.update({
+                activeTriggerElement: triggerElementRef.current,
+                ...stateUpdates
+            });
+        }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [
+        isMountedByThisTrigger,
+        store,
+        triggerElementRef,
+        ...Object.values(stateUpdates)
+    ]);
+    return {
+        registerTrigger,
+        isMountedByThisTrigger
+    };
+}
+function useImplicitActiveTrigger(store) {
+    const open = store.useState('open');
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (open && !store.select('activeTriggerId') && store.context.triggerElements.size === 1) {
+            const iteratorResult = store.context.triggerElements.entries().next();
+            if (!iteratorResult.done) {
+                const [implicitTriggerId, implicitTriggerElement] = iteratorResult.value;
+                store.update({
+                    activeTriggerId: implicitTriggerId,
+                    activeTriggerElement: implicitTriggerElement
+                });
+            }
+        }
+    }, [
+        open,
+        store
+    ]);
+}
+function useOpenStateTransitions(open, store, onUnmount) {
+    const { mounted, setMounted, transitionStatus } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useTransitionStatus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTransitionStatus"])(open);
+    store.useSyncedValues({
+        mounted,
+        transitionStatus
+    });
+    const forceUnmount = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        setMounted(false);
+        store.update({
+            activeTriggerId: null,
+            activeTriggerElement: null,
+            mounted: false
+        });
+        onUnmount?.();
+        store.context.onOpenChangeComplete?.(false);
+    });
+    const preventUnmountingOnClose = store.useState('preventUnmountingOnClose');
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useOpenChangeComplete$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOpenChangeComplete"])({
+        enabled: !preventUnmountingOnClose,
+        open,
+        ref: store.context.popupRef,
+        onComplete () {
+            if (!open) {
+                forceUnmount();
+            }
+        }
+    });
+    return {
+        forceUnmount,
+        transitionStatus
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/reselect/dist/reselect.mjs [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createSelector",
+    ()=>createSelector,
+    "createSelectorCreator",
+    ()=>createSelectorCreator,
+    "createStructuredSelector",
+    ()=>createStructuredSelector,
+    "lruMemoize",
+    ()=>lruMemoize,
+    "referenceEqualityCheck",
+    ()=>referenceEqualityCheck,
+    "setGlobalDevModeChecks",
+    ()=>setGlobalDevModeChecks,
+    "unstable_autotrackMemoize",
+    ()=>autotrackMemoize,
+    "weakMapMemoize",
+    ()=>weakMapMemoize
+]);
+// src/devModeChecks/identityFunctionCheck.ts
+var runIdentityFunctionCheck = (resultFunc, inputSelectorsResults, outputSelectorResult)=>{
+    if (inputSelectorsResults.length === 1 && inputSelectorsResults[0] === outputSelectorResult) {
+        let isInputSameAsOutput = false;
+        try {
+            const emptyObject = {};
+            if (resultFunc(emptyObject) === emptyObject) isInputSameAsOutput = true;
+        } catch  {}
+        if (isInputSameAsOutput) {
+            let stack = void 0;
+            try {
+                throw new Error();
+            } catch (e) {
+                ;
+                ({ stack } = e);
+            }
+            console.warn("The result function returned its own inputs without modification. e.g\n`createSelector([state => state.todos], todos => todos)`\nThis could lead to inefficient memoization and unnecessary re-renders.\nEnsure transformation logic is in the result function, and extraction logic is in the input selectors.", {
+                stack
+            });
+        }
+    }
+};
+// src/devModeChecks/inputStabilityCheck.ts
+var runInputStabilityCheck = (inputSelectorResultsObject, options, inputSelectorArgs)=>{
+    const { memoize, memoizeOptions } = options;
+    const { inputSelectorResults, inputSelectorResultsCopy } = inputSelectorResultsObject;
+    const createAnEmptyObject = memoize(()=>({}), ...memoizeOptions);
+    const areInputSelectorResultsEqual = createAnEmptyObject.apply(null, inputSelectorResults) === createAnEmptyObject.apply(null, inputSelectorResultsCopy);
+    if (!areInputSelectorResultsEqual) {
+        let stack = void 0;
+        try {
+            throw new Error();
+        } catch (e) {
+            ;
+            ({ stack } = e);
+        }
+        console.warn("An input selector returned a different result when passed same arguments.\nThis means your output selector will likely run more frequently than intended.\nAvoid returning a new reference inside your input selector, e.g.\n`createSelector([state => state.todos.map(todo => todo.id)], todoIds => todoIds.length)`", {
+            arguments: inputSelectorArgs,
+            firstInputs: inputSelectorResults,
+            secondInputs: inputSelectorResultsCopy,
+            stack
+        });
+    }
+};
+// src/devModeChecks/setGlobalDevModeChecks.ts
+var globalDevModeChecks = {
+    inputStabilityCheck: "once",
+    identityFunctionCheck: "once"
+};
+var setGlobalDevModeChecks = (devModeChecks)=>{
+    Object.assign(globalDevModeChecks, devModeChecks);
+};
+// src/utils.ts
+var NOT_FOUND = /* @__PURE__ */ Symbol("NOT_FOUND");
+function assertIsFunction(func, errorMessage = `expected a function, instead received ${typeof func}`) {
+    if (typeof func !== "function") {
+        throw new TypeError(errorMessage);
+    }
+}
+function assertIsObject(object, errorMessage = `expected an object, instead received ${typeof object}`) {
+    if (typeof object !== "object") {
+        throw new TypeError(errorMessage);
+    }
+}
+function assertIsArrayOfFunctions(array, errorMessage = `expected all items to be functions, instead received the following types: `) {
+    if (!array.every((item)=>typeof item === "function")) {
+        const itemTypes = array.map((item)=>typeof item === "function" ? `function ${item.name || "unnamed"}()` : typeof item).join(", ");
+        throw new TypeError(`${errorMessage}[${itemTypes}]`);
+    }
+}
+var ensureIsArray = (item)=>{
+    return Array.isArray(item) ? item : [
+        item
+    ];
+};
+function getDependencies(createSelectorArgs) {
+    const dependencies = Array.isArray(createSelectorArgs[0]) ? createSelectorArgs[0] : createSelectorArgs;
+    assertIsArrayOfFunctions(dependencies, `createSelector expects all input-selectors to be functions, but received the following types: `);
+    return dependencies;
+}
+function collectInputSelectorResults(dependencies, inputSelectorArgs) {
+    const inputSelectorResults = [];
+    const { length } = dependencies;
+    for(let i = 0; i < length; i++){
+        inputSelectorResults.push(dependencies[i].apply(null, inputSelectorArgs));
+    }
+    return inputSelectorResults;
+}
+var getDevModeChecksExecutionInfo = (firstRun, devModeChecks)=>{
+    const { identityFunctionCheck, inputStabilityCheck } = {
+        ...globalDevModeChecks,
+        ...devModeChecks
+    };
+    return {
+        identityFunctionCheck: {
+            shouldRun: identityFunctionCheck === "always" || identityFunctionCheck === "once" && firstRun,
+            run: runIdentityFunctionCheck
+        },
+        inputStabilityCheck: {
+            shouldRun: inputStabilityCheck === "always" || inputStabilityCheck === "once" && firstRun,
+            run: runInputStabilityCheck
+        }
+    };
+};
+// src/autotrackMemoize/autotracking.ts
+var $REVISION = 0;
+var CURRENT_TRACKER = null;
+var Cell = class {
+    revision = $REVISION;
+    _value;
+    _lastValue;
+    _isEqual = tripleEq;
+    constructor(initialValue, isEqual = tripleEq){
+        this._value = this._lastValue = initialValue;
+        this._isEqual = isEqual;
+    }
+    // Whenever a storage value is read, it'll add itself to the current tracker if
+    // one exists, entangling its state with that cache.
+    get value() {
+        CURRENT_TRACKER?.add(this);
+        return this._value;
+    }
+    // Whenever a storage value is updated, we bump the global revision clock,
+    // assign the revision for this storage to the new value, _and_ we schedule a
+    // rerender. This is important, and it's what makes autotracking  _pull_
+    // based. We don't actively tell the caches which depend on the storage that
+    // anything has happened. Instead, we recompute the caches when needed.
+    set value(newValue) {
+        if (this.value === newValue) return;
+        this._value = newValue;
+        this.revision = ++$REVISION;
+    }
+};
+function tripleEq(a, b) {
+    return a === b;
+}
+var TrackingCache = class {
+    _cachedValue;
+    _cachedRevision = -1;
+    _deps = [];
+    hits = 0;
+    fn;
+    constructor(fn){
+        this.fn = fn;
+    }
+    clear() {
+        this._cachedValue = void 0;
+        this._cachedRevision = -1;
+        this._deps = [];
+        this.hits = 0;
+    }
+    get value() {
+        if (this.revision > this._cachedRevision) {
+            const { fn } = this;
+            const currentTracker = /* @__PURE__ */ new Set();
+            const prevTracker = CURRENT_TRACKER;
+            CURRENT_TRACKER = currentTracker;
+            this._cachedValue = fn();
+            CURRENT_TRACKER = prevTracker;
+            this.hits++;
+            this._deps = Array.from(currentTracker);
+            this._cachedRevision = this.revision;
+        }
+        CURRENT_TRACKER?.add(this);
+        return this._cachedValue;
+    }
+    get revision() {
+        return Math.max(...this._deps.map((d)=>d.revision), 0);
+    }
+};
+function getValue(cell) {
+    if (!(cell instanceof Cell)) {
+        console.warn("Not a valid cell! ", cell);
+    }
+    return cell.value;
+}
+function setValue(storage, value) {
+    if (!(storage instanceof Cell)) {
+        throw new TypeError("setValue must be passed a tracked store created with `createStorage`.");
+    }
+    storage.value = storage._lastValue = value;
+}
+function createCell(initialValue, isEqual = tripleEq) {
+    return new Cell(initialValue, isEqual);
+}
+function createCache(fn) {
+    assertIsFunction(fn, "the first parameter to `createCache` must be a function");
+    return new TrackingCache(fn);
+}
+// src/autotrackMemoize/tracking.ts
+var neverEq = (a, b)=>false;
+function createTag() {
+    return createCell(null, neverEq);
+}
+function dirtyTag(tag, value) {
+    setValue(tag, value);
+}
+var consumeCollection = (node)=>{
+    let tag = node.collectionTag;
+    if (tag === null) {
+        tag = node.collectionTag = createTag();
+    }
+    getValue(tag);
+};
+var dirtyCollection = (node)=>{
+    const tag = node.collectionTag;
+    if (tag !== null) {
+        dirtyTag(tag, null);
+    }
+};
+// src/autotrackMemoize/proxy.ts
+var REDUX_PROXY_LABEL = Symbol();
+var nextId = 0;
+var proto = Object.getPrototypeOf({});
+var ObjectTreeNode = class {
+    constructor(value){
+        this.value = value;
+        this.value = value;
+        this.tag.value = value;
+    }
+    proxy = new Proxy(this, objectProxyHandler);
+    tag = createTag();
+    tags = {};
+    children = {};
+    collectionTag = null;
+    id = nextId++;
+};
+var objectProxyHandler = {
+    get (node, key) {
+        function calculateResult() {
+            const { value } = node;
+            const childValue = Reflect.get(value, key);
+            if (typeof key === "symbol") {
+                return childValue;
+            }
+            if (key in proto) {
+                return childValue;
+            }
+            if (typeof childValue === "object" && childValue !== null) {
+                let childNode = node.children[key];
+                if (childNode === void 0) {
+                    childNode = node.children[key] = createNode(childValue);
+                }
+                if (childNode.tag) {
+                    getValue(childNode.tag);
+                }
+                return childNode.proxy;
+            } else {
+                let tag = node.tags[key];
+                if (tag === void 0) {
+                    tag = node.tags[key] = createTag();
+                    tag.value = childValue;
+                }
+                getValue(tag);
+                return childValue;
+            }
+        }
+        const res = calculateResult();
+        return res;
+    },
+    ownKeys (node) {
+        consumeCollection(node);
+        return Reflect.ownKeys(node.value);
+    },
+    getOwnPropertyDescriptor (node, prop) {
+        return Reflect.getOwnPropertyDescriptor(node.value, prop);
+    },
+    has (node, prop) {
+        return Reflect.has(node.value, prop);
+    }
+};
+var ArrayTreeNode = class {
+    constructor(value){
+        this.value = value;
+        this.value = value;
+        this.tag.value = value;
+    }
+    proxy = new Proxy([
+        this
+    ], arrayProxyHandler);
+    tag = createTag();
+    tags = {};
+    children = {};
+    collectionTag = null;
+    id = nextId++;
+};
+var arrayProxyHandler = {
+    get ([node], key) {
+        if (key === "length") {
+            consumeCollection(node);
+        }
+        return objectProxyHandler.get(node, key);
+    },
+    ownKeys ([node]) {
+        return objectProxyHandler.ownKeys(node);
+    },
+    getOwnPropertyDescriptor ([node], prop) {
+        return objectProxyHandler.getOwnPropertyDescriptor(node, prop);
+    },
+    has ([node], prop) {
+        return objectProxyHandler.has(node, prop);
+    }
+};
+function createNode(value) {
+    if (Array.isArray(value)) {
+        return new ArrayTreeNode(value);
+    }
+    return new ObjectTreeNode(value);
+}
+function updateNode(node, newValue) {
+    const { value, tags, children } = node;
+    node.value = newValue;
+    if (Array.isArray(value) && Array.isArray(newValue) && value.length !== newValue.length) {
+        dirtyCollection(node);
+    } else {
+        if (value !== newValue) {
+            let oldKeysSize = 0;
+            let newKeysSize = 0;
+            let anyKeysAdded = false;
+            for(const _key in value){
+                oldKeysSize++;
+            }
+            for(const key in newValue){
+                newKeysSize++;
+                if (!(key in value)) {
+                    anyKeysAdded = true;
+                    break;
+                }
+            }
+            const isDifferent = anyKeysAdded || oldKeysSize !== newKeysSize;
+            if (isDifferent) {
+                dirtyCollection(node);
+            }
+        }
+    }
+    for(const key in tags){
+        const childValue = value[key];
+        const newChildValue = newValue[key];
+        if (childValue !== newChildValue) {
+            dirtyCollection(node);
+            dirtyTag(tags[key], newChildValue);
+        }
+        if (typeof newChildValue === "object" && newChildValue !== null) {
+            delete tags[key];
+        }
+    }
+    for(const key in children){
+        const childNode = children[key];
+        const newChildValue = newValue[key];
+        const childValue = childNode.value;
+        if (childValue === newChildValue) {
+            continue;
+        } else if (typeof newChildValue === "object" && newChildValue !== null) {
+            updateNode(childNode, newChildValue);
+        } else {
+            deleteNode(childNode);
+            delete children[key];
+        }
+    }
+}
+function deleteNode(node) {
+    if (node.tag) {
+        dirtyTag(node.tag, null);
+    }
+    dirtyCollection(node);
+    for(const key in node.tags){
+        dirtyTag(node.tags[key], null);
+    }
+    for(const key in node.children){
+        deleteNode(node.children[key]);
+    }
+}
+// src/lruMemoize.ts
+function createSingletonCache(equals) {
+    let entry;
+    return {
+        get (key) {
+            if (entry && equals(entry.key, key)) {
+                return entry.value;
+            }
+            return NOT_FOUND;
+        },
+        put (key, value) {
+            entry = {
+                key,
+                value
+            };
+        },
+        getEntries () {
+            return entry ? [
+                entry
+            ] : [];
+        },
+        clear () {
+            entry = void 0;
+        }
+    };
+}
+function createLruCache(maxSize, equals) {
+    let entries = [];
+    function get(key) {
+        const cacheIndex = entries.findIndex((entry)=>equals(key, entry.key));
+        if (cacheIndex > -1) {
+            const entry = entries[cacheIndex];
+            if (cacheIndex > 0) {
+                entries.splice(cacheIndex, 1);
+                entries.unshift(entry);
+            }
+            return entry.value;
+        }
+        return NOT_FOUND;
+    }
+    function put(key, value) {
+        if (get(key) === NOT_FOUND) {
+            entries.unshift({
+                key,
+                value
+            });
+            if (entries.length > maxSize) {
+                entries.pop();
+            }
+        }
+    }
+    function getEntries() {
+        return entries;
+    }
+    function clear() {
+        entries = [];
+    }
+    return {
+        get,
+        put,
+        getEntries,
+        clear
+    };
+}
+var referenceEqualityCheck = (a, b)=>a === b;
+function createCacheKeyComparator(equalityCheck) {
+    return function areArgumentsShallowlyEqual(prev, next) {
+        if (prev === null || next === null || prev.length !== next.length) {
+            return false;
+        }
+        const { length } = prev;
+        for(let i = 0; i < length; i++){
+            if (!equalityCheck(prev[i], next[i])) {
+                return false;
+            }
+        }
+        return true;
+    };
+}
+function lruMemoize(func, equalityCheckOrOptions) {
+    const providedOptions = typeof equalityCheckOrOptions === "object" ? equalityCheckOrOptions : {
+        equalityCheck: equalityCheckOrOptions
+    };
+    const { equalityCheck = referenceEqualityCheck, maxSize = 1, resultEqualityCheck } = providedOptions;
+    const comparator = createCacheKeyComparator(equalityCheck);
+    let resultsCount = 0;
+    const cache = maxSize <= 1 ? createSingletonCache(comparator) : createLruCache(maxSize, comparator);
+    function memoized() {
+        let value = cache.get(arguments);
+        if (value === NOT_FOUND) {
+            value = func.apply(null, arguments);
+            resultsCount++;
+            if (resultEqualityCheck) {
+                const entries = cache.getEntries();
+                const matchingEntry = entries.find((entry)=>resultEqualityCheck(entry.value, value));
+                if (matchingEntry) {
+                    value = matchingEntry.value;
+                    resultsCount !== 0 && resultsCount--;
+                }
+            }
+            cache.put(arguments, value);
+        }
+        return value;
+    }
+    memoized.clearCache = ()=>{
+        cache.clear();
+        memoized.resetResultsCount();
+    };
+    memoized.resultsCount = ()=>resultsCount;
+    memoized.resetResultsCount = ()=>{
+        resultsCount = 0;
+    };
+    return memoized;
+}
+// src/autotrackMemoize/autotrackMemoize.ts
+function autotrackMemoize(func) {
+    const node = createNode([]);
+    let lastArgs = null;
+    const shallowEqual = createCacheKeyComparator(referenceEqualityCheck);
+    const cache = createCache(()=>{
+        const res = func.apply(null, node.proxy);
+        return res;
+    });
+    function memoized() {
+        if (!shallowEqual(lastArgs, arguments)) {
+            updateNode(node, arguments);
+            lastArgs = arguments;
+        }
+        return cache.value;
+    }
+    memoized.clearCache = ()=>{
+        return cache.clear();
+    };
+    return memoized;
+}
+// src/weakMapMemoize.ts
+var StrongRef = class {
+    constructor(value){
+        this.value = value;
+    }
+    deref() {
+        return this.value;
+    }
+};
+var Ref = typeof WeakRef !== "undefined" ? WeakRef : StrongRef;
+var UNTERMINATED = 0;
+var TERMINATED = 1;
+function createCacheNode() {
+    return {
+        s: UNTERMINATED,
+        v: void 0,
+        o: null,
+        p: null
+    };
+}
+function weakMapMemoize(func, options = {}) {
+    let fnNode = createCacheNode();
+    const { resultEqualityCheck } = options;
+    let lastResult;
+    let resultsCount = 0;
+    function memoized() {
+        let cacheNode = fnNode;
+        const { length } = arguments;
+        for(let i = 0, l = length; i < l; i++){
+            const arg = arguments[i];
+            if (typeof arg === "function" || typeof arg === "object" && arg !== null) {
+                let objectCache = cacheNode.o;
+                if (objectCache === null) {
+                    cacheNode.o = objectCache = /* @__PURE__ */ new WeakMap();
+                }
+                const objectNode = objectCache.get(arg);
+                if (objectNode === void 0) {
+                    cacheNode = createCacheNode();
+                    objectCache.set(arg, cacheNode);
+                } else {
+                    cacheNode = objectNode;
+                }
+            } else {
+                let primitiveCache = cacheNode.p;
+                if (primitiveCache === null) {
+                    cacheNode.p = primitiveCache = /* @__PURE__ */ new Map();
+                }
+                const primitiveNode = primitiveCache.get(arg);
+                if (primitiveNode === void 0) {
+                    cacheNode = createCacheNode();
+                    primitiveCache.set(arg, cacheNode);
+                } else {
+                    cacheNode = primitiveNode;
+                }
+            }
+        }
+        const terminatedNode = cacheNode;
+        let result;
+        if (cacheNode.s === TERMINATED) {
+            result = cacheNode.v;
+        } else {
+            result = func.apply(null, arguments);
+            resultsCount++;
+            if (resultEqualityCheck) {
+                const lastResultValue = lastResult?.deref?.() ?? lastResult;
+                if (lastResultValue != null && resultEqualityCheck(lastResultValue, result)) {
+                    result = lastResultValue;
+                    resultsCount !== 0 && resultsCount--;
+                }
+                const needsWeakRef = typeof result === "object" && result !== null || typeof result === "function";
+                lastResult = needsWeakRef ? new Ref(result) : result;
+            }
+        }
+        terminatedNode.s = TERMINATED;
+        terminatedNode.v = result;
+        return result;
+    }
+    memoized.clearCache = ()=>{
+        fnNode = createCacheNode();
+        memoized.resetResultsCount();
+    };
+    memoized.resultsCount = ()=>resultsCount;
+    memoized.resetResultsCount = ()=>{
+        resultsCount = 0;
+    };
+    return memoized;
+}
+// src/createSelectorCreator.ts
+function createSelectorCreator(memoizeOrOptions, ...memoizeOptionsFromArgs) {
+    const createSelectorCreatorOptions = typeof memoizeOrOptions === "function" ? {
+        memoize: memoizeOrOptions,
+        memoizeOptions: memoizeOptionsFromArgs
+    } : memoizeOrOptions;
+    const createSelector2 = (...createSelectorArgs)=>{
+        let recomputations = 0;
+        let dependencyRecomputations = 0;
+        let lastResult;
+        let directlyPassedOptions = {};
+        let resultFunc = createSelectorArgs.pop();
+        if (typeof resultFunc === "object") {
+            directlyPassedOptions = resultFunc;
+            resultFunc = createSelectorArgs.pop();
+        }
+        assertIsFunction(resultFunc, `createSelector expects an output function after the inputs, but received: [${typeof resultFunc}]`);
+        const combinedOptions = {
+            ...createSelectorCreatorOptions,
+            ...directlyPassedOptions
+        };
+        const { memoize, memoizeOptions = [], argsMemoize = weakMapMemoize, argsMemoizeOptions = [], devModeChecks = {} } = combinedOptions;
+        const finalMemoizeOptions = ensureIsArray(memoizeOptions);
+        const finalArgsMemoizeOptions = ensureIsArray(argsMemoizeOptions);
+        const dependencies = getDependencies(createSelectorArgs);
+        const memoizedResultFunc = memoize(function recomputationWrapper() {
+            recomputations++;
+            return resultFunc.apply(null, arguments);
+        }, ...finalMemoizeOptions);
+        let firstRun = true;
+        const selector = argsMemoize(function dependenciesChecker() {
+            dependencyRecomputations++;
+            const inputSelectorResults = collectInputSelectorResults(dependencies, arguments);
+            lastResult = memoizedResultFunc.apply(null, inputSelectorResults);
+            if ("TURBOPACK compile-time truthy", 1) {
+                const { identityFunctionCheck, inputStabilityCheck } = getDevModeChecksExecutionInfo(firstRun, devModeChecks);
+                if (identityFunctionCheck.shouldRun) {
+                    identityFunctionCheck.run(resultFunc, inputSelectorResults, lastResult);
+                }
+                if (inputStabilityCheck.shouldRun) {
+                    const inputSelectorResultsCopy = collectInputSelectorResults(dependencies, arguments);
+                    inputStabilityCheck.run({
+                        inputSelectorResults,
+                        inputSelectorResultsCopy
+                    }, {
+                        memoize,
+                        memoizeOptions: finalMemoizeOptions
+                    }, arguments);
+                }
+                if (firstRun) firstRun = false;
+            }
+            return lastResult;
+        }, ...finalArgsMemoizeOptions);
+        return Object.assign(selector, {
+            resultFunc,
+            memoizedResultFunc,
+            dependencies,
+            dependencyRecomputations: ()=>dependencyRecomputations,
+            resetDependencyRecomputations: ()=>{
+                dependencyRecomputations = 0;
+            },
+            lastResult: ()=>lastResult,
+            recomputations: ()=>recomputations,
+            resetRecomputations: ()=>{
+                recomputations = 0;
+            },
+            memoize,
+            argsMemoize
+        });
+    };
+    Object.assign(createSelector2, {
+        withTypes: ()=>createSelector2
+    });
+    return createSelector2;
+}
+var createSelector = /* @__PURE__ */ createSelectorCreator(weakMapMemoize);
+// src/createStructuredSelector.ts
+var createStructuredSelector = Object.assign((inputSelectorsObject, selectorCreator = createSelector)=>{
+    assertIsObject(inputSelectorsObject, `createStructuredSelector expects first argument to be an object where each property is a selector, instead received a ${typeof inputSelectorsObject}`);
+    const inputSelectorKeys = Object.keys(inputSelectorsObject);
+    const dependencies = inputSelectorKeys.map((key)=>inputSelectorsObject[key]);
+    const structuredSelector = selectorCreator(dependencies, (...inputSelectorResults)=>{
+        return inputSelectorResults.reduce((composition, value, index)=>{
+            composition[inputSelectorKeys[index]] = value;
+            return composition;
+        }, {});
+    });
+    return structuredSelector;
+}, {
+    withTypes: ()=>createStructuredSelector
+});
+;
+ //# sourceMappingURL=reselect.mjs.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/createSelector.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createSelector",
+    ()=>createSelector,
+    "createSelectorMemoized",
+    ()=>createSelectorMemoized
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$reselect$2f$dist$2f$reselect$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/reselect/dist/reselect.mjs [app-ssr] (ecmascript)");
+;
+;
+/* eslint-disable no-underscore-dangle */ // __cacheKey__
+const reselectCreateSelector = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$reselect$2f$dist$2f$reselect$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelectorCreator"])({
+    memoize: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$reselect$2f$dist$2f$reselect$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["lruMemoize"],
+    memoizeOptions: {
+        maxSize: 1,
+        equalityCheck: Object.is
+    }
+});
+const createSelector = (a, b, c, d, e, f, ...other)=>{
+    if (other.length > 0) {
+        throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Unsupported number of selectors' : "TURBOPACK unreachable");
+    }
+    let selector;
+    if (a && b && c && d && e && f) {
+        selector = (state, a1, a2, a3)=>{
+            const va = a(state, a1, a2, a3);
+            const vb = b(state, a1, a2, a3);
+            const vc = c(state, a1, a2, a3);
+            const vd = d(state, a1, a2, a3);
+            const ve = e(state, a1, a2, a3);
+            return f(va, vb, vc, vd, ve, a1, a2, a3);
+        };
+    } else if (a && b && c && d && e) {
+        selector = (state, a1, a2, a3)=>{
+            const va = a(state, a1, a2, a3);
+            const vb = b(state, a1, a2, a3);
+            const vc = c(state, a1, a2, a3);
+            const vd = d(state, a1, a2, a3);
+            return e(va, vb, vc, vd, a1, a2, a3);
+        };
+    } else if (a && b && c && d) {
+        selector = (state, a1, a2, a3)=>{
+            const va = a(state, a1, a2, a3);
+            const vb = b(state, a1, a2, a3);
+            const vc = c(state, a1, a2, a3);
+            return d(va, vb, vc, a1, a2, a3);
+        };
+    } else if (a && b && c) {
+        selector = (state, a1, a2, a3)=>{
+            const va = a(state, a1, a2, a3);
+            const vb = b(state, a1, a2, a3);
+            return c(va, vb, a1, a2, a3);
+        };
+    } else if (a && b) {
+        selector = (state, a1, a2, a3)=>{
+            const va = a(state, a1, a2, a3);
+            return b(va, a1, a2, a3);
+        };
+    } else if (a) {
+        selector = a;
+    } else {
+        throw /* minify-error-disabled */ new Error('Missing arguments');
+    }
+    return selector;
+};
+const createSelectorMemoized = (...selectors)=>{
+    const cache = new WeakMap();
+    let nextCacheId = 1;
+    const combiner = selectors[selectors.length - 1];
+    const nSelectors = selectors.length - 1 || 1;
+    // (s1, s2, ..., sN, a1, a2, a3) => { ... }
+    const argsLength = combiner.length - nSelectors;
+    if (argsLength > 3) {
+        throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Unsupported number of arguments' : "TURBOPACK unreachable");
+    }
+    const selector = (state, a1, a2, a3)=>{
+        let cacheKey = state.__cacheKey__;
+        if (!cacheKey) {
+            cacheKey = {
+                id: nextCacheId
+            };
+            state.__cacheKey__ = cacheKey;
+            nextCacheId += 1;
+        }
+        let fn = cache.get(cacheKey);
+        if (!fn) {
+            let reselectArgs = selectors;
+            const selectorArgs = [
+                undefined,
+                undefined,
+                undefined
+            ];
+            switch(argsLength){
+                case 0:
+                    break;
+                case 1:
+                    {
+                        reselectArgs = [
+                            ...selectors.slice(0, -1),
+                            ()=>selectorArgs[0],
+                            combiner
+                        ];
+                        break;
+                    }
+                case 2:
+                    {
+                        reselectArgs = [
+                            ...selectors.slice(0, -1),
+                            ()=>selectorArgs[0],
+                            ()=>selectorArgs[1],
+                            combiner
+                        ];
+                        break;
+                    }
+                case 3:
+                    {
+                        reselectArgs = [
+                            ...selectors.slice(0, -1),
+                            ()=>selectorArgs[0],
+                            ()=>selectorArgs[1],
+                            ()=>selectorArgs[2],
+                            combiner
+                        ];
+                        break;
+                    }
+                default:
+                    throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Unsupported number of arguments' : "TURBOPACK unreachable");
+            }
+            fn = reselectCreateSelector(...reselectArgs);
+            fn.selectorArgs = selectorArgs;
+            cache.set(cacheKey, fn);
+        }
+        fn.selectorArgs[0] = a1;
+        fn.selectorArgs[1] = a2;
+        fn.selectorArgs[2] = a3;
+        // prettier-ignore
+        switch(argsLength){
+            case 0:
+                return fn(state);
+            case 1:
+                return fn(state, a1);
+            case 2:
+                return fn(state, a1, a2);
+            case 3:
+                return fn(state, a1, a2, a3);
+            default:
+                throw /* minify-error-disabled */ new Error('unreachable');
+        }
+    };
+    return selector;
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim.development.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+/**
+ * @license React
+ * use-sync-external-store-shim.development.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */ "production" !== ("TURBOPACK compile-time value", "development") && function() {
+    function is(x, y) {
+        return x === y && (0 !== x || 1 / x === 1 / y) || x !== x && y !== y;
+    }
+    function useSyncExternalStore$2(subscribe, getSnapshot) {
+        didWarnOld18Alpha || void 0 === React.startTransition || (didWarnOld18Alpha = !0, console.error("You are using an outdated, pre-release alpha of React 18 that does not support useSyncExternalStore. The use-sync-external-store shim will not work correctly. Upgrade to a newer pre-release."));
+        var value = getSnapshot();
+        if (!didWarnUncachedGetSnapshot) {
+            var cachedValue = getSnapshot();
+            objectIs(value, cachedValue) || (console.error("The result of getSnapshot should be cached to avoid an infinite loop"), didWarnUncachedGetSnapshot = !0);
+        }
+        cachedValue = useState({
+            inst: {
+                value: value,
+                getSnapshot: getSnapshot
+            }
+        });
+        var inst = cachedValue[0].inst, forceUpdate = cachedValue[1];
+        useLayoutEffect(function() {
+            inst.value = value;
+            inst.getSnapshot = getSnapshot;
+            checkIfSnapshotChanged(inst) && forceUpdate({
+                inst: inst
+            });
+        }, [
+            subscribe,
+            value,
+            getSnapshot
+        ]);
+        useEffect(function() {
+            checkIfSnapshotChanged(inst) && forceUpdate({
+                inst: inst
+            });
+            return subscribe(function() {
+                checkIfSnapshotChanged(inst) && forceUpdate({
+                    inst: inst
+                });
+            });
+        }, [
+            subscribe
+        ]);
+        useDebugValue(value);
+        return value;
+    }
+    function checkIfSnapshotChanged(inst) {
+        var latestGetSnapshot = inst.getSnapshot;
+        inst = inst.value;
+        try {
+            var nextValue = latestGetSnapshot();
+            return !objectIs(inst, nextValue);
+        } catch (error) {
+            return !0;
+        }
+    }
+    function useSyncExternalStore$1(subscribe, getSnapshot) {
+        return getSnapshot();
+    }
+    "undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart(Error());
+    var React = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)"), objectIs = "function" === typeof Object.is ? Object.is : is, useState = React.useState, useEffect = React.useEffect, useLayoutEffect = React.useLayoutEffect, useDebugValue = React.useDebugValue, didWarnOld18Alpha = !1, didWarnUncachedGetSnapshot = !1, shim = ("TURBOPACK compile-time truthy", 1) ? useSyncExternalStore$1 : "TURBOPACK unreachable";
+    exports.useSyncExternalStore = void 0 !== React.useSyncExternalStore ? React.useSyncExternalStore : shim;
+    "undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStop && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStop(Error());
+}();
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/shim/index.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+;
+else {
+    module.exports = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim.development.js [app-ssr] (ecmascript)");
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim/with-selector.development.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+/**
+ * @license React
+ * use-sync-external-store-shim/with-selector.development.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */ "production" !== ("TURBOPACK compile-time value", "development") && function() {
+    function is(x, y) {
+        return x === y && (0 !== x || 1 / x === 1 / y) || x !== x && y !== y;
+    }
+    "undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart(Error());
+    var React = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)"), shim = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/shim/index.js [app-ssr] (ecmascript)"), objectIs = "function" === typeof Object.is ? Object.is : is, useSyncExternalStore = shim.useSyncExternalStore, useRef = React.useRef, useEffect = React.useEffect, useMemo = React.useMemo, useDebugValue = React.useDebugValue;
+    exports.useSyncExternalStoreWithSelector = function(subscribe, getSnapshot, getServerSnapshot, selector, isEqual) {
+        var instRef = useRef(null);
+        if (null === instRef.current) {
+            var inst = {
+                hasValue: !1,
+                value: null
+            };
+            instRef.current = inst;
+        } else inst = instRef.current;
+        instRef = useMemo(function() {
+            function memoizedSelector(nextSnapshot) {
+                if (!hasMemo) {
+                    hasMemo = !0;
+                    memoizedSnapshot = nextSnapshot;
+                    nextSnapshot = selector(nextSnapshot);
+                    if (void 0 !== isEqual && inst.hasValue) {
+                        var currentSelection = inst.value;
+                        if (isEqual(currentSelection, nextSnapshot)) return memoizedSelection = currentSelection;
+                    }
+                    return memoizedSelection = nextSnapshot;
+                }
+                currentSelection = memoizedSelection;
+                if (objectIs(memoizedSnapshot, nextSnapshot)) return currentSelection;
+                var nextSelection = selector(nextSnapshot);
+                if (void 0 !== isEqual && isEqual(currentSelection, nextSelection)) return memoizedSnapshot = nextSnapshot, currentSelection;
+                memoizedSnapshot = nextSnapshot;
+                return memoizedSelection = nextSelection;
+            }
+            var hasMemo = !1, memoizedSnapshot, memoizedSelection, maybeGetServerSnapshot = void 0 === getServerSnapshot ? null : getServerSnapshot;
+            return [
+                function() {
+                    return memoizedSelector(getSnapshot());
+                },
+                null === maybeGetServerSnapshot ? void 0 : function() {
+                    return memoizedSelector(maybeGetServerSnapshot());
+                }
+            ];
+        }, [
+            getSnapshot,
+            getServerSnapshot,
+            selector,
+            isEqual
+        ]);
+        var value = useSyncExternalStore(subscribe, instRef[0], instRef[1]);
+        useEffect(function() {
+            inst.hasValue = !0;
+            inst.value = value;
+        }, [
+            value
+        ]);
+        useDebugValue(value);
+        return value;
+    };
+    "undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStop && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStop(Error());
+}();
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/shim/with-selector.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
+"use strict";
+
+if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+;
+else {
+    module.exports = __turbopack_context__.r("[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim/with-selector.development.js [app-ssr] (ecmascript)");
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/reactVersion.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "isReactVersionAtLeast",
+    ()=>isReactVersionAtLeast
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+;
+const majorVersion = parseInt(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["version"], 10);
+function isReactVersionAtLeast(reactVersionToCheck) {
+    return majorVersion >= reactVersionToCheck;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/useStore.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useStore",
+    ()=>useStore
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+/* We need to import the shim because React 17 does not support the `useSyncExternalStore` API.
+ * More info: https://github.com/mui/mui-x/issues/18303#issuecomment-2958392341 */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$use$2d$sync$2d$external$2d$store$2f$shim$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/shim/index.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$use$2d$sync$2d$external$2d$store$2f$shim$2f$with$2d$selector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/use-sync-external-store/shim/with-selector.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$reactVersion$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/reactVersion.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/fastHooks.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+;
+/* Some tests fail in R18 with the raw useSyncExternalStore. It may be possible to make it work
+ * but for now we only enable it for R19+. */ const canUseRawUseSyncExternalStore = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$reactVersion$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isReactVersionAtLeast"])(19);
+const useStoreImplementation = canUseRawUseSyncExternalStore ? useStoreFast : useStoreLegacy;
+function useStore(store, selector, a1, a2, a3) {
+    return useStoreImplementation(store, selector, a1, a2, a3);
+}
+function useStoreR19(store, selector, a1, a2, a3) {
+    const getSelection = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"](()=>selector(store.getSnapshot(), a1, a2, a3), [
+        store,
+        selector,
+        a1,
+        a2,
+        a3
+    ]);
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$use$2d$sync$2d$external$2d$store$2f$shim$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSyncExternalStore"])(store.subscribe, getSelection, getSelection);
+}
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["register"])({
+    before (instance) {
+        instance.syncIndex = 0;
+        if (!instance.didInitialize) {
+            instance.syncTick = 1;
+            instance.syncHooks = [];
+            instance.didChangeStore = true;
+            instance.getSnapshot = ()=>{
+                let didChange = false;
+                for(let i = 0; i < instance.syncHooks.length; i += 1){
+                    const hook = instance.syncHooks[i];
+                    const value = hook.selector(hook.store.state, hook.a1, hook.a2, hook.a3);
+                    if (hook.didChange || !Object.is(hook.value, value)) {
+                        didChange = true;
+                        hook.value = value;
+                        hook.didChange = false;
+                    }
+                }
+                if (didChange) {
+                    instance.syncTick += 1;
+                }
+                return instance.syncTick;
+            };
+        }
+    },
+    after (instance) {
+        if (instance.syncHooks.length > 0) {
+            if (instance.didChangeStore) {
+                instance.didChangeStore = false;
+                instance.subscribe = (onStoreChange)=>{
+                    const stores = new Set();
+                    for (const hook of instance.syncHooks){
+                        stores.add(hook.store);
+                    }
+                    const unsubscribes = [];
+                    for (const store of stores){
+                        unsubscribes.push(store.subscribe(onStoreChange));
+                    }
+                    return ()=>{
+                        for (const unsubscribe of unsubscribes){
+                            unsubscribe();
+                        }
+                    };
+                };
+            }
+            // eslint-disable-next-line react-hooks/rules-of-hooks
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$use$2d$sync$2d$external$2d$store$2f$shim$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSyncExternalStore"])(instance.subscribe, instance.getSnapshot, instance.getSnapshot);
+        }
+    }
+});
+function useStoreFast(store, selector, a1, a2, a3) {
+    const instance = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getInstance"])();
+    if (!instance) {
+        // eslint-disable-next-line react-hooks/rules-of-hooks
+        return useStoreR19(store, selector, a1, a2, a3);
+    }
+    const index = instance.syncIndex;
+    instance.syncIndex += 1;
+    let hook;
+    if (!instance.didInitialize) {
+        hook = {
+            store,
+            selector,
+            a1,
+            a2,
+            a3,
+            value: selector(store.getSnapshot(), a1, a2, a3),
+            didChange: false
+        };
+        instance.syncHooks.push(hook);
+    } else {
+        hook = instance.syncHooks[index];
+        if (hook.store !== store || hook.selector !== selector || !Object.is(hook.a1, a1) || !Object.is(hook.a2, a2) || !Object.is(hook.a3, a3)) {
+            if (hook.store !== store) {
+                instance.didChangeStore = true;
+            }
+            hook.store = store;
+            hook.selector = selector;
+            hook.a1 = a1;
+            hook.a2 = a2;
+            hook.a3 = a3;
+            hook.didChange = true;
+        }
+    }
+    return hook.value;
+}
+function useStoreLegacy(store, selector, a1, a2, a3) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$use$2d$sync$2d$external$2d$store$2f$shim$2f$with$2d$selector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSyncExternalStoreWithSelector"])(store.subscribe, store.getSnapshot, store.getSnapshot, (state)=>selector(state, a1, a2, a3));
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/Store.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Store",
+    ()=>Store
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$useStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/useStore.js [app-ssr] (ecmascript)");
+;
+class Store {
+    /**
+   * The current state of the store.
+   * This property is updated immediately when the state changes as a result of calling {@link setState}, {@link update}, or {@link set}.
+   * To subscribe to state changes, use the {@link useState} method. The value returned by {@link useState} is updated after the component renders (similarly to React's useState).
+   * The values can be used directly (to avoid subscribing to the store) in effects or event handlers.
+   *
+   * Do not modify properties in state directly. Instead, use the provided methods to ensure proper state management and listener notification.
+   */ // Internal state to handle recursive `setState()` calls
+    constructor(state){
+        this.state = state;
+        this.listeners = new Set();
+        this.updateTick = 0;
+    }
+    /**
+   * Registers a listener that will be called whenever the store's state changes.
+   *
+   * @param fn The listener function to be called on state changes.
+   * @returns A function to unsubscribe the listener.
+   */ subscribe = (fn)=>{
+        this.listeners.add(fn);
+        return ()=>{
+            this.listeners.delete(fn);
+        };
+    };
+    /**
+   * Returns the current state of the store.
+   */ getSnapshot = ()=>{
+        return this.state;
+    };
+    /**
+   * Updates the entire store's state and notifies all registered listeners.
+   *
+   * @param newState The new state to set for the store.
+   */ setState(newState) {
+        if (this.state === newState) {
+            return;
+        }
+        this.state = newState;
+        this.updateTick += 1;
+        const currentTick = this.updateTick;
+        for (const listener of this.listeners){
+            if (currentTick !== this.updateTick) {
+                // If the tick has changed, a recursive `setState` call has been made,
+                // and it has already notified all listeners.
+                return;
+            }
+            listener(newState);
+        }
+    }
+    /**
+   * Merges the provided changes into the current state and notifies listeners if there are changes.
+   *
+   * @param changes An object containing the changes to apply to the current state.
+   */ update(changes) {
+        for(const key in changes){
+            if (!Object.is(this.state[key], changes[key])) {
+                this.setState({
+                    ...this.state,
+                    ...changes
+                });
+                return;
+            }
+        }
+    }
+    /**
+   * Sets a specific key in the store's state to a new value and notifies listeners if the value has changed.
+   *
+   * @param key The key in the store's state to update.
+   * @param value The new value to set for the specified key.
+   */ set(key, value) {
+        if (!Object.is(this.state[key], value)) {
+            this.setState({
+                ...this.state,
+                [key]: value
+            });
+        }
+    }
+    /**
+   * Gives the state a new reference and updates all registered listeners.
+   */ notifyAll() {
+        const newState = {
+            ...this.state
+        };
+        this.setState(newState);
+    }
+    use(selector, a1, a2, a3) {
+        // eslint-disable-next-line react-hooks/rules-of-hooks
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$useStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStore"])(this, selector, a1, a2, a3);
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/ReactStore.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ReactStore",
+    ()=>ReactStore
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$Store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/Store.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$useStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/useStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+/* False positives - ESLint thinks we're calling a hook from a class component. */ /* eslint-disable react-hooks/rules-of-hooks */ 'use client';
+;
+;
+;
+;
+;
+;
+class ReactStore extends __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$Store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Store"] {
+    /**
+   * Creates a new ReactStore instance.
+   *
+   * @param state Initial state of the store.
+   * @param context Non-reactive context values.
+   * @param selectors Optional selectors for use with `useState`.
+   */ constructor(state, context = {}, selectors){
+        super(state);
+        this.context = context;
+        this.selectors = selectors;
+    }
+    /**
+   * Non-reactive values such as refs, callbacks, etc.
+   */ /**
+   * Synchronizes a single external value into the store.
+   *
+   * Note that the while the value in `state` is updated immediately, the value returned
+   * by `useState` is updated before the next render (similarly to React's `useState`).
+   */ useSyncedValue(key, value) {
+        __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDebugValue"](key);
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+            if (this.state[key] !== value) {
+                this.set(key, value);
+            }
+        }, [
+            key,
+            value
+        ]);
+    }
+    /**
+   * Synchronizes a single external value into the store and
+   * cleans it up (sets to `undefined`) on unmount.
+   *
+   * Note that the while the value in `state` is updated immediately, the value returned
+   * by `useState` is updated before the next render (similarly to React's `useState`).
+   */ useSyncedValueWithCleanup(key, value) {
+        // eslint-disable-next-line consistent-this
+        const store = this;
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+            if (store.state[key] !== value) {
+                store.set(key, value);
+            }
+            return ()=>{
+                store.set(key, undefined);
+            };
+        }, [
+            store,
+            key,
+            value
+        ]);
+    }
+    /**
+   * Synchronizes multiple external values into the store.
+   *
+   * Note that the while the values in `state` are updated immediately, the values returned
+   * by `useState` are updated before the next render (similarly to React's `useState`).
+   */ useSyncedValues(statePart) {
+        // eslint-disable-next-line consistent-this
+        const store = this;
+        if ("TURBOPACK compile-time truthy", 1) {
+            // Check that an object with the same shape is passed on every render
+            __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDebugValue"](statePart, (p)=>Object.keys(p));
+            const keys = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](Object.keys(statePart)).current;
+            const nextKeys = Object.keys(statePart);
+            if (keys.length !== nextKeys.length || keys.some((key, index)=>key !== nextKeys[index])) {
+                console.error('ReactStore.useSyncedValues expects the same prop keys on every render. Keys should be stable.');
+            }
+        }
+        const dependencies = Object.values(statePart);
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+            store.update(statePart);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+        }, [
+            store,
+            ...dependencies
+        ]);
+    }
+    /**
+   * Registers a controllable prop pair (`controlled`, `defaultValue`) for a specific key. If `controlled`
+   * is non-undefined, the store's state at `key` is updated to match `controlled`.
+   */ useControlledProp(key, controlled) {
+        __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDebugValue"](key);
+        const isControlled = controlled !== undefined;
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+            if (isControlled && !Object.is(this.state[key], controlled)) {
+                // Set the internal state to match the controlled value.
+                super.setState({
+                    ...this.state,
+                    [key]: controlled
+                });
+            }
+        }, [
+            key,
+            controlled,
+            isControlled
+        ]);
+        if ("TURBOPACK compile-time truthy", 1) {
+            // eslint-disable-next-line
+            const cache = this.controlledValues ??= new Map();
+            if (!cache.has(key)) {
+                cache.set(key, isControlled);
+            }
+            const previouslyControlled = cache.get(key);
+            if (previouslyControlled !== undefined && previouslyControlled !== isControlled) {
+                console.error(`A component is changing the ${isControlled ? '' : 'un'}controlled state of ${key.toString()} to be ${isControlled ? 'un' : ''}controlled. Elements should not switch from uncontrolled to controlled (or vice versa).`);
+            }
+        }
+    }
+    /** Gets the current value from the store using a selector with the provided key.
+   *
+   * @param key Key of the selector to use.
+   */ select(key, a1, a2, a3) {
+        const selector = this.selectors[key];
+        return selector(this.state, a1, a2, a3);
+    }
+    /**
+   * Returns a value from the store's state using a selector function.
+   * Used to subscribe to specific parts of the state.
+   * This methods causes a rerender whenever the selected state changes.
+   *
+   * @param key Key of the selector to use.
+   */ useState(key, a1, a2, a3) {
+        __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDebugValue"](key);
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$useStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStore"])(this, this.selectors[key], a1, a2, a3);
+    }
+    /**
+   * Wraps a function with `useStableCallback` to ensure it has a stable reference
+   * and assigns it to the context.
+   *
+   * @param key Key of the event callback. Must be a function in the context.
+   * @param fn Function to assign.
+   */ useContextCallback(key, fn) {
+        __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDebugValue"](key);
+        const stableFunction = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(fn ?? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"]);
+        this.context[key] = stableFunction;
+    }
+    /**
+   * Returns a stable setter function for a specific key in the store's state.
+   * It's commonly used to pass as a ref callback to React elements.
+   *
+   * @param key Key of the state to set.
+   */ useStateSetter(key) {
+        const ref = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](undefined);
+        if (ref.current === undefined) {
+            ref.current = (value)=>{
+                this.set(key, value);
+            };
+        }
+        return ref.current;
+    }
+    /**
+   * Observes changes derived from the store's selectors and calls the listener when the selected value changes.
+   *
+   * @param key Key of the selector to observe.
+   * @param listener Listener function called when the selector result changes.
+   */ observe(selector, listener) {
+        let selectFn;
+        if (typeof selector === 'function') {
+            selectFn = selector;
+        } else {
+            selectFn = this.selectors[selector];
+        }
+        let prevValue = selectFn(this.state);
+        listener(prevValue, prevValue, this);
+        return this.subscribe((nextState)=>{
+            const nextValue = selectFn(nextState);
+            if (!Object.is(prevValue, nextValue)) {
+                const oldValue = prevValue;
+                prevValue = nextValue;
+                listener(nextValue, oldValue, this);
+            }
+        });
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingRootStore.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FloatingRootStore",
+    ()=>FloatingRootStore
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/createSelector.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$ReactStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/ReactStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createEventEmitter$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createEventEmitter.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/event.js [app-ssr] (ecmascript)");
+;
+;
+;
+const selectors = {
+    open: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.open),
+    domReferenceElement: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.domReferenceElement),
+    referenceElement: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.positionReference ?? state.referenceElement),
+    floatingElement: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.floatingElement),
+    floatingId: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.floatingId)
+};
+class FloatingRootStore extends __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$ReactStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ReactStore"] {
+    constructor(options){
+        const { nested, noEmit, onOpenChange, triggerElements, ...initialState } = options;
+        super({
+            ...initialState,
+            positionReference: initialState.referenceElement,
+            domReferenceElement: initialState.referenceElement
+        }, {
+            onOpenChange,
+            dataRef: {
+                current: {}
+            },
+            events: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createEventEmitter$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createEventEmitter"])(),
+            nested,
+            noEmit,
+            triggerElements
+        }, selectors);
+    }
+    /**
+   * Emits the `openchange` event through the internal event emitter and calls the `onOpenChange` handler with the provided arguments.
+   *
+   * @param newOpen The new open state.
+   * @param eventDetails Details about the event that triggered the open state change.
+   */ setOpen = (newOpen, eventDetails)=>{
+        if (!newOpen || !this.state.open || // Prevent a pending hover-open from overwriting a click-open event, while allowing
+        // click events to upgrade a hover-open.
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isClickLikeEvent"])(eventDetails.event)) {
+            this.context.dataRef.current.openEvent = newOpen ? eventDetails.event : undefined;
+        }
+        if (!this.context.noEmit) {
+            const details = {
+                open: newOpen,
+                reason: eventDetails.reason,
+                nativeEvent: eventDetails.event,
+                nested: this.context.nested,
+                triggerElement: eventDetails.trigger
+            };
+            this.context.events.emit('openchange', details);
+        }
+        this.context.onOpenChange?.(newOpen, eventDetails);
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useSyncedFloatingRootContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useSyncedFloatingRootContext",
+    ()=>useSyncedFloatingRootContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useId.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingRootStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingRootStore.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+function useSyncedFloatingRootContext(options) {
+    const { popupStore, noEmit = false, treatPopupAsFloatingElement = false, onOpenChange } = options;
+    const floatingId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
+    const nested = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingParentNodeId"])() != null;
+    const open = popupStore.useState('open');
+    const referenceElement = popupStore.useState('activeTriggerElement');
+    const floatingElement = popupStore.useState(treatPopupAsFloatingElement ? 'popupElement' : 'positionerElement');
+    const triggerElements = popupStore.context.triggerElements;
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(()=>new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingRootStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FloatingRootStore"]({
+            open,
+            referenceElement,
+            floatingElement,
+            triggerElements,
+            onOpenChange,
+            floatingId,
+            nested,
+            noEmit
+        })).current;
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        const valuesToSync = {
+            open,
+            floatingId,
+            referenceElement,
+            floatingElement
+        };
+        if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(referenceElement)) {
+            valuesToSync.domReferenceElement = referenceElement;
+        }
+        if (store.state.positionReference === store.state.referenceElement) {
+            valuesToSync.positionReference = referenceElement;
+        }
+        store.update(valuesToSync);
+    }, [
+        open,
+        floatingId,
+        referenceElement,
+        floatingElement,
+        store
+    ]);
+    // TODO: When `setOpen` is a part of the PopupStore API, we don't need to sync it.
+    store.context.onOpenChange = onOpenChange;
+    store.context.nested = nested;
+    store.context.noEmit = noEmit;
+    return store;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupTriggerMap.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * Data structure to keep track of popup trigger elements by their IDs.
+ * Uses both a set of Elements and a map of IDs to Elements for efficient lookups.
+ */ __turbopack_context__.s([
+    "PopupTriggerMap",
+    ()=>PopupTriggerMap
+]);
+class PopupTriggerMap {
+    constructor(){
+        this.elementsSet = new Set();
+        this.idMap = new Map();
+    }
+    /**
+   * Adds a trigger element with the given ID.
+   *
+   * Note: The provided element is assumed to not be registered under multiple IDs.
+   */ add(id, element) {
+        const existingElement = this.idMap.get(id);
+        if (existingElement === element) {
+            return;
+        }
+        if (existingElement !== undefined) {
+            // We assume that the same element won't be registered under multiple ids.
+            // This is safe considering how useTriggerRegistration is implemented.
+            this.elementsSet.delete(existingElement);
+        }
+        this.elementsSet.add(element);
+        this.idMap.set(id, element);
+        if ("TURBOPACK compile-time truthy", 1) {
+            if (this.elementsSet.size !== this.idMap.size) {
+                throw new Error('Base UI: A trigger element cannot be registered under multiple IDs in PopupTriggerMap.');
+            }
+        }
+    }
+    /**
+   * Removes the trigger element with the given ID.
+   */ delete(id) {
+        const element = this.idMap.get(id);
+        if (element) {
+            this.elementsSet.delete(element);
+            this.idMap.delete(id);
+        }
+    }
+    /**
+   * Whether the given element is registered as a trigger.
+   */ hasElement(element) {
+        return this.elementsSet.has(element);
+    }
+    /**
+   * Whether there is a registered trigger element matching the given predicate.
+   */ hasMatchingElement(predicate) {
+        for (const element of this.elementsSet){
+            if (predicate(element)) {
+                return true;
+            }
+        }
+        return false;
+    }
+    /**
+   * Returns the trigger element associated with the given ID, or undefined if no such element exists.
+   */ getById(id) {
+        return this.idMap.get(id);
+    }
+    /**
+   * Returns an iterable of all registered trigger entries, where each entry is a tuple of [id, element].
+   */ entries() {
+        return this.idMap.entries();
+    }
+    /**
+   * Returns an iterable of all registered trigger elements.
+   */ elements() {
+        return this.elementsSet.values();
+    }
+    /**
+   * Returns the number of registered trigger elements.
+   */ get size() {
+        return this.idMap.size;
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/getEmptyRootContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getEmptyRootContext",
+    ()=>getEmptyRootContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupTriggerMap$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupTriggerMap.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingRootStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingRootStore.js [app-ssr] (ecmascript)");
+;
+;
+function getEmptyRootContext() {
+    return new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingRootStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FloatingRootStore"]({
+        open: false,
+        floatingElement: null,
+        referenceElement: null,
+        triggerElements: new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupTriggerMap$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PopupTriggerMap"](),
+        floatingId: '',
+        nested: false,
+        noEmit: false,
+        onOpenChange: undefined
+    });
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/store.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createInitialPopupStoreState",
+    ()=>createInitialPopupStoreState,
+    "popupStoreSelectors",
+    ()=>popupStoreSelectors
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/createSelector.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$getEmptyRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/getEmptyRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+;
+;
+;
+function createInitialPopupStoreState() {
+    return {
+        open: false,
+        openProp: undefined,
+        mounted: false,
+        transitionStatus: 'idle',
+        floatingRootContext: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$getEmptyRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getEmptyRootContext"])(),
+        preventUnmountingOnClose: false,
+        payload: undefined,
+        activeTriggerId: null,
+        activeTriggerElement: null,
+        triggerIdProp: undefined,
+        popupElement: null,
+        positionerElement: null,
+        activeTriggerProps: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"],
+        inactiveTriggerProps: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"],
+        popupProps: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"]
+    };
+}
+const activeTriggerIdSelector = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.triggerIdProp ?? state.activeTriggerId);
+const popupStoreSelectors = {
+    open: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.openProp ?? state.open),
+    mounted: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.mounted),
+    transitionStatus: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.transitionStatus),
+    floatingRootContext: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.floatingRootContext),
+    preventUnmountingOnClose: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.preventUnmountingOnClose),
+    payload: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.payload),
+    activeTriggerId: activeTriggerIdSelector,
+    activeTriggerElement: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.mounted ? state.activeTriggerElement : null),
+    /**
+   * Whether the trigger with the given ID was used to open the popup.
+   */ isTriggerActive: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state, triggerId)=>triggerId !== undefined && activeTriggerIdSelector(state) === triggerId),
+    /**
+   * Whether the popup is open and was activated by a trigger with the given ID.
+   */ isOpenedByTrigger: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state, triggerId)=>triggerId !== undefined && activeTriggerIdSelector(state) === triggerId && state.open),
+    /**
+   * Whether the popup is mounted and was activated by a trigger with the given ID.
+   */ isMountedByTrigger: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state, triggerId)=>triggerId !== undefined && activeTriggerIdSelector(state) === triggerId && state.mounted),
+    triggerProps: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state, isActive)=>isActive ? state.activeTriggerProps : state.inactiveTriggerProps),
+    popupProps: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.popupProps),
+    popupElement: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.popupElement),
+    positionerElement: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.positionerElement)
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/store/TooltipStore.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipStore",
+    ()=>TooltipStore
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/createSelector.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$ReactStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/store/ReactStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useSyncedFloatingRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useSyncedFloatingRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/store.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupTriggerMap$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupTriggerMap.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+;
+;
+;
+const selectors = {
+    ...__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["popupStoreSelectors"],
+    disabled: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.disabled),
+    instantType: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.instantType),
+    isInstantPhase: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.isInstantPhase),
+    trackCursorAxis: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.trackCursorAxis),
+    disableHoverablePopup: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.disableHoverablePopup),
+    lastOpenChangeReason: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.openChangeReason),
+    closeOnClick: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.closeOnClick),
+    closeDelay: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.closeDelay),
+    hasViewport: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$createSelector$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createSelector"])((state)=>state.hasViewport)
+};
+class TooltipStore extends __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$store$2f$ReactStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ReactStore"] {
+    constructor(initialState){
+        super({
+            ...createInitialState(),
+            ...initialState
+        }, {
+            popupRef: /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createRef"](),
+            onOpenChange: undefined,
+            onOpenChangeComplete: undefined,
+            triggerElements: new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupTriggerMap$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PopupTriggerMap"]()
+        }, selectors);
+    }
+    setOpen = (nextOpen, eventDetails)=>{
+        const reason = eventDetails.reason;
+        const isHover = reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover;
+        const isFocusOpen = nextOpen && reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerFocus;
+        const isDismissClose = !nextOpen && (reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerPress || reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].escapeKey);
+        eventDetails.preventUnmountOnClose = ()=>{
+            this.set('preventUnmountingOnClose', true);
+        };
+        this.context.onOpenChange?.(nextOpen, eventDetails);
+        if (eventDetails.isCanceled) {
+            return;
+        }
+        const changeState = ()=>{
+            const updatedState = {
+                open: nextOpen,
+                openChangeReason: reason
+            };
+            if (isFocusOpen) {
+                updatedState.instantType = 'focus';
+            } else if (isDismissClose) {
+                updatedState.instantType = 'dismiss';
+            } else if (reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover) {
+                updatedState.instantType = undefined;
+            }
+            // If a popup is closing, the `trigger` may be null.
+            // We want to keep the previous value so that exit animations are played and focus is returned correctly.
+            const newTriggerId = eventDetails.trigger?.id ?? null;
+            if (newTriggerId || nextOpen) {
+                updatedState.activeTriggerId = newTriggerId;
+                updatedState.activeTriggerElement = eventDetails.trigger ?? null;
+            }
+            this.update(updatedState);
+        };
+        if (isHover) {
+            // If a hover reason is provided, we need to flush the state synchronously. This ensures
+            // `node.getAnimations()` knows about the new state.
+            __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["flushSync"](changeState);
+        } else {
+            changeState();
+        }
+    };
+    static useStore(externalStore, initialState) {
+        // eslint-disable-next-line react-hooks/rules-of-hooks
+        const internalStore = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(()=>{
+            return new TooltipStore(initialState);
+        }).current;
+        const store = externalStore ?? internalStore;
+        // eslint-disable-next-line react-hooks/rules-of-hooks
+        const floatingRootContext = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useSyncedFloatingRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSyncedFloatingRootContext"])({
+            popupStore: store,
+            onOpenChange: store.setOpen
+        });
+        // It's safe to set this here because when this code runs for the first time,
+        // nothing has had a chance to subscribe to the `store` yet.
+        // For subsequent renders, the `floatingRootContext` reference remains the same,
+        // so it's basically a no-op.
+        store.state.floatingRootContext = floatingRootContext;
+        return store;
+    }
+}
+function createInitialState() {
+    return {
+        ...(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createInitialPopupStoreState"])(),
+        disabled: false,
+        instantType: undefined,
+        isInstantPhase: false,
+        trackCursorAxis: 'none',
+        disableHoverablePopup: false,
+        openChangeReason: null,
+        closeOnClick: true,
+        closeDelay: 0,
+        hasViewport: false
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRoot.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipRoot",
+    ()=>TooltipRoot
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/fastHooks.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnFirstRender$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useOnFirstRender.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useClientPoint$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useClientPoint.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useDismiss$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useDismiss.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useInteractions$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useInteractions.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupStoreUtils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupStoreUtils.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/store/TooltipStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+/**
+ * Groups all parts of the tooltip.
+ * Doesn’t render its own HTML element.
+ *
+ * Documentation: [Base UI Tooltip](https://base-ui.com/react/components/tooltip)
+ */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const TooltipRoot = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["fastComponent"])(function TooltipRoot(props) {
+    const { disabled = false, defaultOpen = false, open: openProp, disableHoverablePopup = false, trackCursorAxis = 'none', actionsRef, onOpenChange, onOpenChangeComplete, handle, triggerId: triggerIdProp, defaultTriggerId: defaultTriggerIdProp = null, children } = props;
+    const store = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipStore"].useStore(handle?.store, {
+        open: defaultOpen,
+        openProp,
+        activeTriggerId: defaultTriggerIdProp,
+        triggerIdProp
+    });
+    // Support initially open state when uncontrolled
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnFirstRender$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOnFirstRender"])(()=>{
+        if (openProp === undefined && store.state.open === false && defaultOpen === true) {
+            store.update({
+                open: true,
+                activeTriggerId: defaultTriggerIdProp
+            });
+        }
+    });
+    store.useControlledProp('openProp', openProp);
+    store.useControlledProp('triggerIdProp', triggerIdProp);
+    store.useContextCallback('onOpenChange', onOpenChange);
+    store.useContextCallback('onOpenChangeComplete', onOpenChangeComplete);
+    const openState = store.useState('open');
+    const open = !disabled && openState;
+    const activeTriggerId = store.useState('activeTriggerId');
+    const payload = store.useState('payload');
+    store.useSyncedValues({
+        trackCursorAxis,
+        disableHoverablePopup
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (openState && disabled) {
+            store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].disabled));
+        }
+    }, [
+        openState,
+        disabled,
+        store
+    ]);
+    store.useSyncedValue('disabled', disabled);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupStoreUtils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useImplicitActiveTrigger"])(store);
+    const { forceUnmount, transitionStatus } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupStoreUtils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOpenStateTransitions"])(open, store);
+    const isInstantPhase = store.useState('isInstantPhase');
+    const instantType = store.useState('instantType');
+    const lastOpenChangeReason = store.useState('lastOpenChangeReason');
+    // Animations should be instant in two cases:
+    // 1) Opening during the provider's instant phase (adjacent tooltip opens instantly)
+    // 2) Closing because another tooltip opened (reason === 'none')
+    // Otherwise, allow the animation to play. In particular, do not disable animations
+    // during the 'ending' phase unless it's due to a sibling opening.
+    const previousInstantTypeRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (transitionStatus === 'ending' && lastOpenChangeReason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].none || transitionStatus !== 'ending' && isInstantPhase) {
+            // Capture the current instant type so we can restore it later
+            // and set to 'delay' to disable animations while moving from one trigger to another
+            // within a delay group.
+            if (instantType !== 'delay') {
+                previousInstantTypeRef.current = instantType;
+            }
+            store.set('instantType', 'delay');
+        } else if (previousInstantTypeRef.current !== null) {
+            store.set('instantType', previousInstantTypeRef.current);
+            previousInstantTypeRef.current = null;
+        }
+    }, [
+        transitionStatus,
+        isInstantPhase,
+        lastOpenChangeReason,
+        instantType,
+        store
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (open) {
+            if (activeTriggerId == null) {
+                store.set('payload', undefined);
+            }
+        }
+    }, [
+        store,
+        activeTriggerId,
+        open
+    ]);
+    const handleImperativeClose = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"](()=>{
+        store.setOpen(false, createTooltipEventDetails(store, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].imperativeAction));
+    }, [
+        store
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useImperativeHandle"](actionsRef, ()=>({
+            unmount: forceUnmount,
+            close: handleImperativeClose
+        }), [
+        forceUnmount,
+        handleImperativeClose
+    ]);
+    const floatingRootContext = store.useState('floatingRootContext');
+    const dismiss = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useDismiss$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDismiss"])(floatingRootContext, {
+        enabled: !disabled,
+        referencePress: ()=>store.select('closeOnClick')
+    });
+    const clientPoint = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useClientPoint$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useClientPoint"])(floatingRootContext, {
+        enabled: !disabled && trackCursorAxis !== 'none',
+        axis: trackCursorAxis === 'none' ? undefined : trackCursorAxis
+    });
+    const { getReferenceProps, getFloatingProps, getTriggerProps } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useInteractions$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useInteractions"])([
+        dismiss,
+        clientPoint
+    ]);
+    const activeTriggerProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>getReferenceProps(), [
+        getReferenceProps
+    ]);
+    const inactiveTriggerProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>getTriggerProps(), [
+        getTriggerProps
+    ]);
+    const popupProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>getFloatingProps(), [
+        getFloatingProps
+    ]);
+    store.useSyncedValues({
+        activeTriggerProps,
+        inactiveTriggerProps,
+        popupProps
+    });
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipRootContext"].Provider, {
+        value: store,
+        children: typeof children === 'function' ? children({
+            payload
+        }) : children
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipRoot.displayName = "TooltipRoot";
+function createTooltipEventDetails(store, reason) {
+    const details = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(reason);
+    details.preventUnmountOnClose = ()=>{
+        store.set('preventUnmountingOnClose', true);
+    };
+    return details;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popupStateMapping.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "CommonPopupDataAttributes",
+    ()=>CommonPopupDataAttributes,
+    "CommonTriggerDataAttributes",
+    ()=>CommonTriggerDataAttributes,
+    "popupStateMapping",
+    ()=>popupStateMapping,
+    "pressableTriggerOpenStateMapping",
+    ()=>pressableTriggerOpenStateMapping,
+    "triggerOpenStateMapping",
+    ()=>triggerOpenStateMapping
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/stateAttributesMapping.js [app-ssr] (ecmascript)");
+;
+let CommonPopupDataAttributes = function(CommonPopupDataAttributes) {
+    /**
+   * Present when the popup is open.
+   */ CommonPopupDataAttributes["open"] = "data-open";
+    /**
+   * Present when the popup is closed.
+   */ CommonPopupDataAttributes["closed"] = "data-closed";
+    /**
+   * Present when the popup is animating in.
+   */ CommonPopupDataAttributes[CommonPopupDataAttributes["startingStyle"] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TransitionStatusDataAttributes"].startingStyle] = "startingStyle";
+    /**
+   * Present when the popup is animating out.
+   */ CommonPopupDataAttributes[CommonPopupDataAttributes["endingStyle"] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TransitionStatusDataAttributes"].endingStyle] = "endingStyle";
+    /**
+   * Present when the anchor is hidden.
+   */ CommonPopupDataAttributes["anchorHidden"] = "data-anchor-hidden";
+    /**
+   * Indicates which side the popup is positioned relative to the trigger.
+   * @type { 'top' | 'bottom' | 'left' | 'right' | 'inline-end' | 'inline-start'}
+   */ CommonPopupDataAttributes["side"] = "data-side";
+    /**
+   * Indicates how the popup is aligned relative to specified side.
+   * @type {'start' | 'center' | 'end'}
+   */ CommonPopupDataAttributes["align"] = "data-align";
+    return CommonPopupDataAttributes;
+}({});
+let CommonTriggerDataAttributes = /*#__PURE__*/ function(CommonTriggerDataAttributes) {
+    /**
+   * Present when the popup is open.
+   */ CommonTriggerDataAttributes["popupOpen"] = "data-popup-open";
+    /**
+   * Present when a pressable trigger is pressed.
+   */ CommonTriggerDataAttributes["pressed"] = "data-pressed";
+    return CommonTriggerDataAttributes;
+}({});
+const TRIGGER_HOOK = {
+    [CommonTriggerDataAttributes.popupOpen]: ''
+};
+const PRESSABLE_TRIGGER_HOOK = {
+    [CommonTriggerDataAttributes.popupOpen]: '',
+    [CommonTriggerDataAttributes.pressed]: ''
+};
+const POPUP_OPEN_HOOK = {
+    [CommonPopupDataAttributes.open]: ''
+};
+const POPUP_CLOSED_HOOK = {
+    [CommonPopupDataAttributes.closed]: ''
+};
+const ANCHOR_HIDDEN_HOOK = {
+    [CommonPopupDataAttributes.anchorHidden]: ''
+};
+const triggerOpenStateMapping = {
+    open (value) {
+        if (value) {
+            return TRIGGER_HOOK;
+        }
+        return null;
+    }
+};
+const pressableTriggerOpenStateMapping = {
+    open (value) {
+        if (value) {
+            return PRESSABLE_TRIGGER_HOOK;
+        }
+        return null;
+    }
+};
+const popupStateMapping = {
+    open (value) {
+        if (value) {
+            return POPUP_OPEN_HOOK;
+        }
+        return POPUP_CLOSED_HOOK;
+    },
+    anchorHidden (value) {
+        if (value) {
+            return ANCHOR_HIDDEN_HOOK;
+        }
+        return null;
+    }
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useMergedRefs.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useMergedRefs",
+    ()=>useMergedRefs,
+    "useMergedRefsN",
+    ()=>useMergedRefsN
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+;
+function useMergedRefs(a, b, c, d) {
+    const forkRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(createForkRef).current;
+    if (didChange(forkRef, a, b, c, d)) {
+        update(forkRef, [
+            a,
+            b,
+            c,
+            d
+        ]);
+    }
+    return forkRef.callback;
+}
+function useMergedRefsN(refs) {
+    const forkRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(createForkRef).current;
+    if (didChangeN(forkRef, refs)) {
+        update(forkRef, refs);
+    }
+    return forkRef.callback;
+}
+function createForkRef() {
+    return {
+        callback: null,
+        cleanup: null,
+        refs: []
+    };
+}
+function didChange(forkRef, a, b, c, d) {
+    // prettier-ignore
+    return forkRef.refs[0] !== a || forkRef.refs[1] !== b || forkRef.refs[2] !== c || forkRef.refs[3] !== d;
+}
+function didChangeN(forkRef, newRefs) {
+    return forkRef.refs.length !== newRefs.length || forkRef.refs.some((ref, index)=>ref !== newRefs[index]);
+}
+function update(forkRef, refs) {
+    forkRef.refs = refs;
+    if (refs.every((ref)=>ref == null)) {
+        forkRef.callback = null;
+        return;
+    }
+    forkRef.callback = (instance)=>{
+        if (forkRef.cleanup) {
+            forkRef.cleanup();
+            forkRef.cleanup = null;
+        }
+        if (instance != null) {
+            const cleanupCallbacks = Array(refs.length).fill(null);
+            for(let i = 0; i < refs.length; i += 1){
+                const ref = refs[i];
+                if (ref == null) {
+                    continue;
+                }
+                switch(typeof ref){
+                    case 'function':
+                        {
+                            const refCleanup = ref(instance);
+                            if (typeof refCleanup === 'function') {
+                                cleanupCallbacks[i] = refCleanup;
+                            }
+                            break;
+                        }
+                    case 'object':
+                        {
+                            ref.current = instance;
+                            break;
+                        }
+                    default:
+                }
+            }
+            forkRef.cleanup = ()=>{
+                for(let i = 0; i < refs.length; i += 1){
+                    const ref = refs[i];
+                    if (ref == null) {
+                        continue;
+                    }
+                    switch(typeof ref){
+                        case 'function':
+                            {
+                                const cleanupCallback = cleanupCallbacks[i];
+                                if (typeof cleanupCallback === 'function') {
+                                    cleanupCallback();
+                                } else {
+                                    ref(null);
+                                }
+                                break;
+                            }
+                        case 'object':
+                            {
+                                ref.current = null;
+                                break;
+                            }
+                        default:
+                    }
+                }
+            };
+        }
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/getReactElementRef.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getReactElementRef",
+    ()=>getReactElementRef
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$reactVersion$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/reactVersion.js [app-ssr] (ecmascript)");
+;
+;
+function getReactElementRef(element) {
+    if (!/*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isValidElement"](element)) {
+        return null;
+    }
+    const reactElement = element;
+    const propsWithRef = reactElement.props;
+    return ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$reactVersion$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isReactVersionAtLeast"])(19) ? propsWithRef?.ref : reactElement.ref) ?? null;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/mergeObjects.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "mergeObjects",
+    ()=>mergeObjects
+]);
+function mergeObjects(a, b) {
+    if (a && !b) {
+        return a;
+    }
+    if (!a && b) {
+        return b;
+    }
+    if (a || b) {
+        return {
+            ...a,
+            ...b
+        };
+    }
+    return undefined;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/warn.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "warn",
+    ()=>warn
+]);
+let set;
+if ("TURBOPACK compile-time truthy", 1) {
+    set = new Set();
+}
+function warn(...messages) {
+    if ("TURBOPACK compile-time truthy", 1) {
+        const messageKey = messages.join(' ');
+        if (!set.has(messageKey)) {
+            set.add(messageKey);
+            console.warn(`Base UI: ${messageKey}`);
+        }
+    }
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getStateAttributesProps.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getStateAttributesProps",
+    ()=>getStateAttributesProps
+]);
+function getStateAttributesProps(state, customMapping) {
+    const props = {};
+    /* eslint-disable-next-line guard-for-in */ for(const key in state){
+        const value = state[key];
+        if (customMapping?.hasOwnProperty(key)) {
+            const customProps = customMapping[key](value);
+            if (customProps != null) {
+                Object.assign(props, customProps);
+            }
+            continue;
+        }
+        if (value === true) {
+            props[`data-${key.toLowerCase()}`] = '';
+        } else if (value) {
+            props[`data-${key.toLowerCase()}`] = value.toString();
+        }
+    }
+    return props;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/resolveClassName.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * If the provided className is a string, it will be returned as is.
+ * Otherwise, the function will call the className function with the state as the first argument.
+ *
+ * @param className
+ * @param state
+ */ __turbopack_context__.s([
+    "resolveClassName",
+    ()=>resolveClassName
+]);
+function resolveClassName(className, state) {
+    return typeof className === 'function' ? className(state) : className;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/resolveStyle.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * If the provided style is an object, it will be returned as is.
+ * Otherwise, the function will call the style function with the state as the first argument.
+ *
+ * @param style
+ * @param state
+ */ __turbopack_context__.s([
+    "resolveStyle",
+    ()=>resolveStyle
+]);
+function resolveStyle(style, state) {
+    return typeof style === 'function' ? style(state) : style;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/merge-props/mergeProps.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "makeEventPreventable",
+    ()=>makeEventPreventable,
+    "mergeClassNames",
+    ()=>mergeClassNames,
+    "mergeProps",
+    ()=>mergeProps,
+    "mergePropsN",
+    ()=>mergePropsN
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$mergeObjects$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/mergeObjects.js [app-ssr] (ecmascript)");
+;
+const EMPTY_PROPS = {};
+function mergeProps(a, b, c, d, e) {
+    // We need to mutably own `merged`
+    let merged = {
+        ...resolvePropsGetter(a, EMPTY_PROPS)
+    };
+    if (b) {
+        merged = mergeOne(merged, b);
+    }
+    if (c) {
+        merged = mergeOne(merged, c);
+    }
+    if (d) {
+        merged = mergeOne(merged, d);
+    }
+    if (e) {
+        merged = mergeOne(merged, e);
+    }
+    return merged;
+}
+function mergePropsN(props) {
+    if (props.length === 0) {
+        return EMPTY_PROPS;
+    }
+    if (props.length === 1) {
+        return resolvePropsGetter(props[0], EMPTY_PROPS);
+    }
+    // We need to mutably own `merged`
+    let merged = {
+        ...resolvePropsGetter(props[0], EMPTY_PROPS)
+    };
+    for(let i = 1; i < props.length; i += 1){
+        merged = mergeOne(merged, props[i]);
+    }
+    return merged;
+}
+function mergeOne(merged, inputProps) {
+    if (isPropsGetter(inputProps)) {
+        return inputProps(merged);
+    }
+    return mutablyMergeInto(merged, inputProps);
+}
+/**
+ * Merges two sets of props. In case of conflicts, the external props take precedence.
+ */ function mutablyMergeInto(mergedProps, externalProps) {
+    if (!externalProps) {
+        return mergedProps;
+    }
+    // eslint-disable-next-line guard-for-in
+    for(const propName in externalProps){
+        const externalPropValue = externalProps[propName];
+        switch(propName){
+            case 'style':
+                {
+                    mergedProps[propName] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$mergeObjects$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeObjects"])(mergedProps.style, externalPropValue);
+                    break;
+                }
+            case 'className':
+                {
+                    mergedProps[propName] = mergeClassNames(mergedProps.className, externalPropValue);
+                    break;
+                }
+            default:
+                {
+                    if (isEventHandler(propName, externalPropValue)) {
+                        mergedProps[propName] = mergeEventHandlers(mergedProps[propName], externalPropValue);
+                    } else {
+                        mergedProps[propName] = externalPropValue;
+                    }
+                }
+        }
+    }
+    return mergedProps;
+}
+function isEventHandler(key, value) {
+    // This approach is more efficient than using a regex.
+    const code0 = key.charCodeAt(0);
+    const code1 = key.charCodeAt(1);
+    const code2 = key.charCodeAt(2);
+    return code0 === 111 /* o */  && code1 === 110 /* n */  && code2 >= 65 /* A */  && code2 <= 90 /* Z */  && (typeof value === 'function' || typeof value === 'undefined');
+}
+function isPropsGetter(inputProps) {
+    return typeof inputProps === 'function';
+}
+function resolvePropsGetter(inputProps, previousProps) {
+    if (isPropsGetter(inputProps)) {
+        return inputProps(previousProps);
+    }
+    return inputProps ?? EMPTY_PROPS;
+}
+function mergeEventHandlers(ourHandler, theirHandler) {
+    if (!theirHandler) {
+        return ourHandler;
+    }
+    if (!ourHandler) {
+        return theirHandler;
+    }
+    return (event)=>{
+        if (isSyntheticEvent(event)) {
+            const baseUIEvent = event;
+            makeEventPreventable(baseUIEvent);
+            const result = theirHandler(baseUIEvent);
+            if (!baseUIEvent.baseUIHandlerPrevented) {
+                ourHandler?.(baseUIEvent);
+            }
+            return result;
+        }
+        const result = theirHandler(event);
+        ourHandler?.(event);
+        return result;
+    };
+}
+function makeEventPreventable(event) {
+    event.preventBaseUIHandler = ()=>{
+        event.baseUIHandlerPrevented = true;
+    };
+    return event;
+}
+function mergeClassNames(ourClassName, theirClassName) {
+    if (theirClassName) {
+        if (ourClassName) {
+            // eslint-disable-next-line prefer-template
+            return theirClassName + ' ' + ourClassName;
+        }
+        return theirClassName;
+    }
+    return ourClassName;
+}
+function isSyntheticEvent(event) {
+    return event != null && typeof event === 'object' && 'nativeEvent' in event;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useRenderElement",
+    ()=>useRenderElement
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useMergedRefs$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useMergedRefs.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$getReactElementRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/getReactElementRef.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$mergeObjects$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/mergeObjects.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$warn$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/warn.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getStateAttributesProps$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getStateAttributesProps.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$resolveClassName$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/resolveClassName.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$resolveStyle$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/resolveStyle.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$merge$2d$props$2f$mergeProps$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/merge-props/mergeProps.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+function useRenderElement(element, componentProps, params = {}) {
+    const renderProp = componentProps.render;
+    const outProps = useRenderElementProps(componentProps, params);
+    if (params.enabled === false) {
+        return null;
+    }
+    const state = params.state ?? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    return evaluateRenderProp(element, renderProp, outProps, state);
+}
+/**
+ * Computes render element final props.
+ */ function useRenderElementProps(componentProps, params = {}) {
+    const { className: classNameProp, style: styleProp, render: renderProp } = componentProps;
+    const { state = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"], ref, props, stateAttributesMapping, enabled = true } = params;
+    const className = enabled ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$resolveClassName$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["resolveClassName"])(classNameProp, state) : undefined;
+    const style = enabled ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$resolveStyle$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["resolveStyle"])(styleProp, state) : undefined;
+    const stateProps = enabled ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getStateAttributesProps$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getStateAttributesProps"])(state, stateAttributesMapping) : __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    const outProps = enabled ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$mergeObjects$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeObjects"])(stateProps, Array.isArray(props) ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$merge$2d$props$2f$mergeProps$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergePropsN"])(props) : props) ?? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"] : __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    // SAFETY: The `useMergedRefs` functions use a single hook to store the same value,
+    // switching between them at runtime is safe. If this assertion fails, React will
+    // throw at runtime anyway.
+    // This also skips the `useMergedRefs` call on the server, which is fine because
+    // refs are not used on the server side.
+    /* eslint-disable react-hooks/rules-of-hooks */ if (typeof document !== 'undefined') {
+        if (!enabled) {
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useMergedRefs$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMergedRefs"])(null, null);
+        } else if (Array.isArray(ref)) {
+            outProps.ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useMergedRefs$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMergedRefsN"])([
+                outProps.ref,
+                (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$getReactElementRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getReactElementRef"])(renderProp),
+                ...ref
+            ]);
+        } else {
+            outProps.ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useMergedRefs$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMergedRefs"])(outProps.ref, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$getReactElementRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getReactElementRef"])(renderProp), ref);
+        }
+    }
+    if (!enabled) {
+        return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    }
+    if (className !== undefined) {
+        outProps.className = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$merge$2d$props$2f$mergeProps$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeClassNames"])(outProps.className, className);
+    }
+    if (style !== undefined) {
+        outProps.style = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$mergeObjects$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeObjects"])(outProps.style, style);
+    }
+    return outProps;
+}
+// The symbol React uses internally for lazy components
+// https://github.com/facebook/react/blob/a0566250b210499b4c5677f5ac2eedbd71d51a1b/packages/shared/ReactSymbols.js#L31
+//
+// TODO delete once https://github.com/facebook/react/issues/32392 is fixed
+const REACT_LAZY_TYPE = Symbol.for('react.lazy');
+function evaluateRenderProp(element, render, props, state) {
+    if (render) {
+        if (typeof render === 'function') {
+            if ("TURBOPACK compile-time truthy", 1) {
+                warnIfRenderPropLooksLikeComponent(render);
+            }
+            return render(props, state);
+        }
+        const mergedProps = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$merge$2d$props$2f$mergeProps$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["mergeProps"])(props, render.props);
+        mergedProps.ref = props.ref;
+        let newElement = render;
+        // Workaround for https://github.com/facebook/react/issues/32392
+        // This works because the toArray() logic unwrap lazy element type in
+        // https://github.com/facebook/react/blob/a0566250b210499b4c5677f5ac2eedbd71d51a1b/packages/react/src/ReactChildren.js#L186
+        if (newElement?.$$typeof === REACT_LAZY_TYPE) {
+            const children = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Children"].toArray(render);
+            newElement = children[0];
+        }
+        // There is a high number of indirections, the error message thrown by React.cloneElement() is
+        // hard to use for developers, this logic provides a better context.
+        //
+        // Our general guideline is to never change the control flow depending on the environment.
+        // However, React.cloneElement() throws if React.isValidElement() is false,
+        // so we can throw before with custom message.
+        if ("TURBOPACK compile-time truthy", 1) {
+            if (!/*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isValidElement"](newElement)) {
+                throw new Error([
+                    'Base UI: The `render` prop was provided an invalid React element as `React.isValidElement(render)` is `false`.',
+                    'A valid React element must be provided to the `render` prop because it is cloned with props to replace the default element.',
+                    'https://base-ui.com/r/invalid-render-prop'
+                ].join('\n'));
+            }
+        }
+        return /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cloneElement"](newElement, mergedProps);
+    }
+    if (element) {
+        if (typeof element === 'string') {
+            return renderTag(element, props);
+        }
+    }
+    // Unreachable, but the typings on `useRenderElement` need to be reworked
+    // to annotate it correctly.
+    throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Base UI: Render element or function are not defined.' : "TURBOPACK unreachable");
+}
+function warnIfRenderPropLooksLikeComponent(renderFn) {
+    const functionName = renderFn.name;
+    if (functionName.length === 0) {
+        return;
+    }
+    const firstCharacterCode = functionName.charCodeAt(0);
+    if (firstCharacterCode < 65 || firstCharacterCode > 90) {
+        return;
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$warn$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["warn"])(`The \`render\` prop received a function named \`${functionName}\` that starts with an uppercase letter.`, 'This usually means a React component was passed directly as `render={Component}`.', 'Base UI calls `render` as a plain function, which can break the Rules of Hooks during reconciliation.', 'If this is an intentional render callback, rename it to start with a lowercase letter.', 'Use `render={<Component />}` or `render={(props) => <Component {...props} />}` instead.', 'https://base-ui.com/r/invalid-render-prop');
+}
+function renderTag(Tag, props) {
+    if (Tag === 'button') {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createElement"])("button", {
+            type: "button",
+            ...props,
+            key: props.key
+        });
+    }
+    if (Tag === 'img') {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createElement"])("img", {
+            alt: "",
+            ...props,
+            key: props.key
+        });
+    }
+    return /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createElement"](Tag, props);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useBaseUiId.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useBaseUiId",
+    ()=>useBaseUiId
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useId.js [app-ssr] (ecmascript)");
+'use client';
+;
+function useBaseUiId(idOverride) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])(idOverride, 'base-ui');
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/provider/TooltipProviderContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipProviderContext",
+    ()=>TooltipProviderContext,
+    "useTooltipProviderContext",
+    ()=>useTooltipProviderContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+const TooltipProviderContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](undefined);
+if ("TURBOPACK compile-time truthy", 1) TooltipProviderContext.displayName = "TooltipProviderContext";
+function useTooltipProviderContext() {
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](TooltipProviderContext);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/safePolygon.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "safePolygon",
+    ()=>safePolygon
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/nodes.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+/* eslint-disable no-nested-ternary */ const CURSOR_SPEED_THRESHOLD = 0.1;
+const CURSOR_SPEED_THRESHOLD_SQUARED = CURSOR_SPEED_THRESHOLD * CURSOR_SPEED_THRESHOLD;
+const POLYGON_BUFFER = 0.5;
+function hasIntersectingEdge(pointX, pointY, xi, yi, xj, yj) {
+    return yi >= pointY !== yj >= pointY && pointX <= (xj - xi) * (pointY - yi) / (yj - yi) + xi;
+}
+function isPointInQuadrilateral(pointX, pointY, x1, y1, x2, y2, x3, y3, x4, y4) {
+    let isInsideValue = false;
+    if (hasIntersectingEdge(pointX, pointY, x1, y1, x2, y2)) {
+        isInsideValue = !isInsideValue;
+    }
+    if (hasIntersectingEdge(pointX, pointY, x2, y2, x3, y3)) {
+        isInsideValue = !isInsideValue;
+    }
+    if (hasIntersectingEdge(pointX, pointY, x3, y3, x4, y4)) {
+        isInsideValue = !isInsideValue;
+    }
+    if (hasIntersectingEdge(pointX, pointY, x4, y4, x1, y1)) {
+        isInsideValue = !isInsideValue;
+    }
+    return isInsideValue;
+}
+function isInsideRect(pointX, pointY, rect) {
+    return pointX >= rect.x && pointX <= rect.x + rect.width && pointY >= rect.y && pointY <= rect.y + rect.height;
+}
+function isInsideAxisAlignedRect(pointX, pointY, x1, y1, x2, y2) {
+    const minX = Math.min(x1, x2);
+    const maxX = Math.max(x1, x2);
+    const minY = Math.min(y1, y2);
+    const maxY = Math.max(y1, y2);
+    return pointX >= minX && pointX <= maxX && pointY >= minY && pointY <= maxY;
+}
+function safePolygon(options = {}) {
+    const { blockPointerEvents = false } = options;
+    const timeout = new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Timeout"]();
+    const fn = ({ x, y, placement, elements, onClose, nodeId, tree })=>{
+        const side = placement?.split('-')[0];
+        let hasLanded = false;
+        let lastX = null;
+        let lastY = null;
+        let lastCursorTime = typeof performance !== 'undefined' ? performance.now() : 0;
+        function isCursorMovingSlowly(nextX, nextY) {
+            const currentTime = performance.now();
+            const elapsedTime = currentTime - lastCursorTime;
+            if (lastX === null || lastY === null || elapsedTime === 0) {
+                lastX = nextX;
+                lastY = nextY;
+                lastCursorTime = currentTime;
+                return false;
+            }
+            const deltaX = nextX - lastX;
+            const deltaY = nextY - lastY;
+            const distanceSquared = deltaX * deltaX + deltaY * deltaY;
+            const thresholdSquared = elapsedTime * elapsedTime * CURSOR_SPEED_THRESHOLD_SQUARED;
+            lastX = nextX;
+            lastY = nextY;
+            lastCursorTime = currentTime;
+            return distanceSquared < thresholdSquared;
+        }
+        function close() {
+            timeout.clear();
+            onClose();
+        }
+        return function onMouseMove(event) {
+            timeout.clear();
+            const domReference = elements.domReference;
+            const floating = elements.floating;
+            if (!domReference || !floating || side == null || x == null || y == null) {
+                return undefined;
+            }
+            const { clientX, clientY } = event;
+            const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+            const isLeave = event.type === 'mouseleave';
+            const isOverFloatingEl = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(floating, target);
+            const isOverReferenceEl = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(domReference, target);
+            if (isOverFloatingEl) {
+                hasLanded = true;
+                if (!isLeave) {
+                    return undefined;
+                }
+            }
+            if (isOverReferenceEl) {
+                hasLanded = false;
+                if (!isLeave) {
+                    hasLanded = true;
+                    return undefined;
+                }
+            }
+            // Prevent overlapping floating element from being stuck in an open-close
+            // loop: https://github.com/floating-ui/floating-ui/issues/1910
+            if (isLeave && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(event.relatedTarget) && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(floating, event.relatedTarget)) {
+                return undefined;
+            }
+            function hasOpenChildNode() {
+                return Boolean(tree && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeChildren"])(tree.nodesRef.current, nodeId).length > 0);
+            }
+            function closeIfNoOpenChild() {
+                if (!hasOpenChildNode()) {
+                    close();
+                }
+            }
+            // If any nested child is open, abort.
+            if (hasOpenChildNode()) {
+                return undefined;
+            }
+            const refRect = domReference.getBoundingClientRect();
+            const rect = floating.getBoundingClientRect();
+            const cursorLeaveFromRight = x > rect.right - rect.width / 2;
+            const cursorLeaveFromBottom = y > rect.bottom - rect.height / 2;
+            const isFloatingWider = rect.width > refRect.width;
+            const isFloatingTaller = rect.height > refRect.height;
+            const left = (isFloatingWider ? refRect : rect).left;
+            const right = (isFloatingWider ? refRect : rect).right;
+            const top = (isFloatingTaller ? refRect : rect).top;
+            const bottom = (isFloatingTaller ? refRect : rect).bottom;
+            // If the pointer is leaving from the opposite side, the "buffer" logic
+            // creates a point where the floating element remains open, but should be
+            // ignored.
+            // A constant of 1 handles floating point rounding errors.
+            if (side === 'top' && y >= refRect.bottom - 1 || side === 'bottom' && y <= refRect.top + 1 || side === 'left' && x >= refRect.right - 1 || side === 'right' && x <= refRect.left + 1) {
+                closeIfNoOpenChild();
+                return undefined;
+            }
+            // Ignore when the cursor is within the rectangular trough between the
+            // two elements. Since the triangle is created from the cursor point,
+            // which can start beyond the ref element's edge, traversing back and
+            // forth from the ref to the floating element can cause it to close. This
+            // ensures it always remains open in that case.
+            let isInsideTroughRect = false;
+            switch(side){
+                case 'top':
+                    isInsideTroughRect = isInsideAxisAlignedRect(clientX, clientY, left, refRect.top + 1, right, rect.bottom - 1);
+                    break;
+                case 'bottom':
+                    isInsideTroughRect = isInsideAxisAlignedRect(clientX, clientY, left, rect.top + 1, right, refRect.bottom - 1);
+                    break;
+                case 'left':
+                    isInsideTroughRect = isInsideAxisAlignedRect(clientX, clientY, rect.right - 1, bottom, refRect.left + 1, top);
+                    break;
+                case 'right':
+                    isInsideTroughRect = isInsideAxisAlignedRect(clientX, clientY, refRect.right - 1, bottom, rect.left + 1, top);
+                    break;
+                default:
+            }
+            if (isInsideTroughRect) {
+                return undefined;
+            }
+            if (hasLanded && !isInsideRect(clientX, clientY, refRect)) {
+                closeIfNoOpenChild();
+                return undefined;
+            }
+            if (!isLeave && isCursorMovingSlowly(clientX, clientY)) {
+                closeIfNoOpenChild();
+                return undefined;
+            }
+            let isInsidePolygon = false;
+            switch(side){
+                case 'top':
+                    {
+                        const cursorXOffset = isFloatingWider ? POLYGON_BUFFER / 2 : POLYGON_BUFFER * 4;
+                        const cursorPointOneX = isFloatingWider ? x + cursorXOffset : cursorLeaveFromRight ? x + cursorXOffset : x - cursorXOffset;
+                        const cursorPointTwoX = isFloatingWider ? x - cursorXOffset : cursorLeaveFromRight ? x + cursorXOffset : x - cursorXOffset;
+                        const cursorPointY = y + POLYGON_BUFFER + 1;
+                        const commonYLeft = cursorLeaveFromRight ? rect.bottom - POLYGON_BUFFER : isFloatingWider ? rect.bottom - POLYGON_BUFFER : rect.top;
+                        const commonYRight = cursorLeaveFromRight ? isFloatingWider ? rect.bottom - POLYGON_BUFFER : rect.top : rect.bottom - POLYGON_BUFFER;
+                        isInsidePolygon = isPointInQuadrilateral(clientX, clientY, cursorPointOneX, cursorPointY, cursorPointTwoX, cursorPointY, rect.left, commonYLeft, rect.right, commonYRight);
+                        break;
+                    }
+                case 'bottom':
+                    {
+                        const cursorXOffset = isFloatingWider ? POLYGON_BUFFER / 2 : POLYGON_BUFFER * 4;
+                        const cursorPointOneX = isFloatingWider ? x + cursorXOffset : cursorLeaveFromRight ? x + cursorXOffset : x - cursorXOffset;
+                        const cursorPointTwoX = isFloatingWider ? x - cursorXOffset : cursorLeaveFromRight ? x + cursorXOffset : x - cursorXOffset;
+                        const cursorPointY = y - POLYGON_BUFFER;
+                        const commonYLeft = cursorLeaveFromRight ? rect.top + POLYGON_BUFFER : isFloatingWider ? rect.top + POLYGON_BUFFER : rect.bottom;
+                        const commonYRight = cursorLeaveFromRight ? isFloatingWider ? rect.top + POLYGON_BUFFER : rect.bottom : rect.top + POLYGON_BUFFER;
+                        isInsidePolygon = isPointInQuadrilateral(clientX, clientY, cursorPointOneX, cursorPointY, cursorPointTwoX, cursorPointY, rect.left, commonYLeft, rect.right, commonYRight);
+                        break;
+                    }
+                case 'left':
+                    {
+                        const cursorYOffset = isFloatingTaller ? POLYGON_BUFFER / 2 : POLYGON_BUFFER * 4;
+                        const cursorPointOneY = isFloatingTaller ? y + cursorYOffset : cursorLeaveFromBottom ? y + cursorYOffset : y - cursorYOffset;
+                        const cursorPointTwoY = isFloatingTaller ? y - cursorYOffset : cursorLeaveFromBottom ? y + cursorYOffset : y - cursorYOffset;
+                        const cursorPointX = x + POLYGON_BUFFER + 1;
+                        const commonXTop = cursorLeaveFromBottom ? rect.right - POLYGON_BUFFER : isFloatingTaller ? rect.right - POLYGON_BUFFER : rect.left;
+                        const commonXBottom = cursorLeaveFromBottom ? isFloatingTaller ? rect.right - POLYGON_BUFFER : rect.left : rect.right - POLYGON_BUFFER;
+                        isInsidePolygon = isPointInQuadrilateral(clientX, clientY, commonXTop, rect.top, commonXBottom, rect.bottom, cursorPointX, cursorPointOneY, cursorPointX, cursorPointTwoY);
+                        break;
+                    }
+                case 'right':
+                    {
+                        const cursorYOffset = isFloatingTaller ? POLYGON_BUFFER / 2 : POLYGON_BUFFER * 4;
+                        const cursorPointOneY = isFloatingTaller ? y + cursorYOffset : cursorLeaveFromBottom ? y + cursorYOffset : y - cursorYOffset;
+                        const cursorPointTwoY = isFloatingTaller ? y - cursorYOffset : cursorLeaveFromBottom ? y + cursorYOffset : y - cursorYOffset;
+                        const cursorPointX = x - POLYGON_BUFFER;
+                        const commonXTop = cursorLeaveFromBottom ? rect.left + POLYGON_BUFFER : isFloatingTaller ? rect.left + POLYGON_BUFFER : rect.right;
+                        const commonXBottom = cursorLeaveFromBottom ? isFloatingTaller ? rect.left + POLYGON_BUFFER : rect.right : rect.left + POLYGON_BUFFER;
+                        isInsidePolygon = isPointInQuadrilateral(clientX, clientY, cursorPointX, cursorPointOneY, cursorPointX, cursorPointTwoY, commonXTop, rect.top, commonXBottom, rect.bottom);
+                        break;
+                    }
+                default:
+            }
+            if (!isInsidePolygon) {
+                closeIfNoOpenChild();
+            } else if (!hasLanded) {
+                timeout.start(40, closeIfNoOpenChild);
+            }
+            return undefined;
+        };
+    };
+    // eslint-disable-next-line no-underscore-dangle
+    fn.__options = {
+        blockPointerEvents
+    };
+    return fn;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverShared.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getDelay",
+    ()=>getDelay,
+    "getRestMs",
+    ()=>getRestMs,
+    "isClickLikeOpenEvent",
+    ()=>isClickLikeOpenEvent
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/event.js [app-ssr] (ecmascript)");
+;
+function resolveValue(value, pointerType) {
+    if (pointerType != null && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isMouseLikePointerType"])(pointerType)) {
+        return 0;
+    }
+    if (typeof value === 'function') {
+        return value();
+    }
+    return value;
+}
+function getDelay(value, prop, pointerType) {
+    const result = resolveValue(value, pointerType);
+    if (typeof result === 'number') {
+        return result;
+    }
+    return result?.[prop];
+}
+function getRestMs(value) {
+    if (typeof value === 'function') {
+        return value();
+    }
+    return value;
+}
+function isClickLikeOpenEvent(openEventType, interactedInside) {
+    return interactedInside || openEventType === 'click' || openEventType === 'mousedown';
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingDelayGroup.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FloatingDelayGroup",
+    ()=>FloatingDelayGroup,
+    "useDelayGroup",
+    ()=>useDelayGroup
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverShared.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+const FloatingDelayGroupContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"]({
+    hasProvider: false,
+    timeoutMs: 0,
+    delayRef: {
+        current: 0
+    },
+    initialDelayRef: {
+        current: 0
+    },
+    timeout: new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Timeout"](),
+    currentIdRef: {
+        current: null
+    },
+    currentContextRef: {
+        current: null
+    }
+});
+if ("TURBOPACK compile-time truthy", 1) FloatingDelayGroupContext.displayName = "FloatingDelayGroupContext";
+function FloatingDelayGroup(props) {
+    const { children, delay, timeoutMs = 0 } = props;
+    const delayRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](delay);
+    const initialDelayRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](delay);
+    const currentIdRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const currentContextRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const timeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTimeout"])();
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(FloatingDelayGroupContext.Provider, {
+        value: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+                hasProvider: true,
+                delayRef,
+                initialDelayRef,
+                currentIdRef,
+                timeoutMs,
+                currentContextRef,
+                timeout
+            }), [
+            timeoutMs,
+            timeout
+        ]),
+        children: children
+    });
+}
+function useDelayGroup(context, options = {
+    open: false
+}) {
+    const store = 'rootStore' in context ? context.rootStore : context;
+    const floatingId = store.useState('floatingId');
+    const { open } = options;
+    const groupContext = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](FloatingDelayGroupContext);
+    const { currentIdRef, delayRef, timeoutMs, initialDelayRef, currentContextRef, hasProvider, timeout } = groupContext;
+    const [isInstantPhase, setIsInstantPhase] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        function unset() {
+            setIsInstantPhase(false);
+            currentContextRef.current?.setIsInstantPhase(false);
+            currentIdRef.current = null;
+            currentContextRef.current = null;
+            delayRef.current = initialDelayRef.current;
+        }
+        if (!currentIdRef.current) {
+            return undefined;
+        }
+        if (!open && currentIdRef.current === floatingId) {
+            setIsInstantPhase(false);
+            if (timeoutMs) {
+                const closingId = floatingId;
+                timeout.start(timeoutMs, ()=>{
+                    // If another tooltip has taken over the group, skip resetting.
+                    if (store.select('open') || currentIdRef.current && currentIdRef.current !== closingId) {
+                        return;
+                    }
+                    unset();
+                });
+                return ()=>{
+                    timeout.clear();
+                };
+            }
+            unset();
+        }
+        return undefined;
+    }, [
+        open,
+        floatingId,
+        currentIdRef,
+        delayRef,
+        timeoutMs,
+        initialDelayRef,
+        currentContextRef,
+        timeout,
+        store
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!open) {
+            return;
+        }
+        const prevContext = currentContextRef.current;
+        const prevId = currentIdRef.current;
+        // A new tooltip is opening, so cancel any pending timeout that would reset
+        // the group's delay back to the initial value.
+        timeout.clear();
+        currentContextRef.current = {
+            onOpenChange: store.setOpen,
+            setIsInstantPhase
+        };
+        currentIdRef.current = floatingId;
+        delayRef.current = {
+            open: 0,
+            close: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDelay"])(initialDelayRef.current, 'close')
+        };
+        if (prevId !== null && prevId !== floatingId) {
+            setIsInstantPhase(true);
+            prevContext?.setIsInstantPhase(true);
+            prevContext?.onOpenChange(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].none));
+        } else {
+            setIsInstantPhase(false);
+            prevContext?.setIsInstantPhase(false);
+        }
+    }, [
+        open,
+        floatingId,
+        store,
+        currentIdRef,
+        delayRef,
+        timeoutMs,
+        initialDelayRef,
+        currentContextRef,
+        timeout
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        return ()=>{
+            currentContextRef.current = null;
+        };
+    }, [
+        currentContextRef
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            hasProvider,
+            delayRef,
+            isInstantPhase
+        }), [
+        hasProvider,
+        delayRef,
+        isInstantPhase
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useFocus.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useFocus",
+    ()=>useFocus
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/detectBrowser.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createAttribute$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createAttribute.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const isMacSafari = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isMac"] && __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isSafari"];
+function useFocus(context, props = {}) {
+    const store = 'rootStore' in context ? context.rootStore : context;
+    const { events, dataRef } = store.context;
+    const { enabled = true, delay } = props;
+    const blockFocusRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    // Track which reference should be blocked from re-opening after Escape/press dismissal.
+    const blockedReferenceRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const timeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTimeout"])();
+    const keyboardModalityRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](true);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        const domReference = store.select('domReferenceElement');
+        if (!enabled) {
+            return undefined;
+        }
+        const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(domReference);
+        // If the reference was focused and the user left the tab/window, and the
+        // floating element was not open, the focus should be blocked when they
+        // return to the tab/window.
+        function onBlur() {
+            const currentDomReference = store.select('domReferenceElement');
+            if (!store.select('open') && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(currentDomReference) && currentDomReference === (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["activeElement"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(currentDomReference))) {
+                blockFocusRef.current = true;
+            }
+        }
+        function onKeyDown() {
+            keyboardModalityRef.current = true;
+        }
+        function onPointerDown() {
+            keyboardModalityRef.current = false;
+        }
+        win.addEventListener('blur', onBlur);
+        if (isMacSafari) {
+            win.addEventListener('keydown', onKeyDown, true);
+            win.addEventListener('pointerdown', onPointerDown, true);
+        }
+        return ()=>{
+            win.removeEventListener('blur', onBlur);
+            if (isMacSafari) {
+                win.removeEventListener('keydown', onKeyDown, true);
+                win.removeEventListener('pointerdown', onPointerDown, true);
+            }
+        };
+    }, [
+        store,
+        enabled
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        function onOpenChangeLocal(details) {
+            if (details.reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerPress || details.reason === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].escapeKey) {
+                const referenceElement = store.select('domReferenceElement');
+                if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(referenceElement)) {
+                    blockedReferenceRef.current = referenceElement;
+                    blockFocusRef.current = true;
+                }
+            }
+        }
+        events.on('openchange', onOpenChangeLocal);
+        return ()=>{
+            events.off('openchange', onOpenChangeLocal);
+        };
+    }, [
+        events,
+        enabled,
+        store
+    ]);
+    const reference = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            onMouseLeave () {
+                blockFocusRef.current = false;
+                blockedReferenceRef.current = null;
+            },
+            onFocus (event) {
+                const focusTarget = event.currentTarget;
+                if (blockFocusRef.current) {
+                    if (blockedReferenceRef.current === focusTarget) {
+                        return;
+                    }
+                    blockFocusRef.current = false;
+                    blockedReferenceRef.current = null;
+                }
+                const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event.nativeEvent);
+                if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(target)) {
+                    // Safari fails to match `:focus-visible` if focus was initially
+                    // outside the document.
+                    if (isMacSafari && !event.relatedTarget) {
+                        if (!keyboardModalityRef.current && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTypeableElement"])(target)) {
+                            return;
+                        }
+                    } else if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["matchesFocusVisible"])(target)) {
+                        return;
+                    }
+                }
+                const movedFromOtherEnabledTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTargetInsideEnabledTrigger"])(event.relatedTarget, store.context.triggerElements);
+                const { nativeEvent, currentTarget } = event;
+                const delayValue = typeof delay === 'function' ? delay() : delay;
+                if (store.select('open') && movedFromOtherEnabledTrigger || delayValue === 0 || delayValue === undefined) {
+                    store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerFocus, nativeEvent, currentTarget));
+                    return;
+                }
+                timeout.start(delayValue, ()=>{
+                    if (blockFocusRef.current) {
+                        return;
+                    }
+                    store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerFocus, nativeEvent, currentTarget));
+                });
+            },
+            onBlur (event) {
+                blockFocusRef.current = false;
+                blockedReferenceRef.current = null;
+                const relatedTarget = event.relatedTarget;
+                const nativeEvent = event.nativeEvent;
+                // Hit the non-modal focus management portal guard. Focus will be
+                // moved into the floating element immediately after.
+                const movedToFocusGuard = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(relatedTarget) && relatedTarget.hasAttribute((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createAttribute$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createAttribute"])('focus-guard')) && relatedTarget.getAttribute('data-type') === 'outside';
+                // Wait for the window blur listener to fire.
+                timeout.start(0, ()=>{
+                    const domReference = store.select('domReferenceElement');
+                    const activeEl = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["activeElement"])(domReference ? domReference.ownerDocument : document);
+                    // Focus left the page, keep it open.
+                    if (!relatedTarget && activeEl === domReference) {
+                        return;
+                    }
+                    // When focusing the reference element (e.g. regular click), then
+                    // clicking into the floating element, prevent it from hiding.
+                    // Note: it must be focusable, e.g. `tabindex="-1"`.
+                    // We can not rely on relatedTarget to point to the correct element
+                    // as it will only point to the shadow host of the newly focused element
+                    // and not the element that actually has received focus if it is located
+                    // inside a shadow root.
+                    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(dataRef.current.floatingContext?.refs.floating.current, activeEl) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(domReference, activeEl) || movedToFocusGuard) {
+                        return;
+                    }
+                    // If the next focused element is one of the triggers, do not close
+                    // the floating element. The focus handler of that trigger will
+                    // handle the open state.
+                    const nextFocusedElement = relatedTarget ?? activeEl;
+                    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTargetInsideEnabledTrigger"])(nextFocusedElement, store.context.triggerElements)) {
+                        return;
+                    }
+                    store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerFocus, nativeEvent));
+                });
+            }
+        }), [
+        dataRef,
+        store,
+        timeout,
+        delay
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>enabled ? {
+            reference,
+            trigger: reference
+        } : {}, [
+        enabled,
+        reference
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useValueAsRef.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useValueAsRef",
+    ()=>useValueAsRef
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+function useValueAsRef(value) {
+    const latest = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(createLatestRef, value).current;
+    latest.next = value;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(latest.effect);
+    return latest;
+}
+function createLatestRef(value) {
+    const latest = {
+        current: value,
+        next: value,
+        effect: ()=>{
+            latest.current = latest.next;
+        }
+    };
+    return latest;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverInteractionSharedState.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "HoverInteraction",
+    ()=>HoverInteraction,
+    "applySafePolygonPointerEventsMutation",
+    ()=>applySafePolygonPointerEventsMutation,
+    "clearSafePolygonPointerEventsMutation",
+    ()=>clearSafePolygonPointerEventsMutation,
+    "isInteractiveElement",
+    ()=>isInteractiveElement,
+    "useHoverInteractionSharedState",
+    ()=>useHoverInteractionSharedState
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnMount$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useOnMount.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/constants.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+const interactiveSelector = `button,a,[role="button"],select,[tabindex]:not([tabindex="-1"]),${__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TYPEABLE_SELECTOR"]}`;
+function isInteractiveElement(element) {
+    return element ? Boolean(element.closest(interactiveSelector)) : false;
+}
+class HoverInteraction {
+    constructor(){
+        this.pointerType = undefined;
+        this.interactedInside = false;
+        this.handler = undefined;
+        this.blockMouseMove = true;
+        this.performedPointerEventsMutation = false;
+        this.pointerEventsScopeElement = null;
+        this.pointerEventsReferenceElement = null;
+        this.pointerEventsFloatingElement = null;
+        this.restTimeoutPending = false;
+        this.openChangeTimeout = new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Timeout"]();
+        this.restTimeout = new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Timeout"]();
+        this.handleCloseOptions = undefined;
+    }
+    static create() {
+        return new HoverInteraction();
+    }
+    dispose = ()=>{
+        this.openChangeTimeout.clear();
+        this.restTimeout.clear();
+    };
+    disposeEffect = ()=>{
+        return this.dispose;
+    };
+}
+function clearSafePolygonPointerEventsMutation(instance) {
+    if (!instance.performedPointerEventsMutation) {
+        return;
+    }
+    instance.pointerEventsScopeElement?.style.removeProperty('pointer-events');
+    instance.pointerEventsReferenceElement?.style.removeProperty('pointer-events');
+    instance.pointerEventsFloatingElement?.style.removeProperty('pointer-events');
+    instance.performedPointerEventsMutation = false;
+    instance.pointerEventsScopeElement = null;
+    instance.pointerEventsReferenceElement = null;
+    instance.pointerEventsFloatingElement = null;
+}
+function applySafePolygonPointerEventsMutation(instance, options) {
+    const { scopeElement, referenceElement, floatingElement } = options;
+    clearSafePolygonPointerEventsMutation(instance);
+    instance.performedPointerEventsMutation = true;
+    instance.pointerEventsScopeElement = scopeElement;
+    instance.pointerEventsReferenceElement = referenceElement;
+    instance.pointerEventsFloatingElement = floatingElement;
+    scopeElement.style.pointerEvents = 'none';
+    referenceElement.style.pointerEvents = 'auto';
+    floatingElement.style.pointerEvents = 'auto';
+}
+function useHoverInteractionSharedState(store) {
+    const instance = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(HoverInteraction.create).current;
+    const data = store.context.dataRef.current;
+    if (!data.hoverInteractionState) {
+        data.hoverInteractionState = instance;
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useOnMount$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOnMount"])(data.hoverInteractionState.disposeEffect);
+    return data.hoverInteractionState;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverReferenceInteraction.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useHoverReferenceInteraction",
+    ()=>useHoverReferenceInteraction
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useValueAsRef.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/event.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverInteractionSharedState.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverShared.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const EMPTY_REF = {
+    current: null
+};
+function useHoverReferenceInteraction(context, props = {}) {
+    const store = 'rootStore' in context ? context.rootStore : context;
+    const { dataRef, events } = store.context;
+    const { enabled = true, delay = 0, handleClose = null, mouseOnly = false, restMs = 0, move = true, triggerElementRef = EMPTY_REF, externalTree, isActiveTrigger = true, getHandleCloseContext } = props;
+    const tree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingTree"])(externalTree);
+    const instance = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useHoverInteractionSharedState"])(store);
+    const handleCloseRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(handleClose);
+    const delayRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(delay);
+    const restMsRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(restMs);
+    const enabledRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(enabled);
+    if (isActiveTrigger) {
+        // eslint-disable-next-line no-underscore-dangle
+        instance.handleCloseOptions = handleCloseRef.current?.__options;
+    }
+    const isClickLikeOpenEvent = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isClickLikeOpenEvent"])(dataRef.current.openEvent?.type, instance.interactedInside);
+    });
+    const isRelatedTargetInsideEnabledTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((target)=>{
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTargetInsideEnabledTrigger"])(target, store.context.triggerElements);
+    });
+    const isOverInactiveTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((currentDomReference, currentTarget, target)=>{
+        const allTriggers = store.context.triggerElements;
+        // Fast path for normal usage where handlers are attached directly to triggers.
+        if (allTriggers.hasElement(currentTarget)) {
+            return !currentDomReference || !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(currentDomReference, currentTarget);
+        }
+        // Fallback for delegated/wrapper usage where currentTarget may be outside the trigger map.
+        if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(target)) {
+            return false;
+        }
+        const targetElement = target;
+        return allTriggers.hasMatchingElement((trigger)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(trigger, targetElement)) && (!currentDomReference || !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(currentDomReference, targetElement));
+    });
+    const closeWithDelay = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((event, runElseBranch = true)=>{
+        const closeDelay = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDelay"])(delayRef.current, 'close', instance.pointerType);
+        if (closeDelay) {
+            instance.openChangeTimeout.start(closeDelay, ()=>{
+                store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event));
+                tree?.events.emit('floating.closed', event);
+            });
+        } else if (runElseBranch) {
+            instance.openChangeTimeout.clear();
+            store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event));
+            tree?.events.emit('floating.closed', event);
+        }
+    }, [
+        delayRef,
+        store,
+        instance,
+        tree
+    ]);
+    const cleanupMouseMoveHandler = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        if (!instance.handler) {
+            return;
+        }
+        const doc = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(store.select('domReferenceElement'));
+        doc.removeEventListener('mousemove', instance.handler);
+        instance.handler = undefined;
+    });
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>cleanupMouseMoveHandler, [
+        cleanupMouseMoveHandler
+    ]);
+    const clearPointerEvents = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clearSafePolygonPointerEventsMutation"])(instance);
+    });
+    // When closing before opening, clear the delay timeouts to cancel it
+    // from showing.
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        function onOpenChangeLocal(details) {
+            if (!details.open) {
+                cleanupMouseMoveHandler();
+                instance.openChangeTimeout.clear();
+                instance.restTimeout.clear();
+                instance.blockMouseMove = true;
+                instance.restTimeoutPending = false;
+            }
+        }
+        events.on('openchange', onOpenChangeLocal);
+        return ()=>{
+            events.off('openchange', onOpenChangeLocal);
+        };
+    }, [
+        enabled,
+        events,
+        instance,
+        cleanupMouseMoveHandler
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        const trigger = triggerElementRef.current ?? (isActiveTrigger ? store.select('domReferenceElement') : null);
+        if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(trigger)) {
+            return undefined;
+        }
+        function onMouseEnter(event) {
+            instance.openChangeTimeout.clear();
+            instance.blockMouseMove = false;
+            if (mouseOnly && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isMouseLikePointerType"])(instance.pointerType)) {
+                return;
+            }
+            // Only rest delay is set; there's no fallback delay.
+            // This will be handled by `onMouseMove`.
+            const restMsValue = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getRestMs"])(restMsRef.current);
+            if (restMsValue > 0 && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDelay"])(delayRef.current, 'open')) {
+                return;
+            }
+            const openDelay = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDelay"])(delayRef.current, 'open', instance.pointerType);
+            const triggerNode = event.currentTarget ?? null;
+            const currentDomReference = store.select('domReferenceElement');
+            const isOverInactive = triggerNode == null ? false : isOverInactiveTrigger(currentDomReference, triggerNode, event.target);
+            const isOpen = store.select('open');
+            const shouldOpen = !isOpen || isOverInactive;
+            // When moving between triggers while already open, open immediately without delay
+            if (isOverInactive && isOpen) {
+                store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event, triggerNode));
+            } else if (openDelay) {
+                instance.openChangeTimeout.start(openDelay, ()=>{
+                    if (shouldOpen) {
+                        store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event, triggerNode));
+                    }
+                });
+            } else if (shouldOpen) {
+                store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event, triggerNode));
+            }
+        }
+        function onMouseLeave(event) {
+            if (isClickLikeOpenEvent()) {
+                clearPointerEvents();
+                return;
+            }
+            cleanupMouseMoveHandler();
+            const domReferenceElement = store.select('domReferenceElement');
+            const doc = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(domReferenceElement);
+            instance.restTimeout.clear();
+            instance.restTimeoutPending = false;
+            const handleCloseContextBase = dataRef.current.floatingContext ?? getHandleCloseContext?.();
+            const ignoreRelatedTargetTrigger = isRelatedTargetInsideEnabledTrigger(event.relatedTarget);
+            if (ignoreRelatedTargetTrigger) {
+                return;
+            }
+            if (handleCloseRef.current && handleCloseContextBase) {
+                if (!store.select('open')) {
+                    instance.openChangeTimeout.clear();
+                }
+                const currentTrigger = triggerElementRef.current;
+                instance.handler = handleCloseRef.current({
+                    ...handleCloseContextBase,
+                    tree,
+                    x: event.clientX,
+                    y: event.clientY,
+                    onClose () {
+                        clearPointerEvents();
+                        cleanupMouseMoveHandler();
+                        if (enabledRef.current && !isClickLikeOpenEvent() && currentTrigger === store.select('domReferenceElement')) {
+                            closeWithDelay(event, true);
+                        }
+                    }
+                });
+                doc.addEventListener('mousemove', instance.handler);
+                instance.handler(event);
+                return;
+            }
+            const shouldClose = instance.pointerType === 'touch' ? !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(store.select('floatingElement'), event.relatedTarget) : true;
+            if (shouldClose) {
+                closeWithDelay(event);
+            }
+        }
+        if (move) {
+            trigger.addEventListener('mousemove', onMouseEnter, {
+                once: true
+            });
+        }
+        trigger.addEventListener('mouseenter', onMouseEnter);
+        trigger.addEventListener('mouseleave', onMouseLeave);
+        return ()=>{
+            if (move) {
+                trigger.removeEventListener('mousemove', onMouseEnter);
+            }
+            trigger.removeEventListener('mouseenter', onMouseEnter);
+            trigger.removeEventListener('mouseleave', onMouseLeave);
+        };
+    }, [
+        cleanupMouseMoveHandler,
+        clearPointerEvents,
+        dataRef,
+        delayRef,
+        closeWithDelay,
+        store,
+        enabled,
+        handleCloseRef,
+        instance,
+        isActiveTrigger,
+        isOverInactiveTrigger,
+        isClickLikeOpenEvent,
+        isRelatedTargetInsideEnabledTrigger,
+        mouseOnly,
+        move,
+        restMsRef,
+        triggerElementRef,
+        tree,
+        enabledRef,
+        getHandleCloseContext
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        function setPointerRef(event) {
+            instance.pointerType = event.pointerType;
+        }
+        return {
+            onPointerDown: setPointerRef,
+            onPointerEnter: setPointerRef,
+            onMouseMove (event) {
+                const { nativeEvent } = event;
+                const trigger = event.currentTarget;
+                const currentDomReference = store.select('domReferenceElement');
+                const currentOpen = store.select('open');
+                const isOverInactive = isOverInactiveTrigger(currentDomReference, trigger, event.target);
+                if (mouseOnly && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$event$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isMouseLikePointerType"])(instance.pointerType)) {
+                    return;
+                }
+                const restMsValue = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getRestMs"])(restMsRef.current);
+                if (currentOpen && !isOverInactive || restMsValue === 0) {
+                    return;
+                }
+                if (!isOverInactive && instance.restTimeoutPending && event.movementX ** 2 + event.movementY ** 2 < 2) {
+                    return;
+                }
+                instance.restTimeout.clear();
+                function handleMouseMove() {
+                    instance.restTimeoutPending = false;
+                    // A delayed hover open should not override a click-like open that happened
+                    // while the hover delay was pending.
+                    if (isClickLikeOpenEvent()) {
+                        return;
+                    }
+                    const latestOpen = store.select('open');
+                    if (!instance.blockMouseMove && (!latestOpen || isOverInactive)) {
+                        store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, nativeEvent, trigger));
+                    }
+                }
+                if (instance.pointerType === 'touch') {
+                    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["flushSync"](()=>{
+                        handleMouseMove();
+                    });
+                } else if (isOverInactive && currentOpen) {
+                    handleMouseMove();
+                } else {
+                    instance.restTimeoutPending = true;
+                    instance.restTimeout.start(restMsValue, handleMouseMove);
+                }
+            }
+        };
+    }, [
+        enabled,
+        instance,
+        isClickLikeOpenEvent,
+        isOverInactiveTrigger,
+        mouseOnly,
+        store,
+        restMsRef
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/trigger/TooltipTriggerDataAttributes.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipTriggerDataAttributes",
+    ()=>TooltipTriggerDataAttributes
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popupStateMapping.js [app-ssr] (ecmascript)");
+;
+let TooltipTriggerDataAttributes = function(TooltipTriggerDataAttributes) {
+    /**
+   * Present when the corresponding tooltip is open.
+   */ TooltipTriggerDataAttributes[TooltipTriggerDataAttributes["popupOpen"] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["CommonTriggerDataAttributes"].popupOpen] = "popupOpen";
+    /**
+   * Present when the trigger is disabled, either by the `disabled` prop or by a parent `<Tooltip.Root>` component.
+   */ TooltipTriggerDataAttributes["triggerDisabled"] = "data-trigger-disabled";
+    return TooltipTriggerDataAttributes;
+}({});
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/utils/constants.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "OPEN_DELAY",
+    ()=>OPEN_DELAY
+]);
+const OPEN_DELAY = 600;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/trigger/TooltipTrigger.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipTrigger",
+    ()=>TooltipTrigger
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/fastHooks.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popupStateMapping.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupStoreUtils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupStoreUtils.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useBaseUiId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useBaseUiId.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$provider$2f$TooltipProviderContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/provider/TooltipProviderContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$safePolygon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/safePolygon.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingDelayGroup$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingDelayGroup.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useFocus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useFocus.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverReferenceInteraction$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverReferenceInteraction.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$trigger$2f$TooltipTriggerDataAttributes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/trigger/TooltipTriggerDataAttributes.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/utils/constants.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const TooltipTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$fastHooks$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["fastComponentRef"])(function TooltipTrigger(componentProps, forwardedRef) {
+    const { className, render, handle, payload, disabled: disabledProp, delay, closeOnClick = true, closeDelay, id: idProp, ...elementProps } = componentProps;
+    const rootContext = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipRootContext"])(true);
+    const store = handle?.store ?? rootContext;
+    if (!store) {
+        throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Base UI: <Tooltip.Trigger> must be either used within a <Tooltip.Root> component or provided with a handle.' : "TURBOPACK unreachable");
+    }
+    const thisTriggerId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useBaseUiId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useBaseUiId"])(idProp);
+    const isTriggerActive = store.useState('isTriggerActive', thisTriggerId);
+    const isOpenedByThisTrigger = store.useState('isOpenedByTrigger', thisTriggerId);
+    const floatingRootContext = store.useState('floatingRootContext');
+    const triggerElementRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const delayWithDefault = delay ?? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["OPEN_DELAY"];
+    const closeDelayWithDefault = closeDelay ?? 0;
+    const { registerTrigger, isMountedByThisTrigger } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupStoreUtils$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTriggerDataForwarding"])(thisTriggerId, triggerElementRef, store, {
+        payload,
+        closeOnClick,
+        closeDelay: closeDelayWithDefault
+    });
+    const providerContext = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$provider$2f$TooltipProviderContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipProviderContext"])();
+    const { delayRef, isInstantPhase, hasProvider } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingDelayGroup$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDelayGroup"])(floatingRootContext, {
+        open: isOpenedByThisTrigger
+    });
+    store.useSyncedValue('isInstantPhase', isInstantPhase);
+    const rootDisabled = store.useState('disabled');
+    const disabled = disabledProp ?? rootDisabled;
+    const trackCursorAxis = store.useState('trackCursorAxis');
+    const disableHoverablePopup = store.useState('disableHoverablePopup');
+    const hoverProps = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverReferenceInteraction$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useHoverReferenceInteraction"])(floatingRootContext, {
+        enabled: !disabled,
+        mouseOnly: true,
+        move: false,
+        handleClose: !disableHoverablePopup && trackCursorAxis !== 'both' ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$safePolygon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["safePolygon"])() : null,
+        restMs () {
+            const providerDelay = providerContext?.delay;
+            const groupOpenValue = typeof delayRef.current === 'object' ? delayRef.current.open : undefined;
+            let computedRestMs = delayWithDefault;
+            if (hasProvider) {
+                if (groupOpenValue !== 0) {
+                    computedRestMs = delay ?? providerDelay ?? delayWithDefault;
+                } else {
+                    computedRestMs = 0;
+                }
+            }
+            return computedRestMs;
+        },
+        delay () {
+            const closeValue = typeof delayRef.current === 'object' ? delayRef.current.close : undefined;
+            let computedCloseDelay = closeDelayWithDefault;
+            if (closeDelay == null && hasProvider) {
+                computedCloseDelay = closeValue;
+            }
+            return {
+                close: computedCloseDelay
+            };
+        },
+        triggerElementRef,
+        isActiveTrigger: isTriggerActive
+    });
+    const focusProps = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useFocus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFocus"])(floatingRootContext, {
+        enabled: !disabled
+    }).reference;
+    const state = {
+        open: isOpenedByThisTrigger
+    };
+    const rootTriggerProps = store.useState('triggerProps', isMountedByThisTrigger);
+    const element = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRenderElement"])('button', componentProps, {
+        state,
+        ref: [
+            forwardedRef,
+            registerTrigger,
+            triggerElementRef
+        ],
+        props: [
+            hoverProps,
+            focusProps,
+            rootTriggerProps,
+            {
+                onPointerDown () {
+                    store.set('closeOnClick', closeOnClick);
+                },
+                id: thisTriggerId,
+                [__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$trigger$2f$TooltipTriggerDataAttributes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipTriggerDataAttributes"].triggerDisabled]: disabled ? '' : undefined
+            },
+            elementProps
+        ],
+        stateAttributesMapping: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["triggerOpenStateMapping"]
+    });
+    return element;
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipTrigger.displayName = "TooltipTrigger";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/portal/TooltipPortalContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipPortalContext",
+    ()=>TooltipPortalContext,
+    "useTooltipPortalContext",
+    ()=>useTooltipPortalContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+const TooltipPortalContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](undefined);
+if ("TURBOPACK compile-time truthy", 1) TooltipPortalContext.displayName = "TooltipPortalContext";
+function useTooltipPortalContext() {
+    const value = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](TooltipPortalContext);
+    if (value === undefined) {
+        throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Base UI: <Tooltip.Portal> is missing.' : "TURBOPACK unreachable");
+    }
+    return value;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/visuallyHidden.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "visuallyHidden",
+    ()=>visuallyHidden,
+    "visuallyHiddenInput",
+    ()=>visuallyHiddenInput
+]);
+const visuallyHiddenBase = {
+    clipPath: 'inset(50%)',
+    overflow: 'hidden',
+    whiteSpace: 'nowrap',
+    border: 0,
+    padding: 0,
+    width: 1,
+    height: 1,
+    margin: -1
+};
+const visuallyHidden = {
+    ...visuallyHiddenBase,
+    position: 'fixed',
+    top: 0,
+    left: 0
+};
+const visuallyHiddenInput = {
+    ...visuallyHiddenBase,
+    position: 'absolute'
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/FocusGuard.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FocusGuard",
+    ()=>FocusGuard
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/detectBrowser.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$visuallyHidden$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/visuallyHidden.js [app-ssr] (ecmascript)");
+/**
+ * @internal
+ */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+const FocusGuard = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function FocusGuard(props, ref) {
+    const [role, setRole] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"]();
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$detectBrowser$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isSafari"]) {
+            // Unlike other screen readers such as NVDA and JAWS, the virtual cursor
+            // on VoiceOver does trigger the onFocus event, so we can use the focus
+            // trap element. On Safari, only buttons trigger the onFocus event.
+            setRole('button');
+        }
+    }, []);
+    const restProps = {
+        tabIndex: 0,
+        // Role is only for VoiceOver
+        role
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])("span", {
+        ...props,
+        ref: ref,
+        style: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$visuallyHidden$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["visuallyHidden"],
+        "aria-hidden": role ? undefined : true,
+        ...restProps,
+        "data-base-ui-focus-guard": ""
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) FocusGuard.displayName = "FocusGuard";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/tabbable/dist/index.esm.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "focusable",
+    ()=>focusable,
+    "getTabIndex",
+    ()=>getTabIndex,
+    "isFocusable",
+    ()=>isFocusable,
+    "isTabbable",
+    ()=>isTabbable,
+    "tabbable",
+    ()=>tabbable
+]);
+/*!
+* tabbable 6.4.0
+* @license MIT, https://github.com/focus-trap/tabbable/blob/master/LICENSE
+*/ // NOTE: separate `:not()` selectors has broader browser support than the newer
+//  `:not([inert], [inert] *)` (Feb 2023)
+var candidateSelectors = [
+    'input:not([inert]):not([inert] *)',
+    'select:not([inert]):not([inert] *)',
+    'textarea:not([inert]):not([inert] *)',
+    'a[href]:not([inert]):not([inert] *)',
+    'button:not([inert]):not([inert] *)',
+    '[tabindex]:not(slot):not([inert]):not([inert] *)',
+    'audio[controls]:not([inert]):not([inert] *)',
+    'video[controls]:not([inert]):not([inert] *)',
+    '[contenteditable]:not([contenteditable="false"]):not([inert]):not([inert] *)',
+    'details>summary:first-of-type:not([inert]):not([inert] *)',
+    'details:not([inert]):not([inert] *)'
+];
+var candidateSelector = /* #__PURE__ */ candidateSelectors.join(',');
+var NoElement = typeof Element === 'undefined';
+var matches = NoElement ? function() {} : Element.prototype.matches || Element.prototype.msMatchesSelector || Element.prototype.webkitMatchesSelector;
+var getRootNode = !NoElement && Element.prototype.getRootNode ? function(element) {
+    var _element$getRootNode;
+    return element === null || element === void 0 ? void 0 : (_element$getRootNode = element.getRootNode) === null || _element$getRootNode === void 0 ? void 0 : _element$getRootNode.call(element);
+} : function(element) {
+    return element === null || element === void 0 ? void 0 : element.ownerDocument;
+};
+/**
+ * Determines if a node is inert or in an inert ancestor.
+ * @param {Node} [node]
+ * @param {boolean} [lookUp] If true and `node` is not inert, looks up at ancestors to
+ *  see if any of them are inert. If false, only `node` itself is considered.
+ * @returns {boolean} True if inert itself or by way of being in an inert ancestor.
+ *  False if `node` is falsy.
+ */ var _isInert = function isInert(node, lookUp) {
+    var _node$getAttribute;
+    if (lookUp === void 0) {
+        lookUp = true;
+    }
+    // CAREFUL: JSDom does not support inert at all, so we can't use the `HTMLElement.inert`
+    //  JS API property; we have to check the attribute, which can either be empty or 'true';
+    //  if it's `null` (not specified) or 'false', it's an active element
+    var inertAtt = node === null || node === void 0 ? void 0 : (_node$getAttribute = node.getAttribute) === null || _node$getAttribute === void 0 ? void 0 : _node$getAttribute.call(node, 'inert');
+    var inert = inertAtt === '' || inertAtt === 'true';
+    // NOTE: this could also be handled with `node.matches('[inert], :is([inert] *)')`
+    //  if it weren't for `matches()` not being a function on shadow roots; the following
+    //  code works for any kind of node
+    var result = inert || lookUp && node && (// closest does not exist on shadow roots, so we fall back to a manual
+    // lookup upward, in case it is not defined.
+    typeof node.closest === 'function' ? node.closest('[inert]') : _isInert(node.parentNode));
+    return result;
+};
+/**
+ * Determines if a node's content is editable.
+ * @param {Element} [node]
+ * @returns True if it's content-editable; false if it's not or `node` is falsy.
+ */ var isContentEditable = function isContentEditable(node) {
+    var _node$getAttribute2;
+    // CAREFUL: JSDom does not support the `HTMLElement.isContentEditable` API so we have
+    //  to use the attribute directly to check for this, which can either be empty or 'true';
+    //  if it's `null` (not specified) or 'false', it's a non-editable element
+    var attValue = node === null || node === void 0 ? void 0 : (_node$getAttribute2 = node.getAttribute) === null || _node$getAttribute2 === void 0 ? void 0 : _node$getAttribute2.call(node, 'contenteditable');
+    return attValue === '' || attValue === 'true';
+};
+/**
+ * @param {Element} el container to check in
+ * @param {boolean} includeContainer add container to check
+ * @param {(node: Element) => boolean} filter filter candidates
+ * @returns {Element[]}
+ */ var getCandidates = function getCandidates(el, includeContainer, filter) {
+    // even if `includeContainer=false`, we still have to check it for inertness because
+    //  if it's inert (either by itself or via its parent), then all its children are inert
+    if (_isInert(el)) {
+        return [];
+    }
+    var candidates = Array.prototype.slice.apply(el.querySelectorAll(candidateSelector));
+    if (includeContainer && matches.call(el, candidateSelector)) {
+        candidates.unshift(el);
+    }
+    candidates = candidates.filter(filter);
+    return candidates;
+};
+/**
+ * @callback GetShadowRoot
+ * @param {Element} element to check for shadow root
+ * @returns {ShadowRoot|boolean} ShadowRoot if available or boolean indicating if a shadowRoot is attached but not available.
+ */ /**
+ * @callback ShadowRootFilter
+ * @param {Element} shadowHostNode the element which contains shadow content
+ * @returns {boolean} true if a shadow root could potentially contain valid candidates.
+ */ /**
+ * @typedef {Object} CandidateScope
+ * @property {Element} scopeParent contains inner candidates
+ * @property {Element[]} candidates list of candidates found in the scope parent
+ */ /**
+ * @typedef {Object} IterativeOptions
+ * @property {GetShadowRoot|boolean} getShadowRoot true if shadow support is enabled; falsy if not;
+ *  if a function, implies shadow support is enabled and either returns the shadow root of an element
+ *  or a boolean stating if it has an undisclosed shadow root
+ * @property {(node: Element) => boolean} filter filter candidates
+ * @property {boolean} flatten if true then result will flatten any CandidateScope into the returned list
+ * @property {ShadowRootFilter} shadowRootFilter filter shadow roots;
+ */ /**
+ * @param {Element[]} elements list of element containers to match candidates from
+ * @param {boolean} includeContainer add container list to check
+ * @param {IterativeOptions} options
+ * @returns {Array.<Element|CandidateScope>}
+ */ var _getCandidatesIteratively = function getCandidatesIteratively(elements, includeContainer, options) {
+    var candidates = [];
+    var elementsToCheck = Array.from(elements);
+    while(elementsToCheck.length){
+        var element = elementsToCheck.shift();
+        if (_isInert(element, false)) {
+            continue;
+        }
+        if (element.tagName === 'SLOT') {
+            // add shadow dom slot scope (slot itself cannot be focusable)
+            var assigned = element.assignedElements();
+            var content = assigned.length ? assigned : element.children;
+            var nestedCandidates = _getCandidatesIteratively(content, true, options);
+            if (options.flatten) {
+                candidates.push.apply(candidates, nestedCandidates);
+            } else {
+                candidates.push({
+                    scopeParent: element,
+                    candidates: nestedCandidates
+                });
+            }
+        } else {
+            // check candidate element
+            var validCandidate = matches.call(element, candidateSelector);
+            if (validCandidate && options.filter(element) && (includeContainer || !elements.includes(element))) {
+                candidates.push(element);
+            }
+            // iterate over shadow content if possible
+            var shadowRoot = element.shadowRoot || // check for an undisclosed shadow
+            typeof options.getShadowRoot === 'function' && options.getShadowRoot(element);
+            // no inert look up because we're already drilling down and checking for inertness
+            //  on the way down, so all containers to this root node should have already been
+            //  vetted as non-inert
+            var validShadowRoot = !_isInert(shadowRoot, false) && (!options.shadowRootFilter || options.shadowRootFilter(element));
+            if (shadowRoot && validShadowRoot) {
+                // add shadow dom scope IIF a shadow root node was given; otherwise, an undisclosed
+                //  shadow exists, so look at light dom children as fallback BUT create a scope for any
+                //  child candidates found because they're likely slotted elements (elements that are
+                //  children of the web component element (which has the shadow), in the light dom, but
+                //  slotted somewhere _inside_ the undisclosed shadow) -- the scope is created below,
+                //  _after_ we return from this recursive call
+                var _nestedCandidates = _getCandidatesIteratively(shadowRoot === true ? element.children : shadowRoot.children, true, options);
+                if (options.flatten) {
+                    candidates.push.apply(candidates, _nestedCandidates);
+                } else {
+                    candidates.push({
+                        scopeParent: element,
+                        candidates: _nestedCandidates
+                    });
+                }
+            } else {
+                // there's not shadow so just dig into the element's (light dom) children
+                //  __without__ giving the element special scope treatment
+                elementsToCheck.unshift.apply(elementsToCheck, element.children);
+            }
+        }
+    }
+    return candidates;
+};
+/**
+ * @private
+ * Determines if the node has an explicitly specified `tabindex` attribute.
+ * @param {HTMLElement} node
+ * @returns {boolean} True if so; false if not.
+ */ var hasTabIndex = function hasTabIndex(node) {
+    return !isNaN(parseInt(node.getAttribute('tabindex'), 10));
+};
+/**
+ * Determine the tab index of a given node.
+ * @param {HTMLElement} node
+ * @returns {number} Tab order (negative, 0, or positive number).
+ * @throws {Error} If `node` is falsy.
+ */ var getTabIndex = function getTabIndex(node) {
+    if (!node) {
+        throw new Error('No node provided');
+    }
+    if (node.tabIndex < 0) {
+        // in Chrome, <details/>, <audio controls/> and <video controls/> elements get a default
+        // `tabIndex` of -1 when the 'tabindex' attribute isn't specified in the DOM,
+        // yet they are still part of the regular tab order; in FF, they get a default
+        // `tabIndex` of 0; since Chrome still puts those elements in the regular tab
+        // order, consider their tab index to be 0.
+        // Also browsers do not return `tabIndex` correctly for contentEditable nodes;
+        // so if they don't have a tabindex attribute specifically set, assume it's 0.
+        if ((/^(AUDIO|VIDEO|DETAILS)$/.test(node.tagName) || isContentEditable(node)) && !hasTabIndex(node)) {
+            return 0;
+        }
+    }
+    return node.tabIndex;
+};
+/**
+ * Determine the tab index of a given node __for sort order purposes__.
+ * @param {HTMLElement} node
+ * @param {boolean} [isScope] True for a custom element with shadow root or slot that, by default,
+ *  has tabIndex -1, but needs to be sorted by document order in order for its content to be
+ *  inserted into the correct sort position.
+ * @returns {number} Tab order (negative, 0, or positive number).
+ */ var getSortOrderTabIndex = function getSortOrderTabIndex(node, isScope) {
+    var tabIndex = getTabIndex(node);
+    if (tabIndex < 0 && isScope && !hasTabIndex(node)) {
+        return 0;
+    }
+    return tabIndex;
+};
+var sortOrderedTabbables = function sortOrderedTabbables(a, b) {
+    return a.tabIndex === b.tabIndex ? a.documentOrder - b.documentOrder : a.tabIndex - b.tabIndex;
+};
+var isInput = function isInput(node) {
+    return node.tagName === 'INPUT';
+};
+var isHiddenInput = function isHiddenInput(node) {
+    return isInput(node) && node.type === 'hidden';
+};
+var isDetailsWithSummary = function isDetailsWithSummary(node) {
+    var r = node.tagName === 'DETAILS' && Array.prototype.slice.apply(node.children).some(function(child) {
+        return child.tagName === 'SUMMARY';
+    });
+    return r;
+};
+var getCheckedRadio = function getCheckedRadio(nodes, form) {
+    for(var i = 0; i < nodes.length; i++){
+        if (nodes[i].checked && nodes[i].form === form) {
+            return nodes[i];
+        }
+    }
+};
+var isTabbableRadio = function isTabbableRadio(node) {
+    if (!node.name) {
+        return true;
+    }
+    var radioScope = node.form || getRootNode(node);
+    var queryRadios = function queryRadios(name) {
+        return radioScope.querySelectorAll('input[type="radio"][name="' + name + '"]');
+    };
+    var radioSet;
+    if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+    ;
+    else {
+        try {
+            radioSet = queryRadios(node.name);
+        } catch (err) {
+            // eslint-disable-next-line no-console
+            console.error('Looks like you have a radio button with a name attribute containing invalid CSS selector characters and need the CSS.escape polyfill: %s', err.message);
+            return false;
+        }
+    }
+    var checked = getCheckedRadio(radioSet, node.form);
+    return !checked || checked === node;
+};
+var isRadio = function isRadio(node) {
+    return isInput(node) && node.type === 'radio';
+};
+var isNonTabbableRadio = function isNonTabbableRadio(node) {
+    return isRadio(node) && !isTabbableRadio(node);
+};
+// determines if a node is ultimately attached to the window's document
+var isNodeAttached = function isNodeAttached(node) {
+    var _nodeRoot;
+    // The root node is the shadow root if the node is in a shadow DOM; some document otherwise
+    //  (but NOT _the_ document; see second 'If' comment below for more).
+    // If rootNode is shadow root, it'll have a host, which is the element to which the shadow
+    //  is attached, and the one we need to check if it's in the document or not (because the
+    //  shadow, and all nodes it contains, is never considered in the document since shadows
+    //  behave like self-contained DOMs; but if the shadow's HOST, which is part of the document,
+    //  is hidden, or is not in the document itself but is detached, it will affect the shadow's
+    //  visibility, including all the nodes it contains). The host could be any normal node,
+    //  or a custom element (i.e. web component). Either way, that's the one that is considered
+    //  part of the document, not the shadow root, nor any of its children (i.e. the node being
+    //  tested).
+    // To further complicate things, we have to look all the way up until we find a shadow HOST
+    //  that is attached (or find none) because the node might be in nested shadows...
+    // If rootNode is not a shadow root, it won't have a host, and so rootNode should be the
+    //  document (per the docs) and while it's a Document-type object, that document does not
+    //  appear to be the same as the node's `ownerDocument` for some reason, so it's safer
+    //  to ignore the rootNode at this point, and use `node.ownerDocument`. Otherwise,
+    //  using `rootNode.contains(node)` will _always_ be true we'll get false-positives when
+    //  node is actually detached.
+    // NOTE: If `nodeRootHost` or `node` happens to be the `document` itself (which is possible
+    //  if a tabbable/focusable node was quickly added to the DOM, focused, and then removed
+    //  from the DOM as in https://github.com/focus-trap/focus-trap-react/issues/905), then
+    //  `ownerDocument` will be `null`, hence the optional chaining on it.
+    var nodeRoot = node && getRootNode(node);
+    var nodeRootHost = (_nodeRoot = nodeRoot) === null || _nodeRoot === void 0 ? void 0 : _nodeRoot.host;
+    // in some cases, a detached node will return itself as the root instead of a document or
+    //  shadow root object, in which case, we shouldn't try to look further up the host chain
+    var attached = false;
+    if (nodeRoot && nodeRoot !== node) {
+        var _nodeRootHost, _nodeRootHost$ownerDo, _node$ownerDocument;
+        attached = !!((_nodeRootHost = nodeRootHost) !== null && _nodeRootHost !== void 0 && (_nodeRootHost$ownerDo = _nodeRootHost.ownerDocument) !== null && _nodeRootHost$ownerDo !== void 0 && _nodeRootHost$ownerDo.contains(nodeRootHost) || node !== null && node !== void 0 && (_node$ownerDocument = node.ownerDocument) !== null && _node$ownerDocument !== void 0 && _node$ownerDocument.contains(node));
+        while(!attached && nodeRootHost){
+            var _nodeRoot2, _nodeRootHost2, _nodeRootHost2$ownerD;
+            // since it's not attached and we have a root host, the node MUST be in a nested shadow DOM,
+            //  which means we need to get the host's host and check if that parent host is contained
+            //  in (i.e. attached to) the document
+            nodeRoot = getRootNode(nodeRootHost);
+            nodeRootHost = (_nodeRoot2 = nodeRoot) === null || _nodeRoot2 === void 0 ? void 0 : _nodeRoot2.host;
+            attached = !!((_nodeRootHost2 = nodeRootHost) !== null && _nodeRootHost2 !== void 0 && (_nodeRootHost2$ownerD = _nodeRootHost2.ownerDocument) !== null && _nodeRootHost2$ownerD !== void 0 && _nodeRootHost2$ownerD.contains(nodeRootHost));
+        }
+    }
+    return attached;
+};
+var isZeroArea = function isZeroArea(node) {
+    var _node$getBoundingClie = node.getBoundingClientRect(), width = _node$getBoundingClie.width, height = _node$getBoundingClie.height;
+    return width === 0 && height === 0;
+};
+var isHidden = function isHidden(node, _ref) {
+    var displayCheck = _ref.displayCheck, getShadowRoot = _ref.getShadowRoot;
+    if (displayCheck === 'full-native') {
+        if ('checkVisibility' in node) {
+            // Chrome >= 105, Edge >= 105, Firefox >= 106, Safari >= 17.4
+            // @see https://developer.mozilla.org/en-US/docs/Web/API/Element/checkVisibility#browser_compatibility
+            var visible = node.checkVisibility({
+                // Checking opacity might be desirable for some use cases, but natively,
+                // opacity zero elements _are_ focusable and tabbable.
+                checkOpacity: false,
+                opacityProperty: false,
+                contentVisibilityAuto: true,
+                visibilityProperty: true,
+                // This is an alias for `visibilityProperty`. Contemporary browsers
+                // support both. However, this alias has wider browser support (Chrome
+                // >= 105 and Firefox >= 106, vs. Chrome >= 121 and Firefox >= 122), so
+                // we include it anyway.
+                checkVisibilityCSS: true
+            });
+            return !visible;
+        }
+    // Fall through to manual visibility checks
+    }
+    // NOTE: visibility will be `undefined` if node is detached from the document
+    //  (see notes about this further down), which means we will consider it visible
+    //  (this is legacy behavior from a very long way back)
+    // NOTE: we check this regardless of `displayCheck="none"` because this is a
+    //  _visibility_ check, not a _display_ check
+    if (getComputedStyle(node).visibility === 'hidden') {
+        return true;
+    }
+    var isDirectSummary = matches.call(node, 'details>summary:first-of-type');
+    var nodeUnderDetails = isDirectSummary ? node.parentElement : node;
+    if (matches.call(nodeUnderDetails, 'details:not([open]) *')) {
+        return true;
+    }
+    if (!displayCheck || displayCheck === 'full' || // full-native can run this branch when it falls through in case
+    // Element#checkVisibility is unsupported
+    displayCheck === 'full-native' || displayCheck === 'legacy-full') {
+        if (typeof getShadowRoot === 'function') {
+            // figure out if we should consider the node to be in an undisclosed shadow and use the
+            //  'non-zero-area' fallback
+            var originalNode = node;
+            while(node){
+                var parentElement = node.parentElement;
+                var rootNode = getRootNode(node);
+                if (parentElement && !parentElement.shadowRoot && getShadowRoot(parentElement) === true // check if there's an undisclosed shadow
+                ) {
+                    // node has an undisclosed shadow which means we can only treat it as a black box, so we
+                    //  fall back to a non-zero-area test
+                    return isZeroArea(node);
+                } else if (node.assignedSlot) {
+                    // iterate up slot
+                    node = node.assignedSlot;
+                } else if (!parentElement && rootNode !== node.ownerDocument) {
+                    // cross shadow boundary
+                    node = rootNode.host;
+                } else {
+                    // iterate up normal dom
+                    node = parentElement;
+                }
+            }
+            node = originalNode;
+        }
+        // else, `getShadowRoot` might be true, but all that does is enable shadow DOM support
+        //  (i.e. it does not also presume that all nodes might have undisclosed shadows); or
+        //  it might be a falsy value, which means shadow DOM support is disabled
+        // Since we didn't find it sitting in an undisclosed shadow (or shadows are disabled)
+        //  now we can just test to see if it would normally be visible or not, provided it's
+        //  attached to the main document.
+        // NOTE: We must consider case where node is inside a shadow DOM and given directly to
+        //  `isTabbable()` or `isFocusable()` -- regardless of `getShadowRoot` option setting.
+        if (isNodeAttached(node)) {
+            // this works wherever the node is: if there's at least one client rect, it's
+            //  somehow displayed; it also covers the CSS 'display: contents' case where the
+            //  node itself is hidden in place of its contents; and there's no need to search
+            //  up the hierarchy either
+            return !node.getClientRects().length;
+        }
+        // Else, the node isn't attached to the document, which means the `getClientRects()`
+        //  API will __always__ return zero rects (this can happen, for example, if React
+        //  is used to render nodes onto a detached tree, as confirmed in this thread:
+        //  https://github.com/facebook/react/issues/9117#issuecomment-284228870)
+        //
+        // It also means that even window.getComputedStyle(node).display will return `undefined`
+        //  because styles are only computed for nodes that are in the document.
+        //
+        // NOTE: THIS HAS BEEN THE CASE FOR YEARS. It is not new, nor is it caused by tabbable
+        //  somehow. Though it was never stated officially, anyone who has ever used tabbable
+        //  APIs on nodes in detached containers has actually implicitly used tabbable in what
+        //  was later (as of v5.2.0 on Apr 9, 2021) called `displayCheck="none"` mode -- essentially
+        //  considering __everything__ to be visible because of the innability to determine styles.
+        //
+        // v6.0.0: As of this major release, the default 'full' option __no longer treats detached
+        //  nodes as visible with the 'none' fallback.__
+        if (displayCheck !== 'legacy-full') {
+            return true; // hidden
+        }
+    // else, fallback to 'none' mode and consider the node visible
+    } else if (displayCheck === 'non-zero-area') {
+        // NOTE: Even though this tests that the node's client rect is non-zero to determine
+        //  whether it's displayed, and that a detached node will __always__ have a zero-area
+        //  client rect, we don't special-case for whether the node is attached or not. In
+        //  this mode, we do want to consider nodes that have a zero area to be hidden at all
+        //  times, and that includes attached or not.
+        return isZeroArea(node);
+    }
+    // visible, as far as we can tell, or per current `displayCheck=none` mode, we assume
+    //  it's visible
+    return false;
+};
+// form fields (nested) inside a disabled fieldset are not focusable/tabbable
+//  unless they are in the _first_ <legend> element of the top-most disabled
+//  fieldset
+var isDisabledFromFieldset = function isDisabledFromFieldset(node) {
+    if (/^(INPUT|BUTTON|SELECT|TEXTAREA)$/.test(node.tagName)) {
+        var parentNode = node.parentElement;
+        // check if `node` is contained in a disabled <fieldset>
+        while(parentNode){
+            if (parentNode.tagName === 'FIELDSET' && parentNode.disabled) {
+                // look for the first <legend> among the children of the disabled <fieldset>
+                for(var i = 0; i < parentNode.children.length; i++){
+                    var child = parentNode.children.item(i);
+                    // when the first <legend> (in document order) is found
+                    if (child.tagName === 'LEGEND') {
+                        // if its parent <fieldset> is not nested in another disabled <fieldset>,
+                        // return whether `node` is a descendant of its first <legend>
+                        return matches.call(parentNode, 'fieldset[disabled] *') ? true : !child.contains(node);
+                    }
+                }
+                // the disabled <fieldset> containing `node` has no <legend>
+                return true;
+            }
+            parentNode = parentNode.parentElement;
+        }
+    }
+    // else, node's tabbable/focusable state should not be affected by a fieldset's
+    //  enabled/disabled state
+    return false;
+};
+var isNodeMatchingSelectorFocusable = function isNodeMatchingSelectorFocusable(options, node) {
+    if (node.disabled || isHiddenInput(node) || isHidden(node, options) || // For a details element with a summary, the summary element gets the focus
+    isDetailsWithSummary(node) || isDisabledFromFieldset(node)) {
+        return false;
+    }
+    return true;
+};
+var isNodeMatchingSelectorTabbable = function isNodeMatchingSelectorTabbable(options, node) {
+    if (isNonTabbableRadio(node) || getTabIndex(node) < 0 || !isNodeMatchingSelectorFocusable(options, node)) {
+        return false;
+    }
+    return true;
+};
+var isShadowRootTabbable = function isShadowRootTabbable(shadowHostNode) {
+    var tabIndex = parseInt(shadowHostNode.getAttribute('tabindex'), 10);
+    if (isNaN(tabIndex) || tabIndex >= 0) {
+        return true;
+    }
+    // If a custom element has an explicit negative tabindex,
+    // browsers will not allow tab targeting said element's children.
+    return false;
+};
+/**
+ * @param {Array.<Element|CandidateScope>} candidates
+ * @returns Element[]
+ */ var _sortByOrder = function sortByOrder(candidates) {
+    var regularTabbables = [];
+    var orderedTabbables = [];
+    candidates.forEach(function(item, i) {
+        var isScope = !!item.scopeParent;
+        var element = isScope ? item.scopeParent : item;
+        var candidateTabindex = getSortOrderTabIndex(element, isScope);
+        var elements = isScope ? _sortByOrder(item.candidates) : element;
+        if (candidateTabindex === 0) {
+            isScope ? regularTabbables.push.apply(regularTabbables, elements) : regularTabbables.push(element);
+        } else {
+            orderedTabbables.push({
+                documentOrder: i,
+                tabIndex: candidateTabindex,
+                item: item,
+                isScope: isScope,
+                content: elements
+            });
+        }
+    });
+    return orderedTabbables.sort(sortOrderedTabbables).reduce(function(acc, sortable) {
+        sortable.isScope ? acc.push.apply(acc, sortable.content) : acc.push(sortable.content);
+        return acc;
+    }, []).concat(regularTabbables);
+};
+var tabbable = function tabbable(container, options) {
+    options = options || {};
+    var candidates;
+    if (options.getShadowRoot) {
+        candidates = _getCandidatesIteratively([
+            container
+        ], options.includeContainer, {
+            filter: isNodeMatchingSelectorTabbable.bind(null, options),
+            flatten: false,
+            getShadowRoot: options.getShadowRoot,
+            shadowRootFilter: isShadowRootTabbable
+        });
+    } else {
+        candidates = getCandidates(container, options.includeContainer, isNodeMatchingSelectorTabbable.bind(null, options));
+    }
+    return _sortByOrder(candidates);
+};
+var focusable = function focusable(container, options) {
+    options = options || {};
+    var candidates;
+    if (options.getShadowRoot) {
+        candidates = _getCandidatesIteratively([
+            container
+        ], options.includeContainer, {
+            filter: isNodeMatchingSelectorFocusable.bind(null, options),
+            flatten: true,
+            getShadowRoot: options.getShadowRoot
+        });
+    } else {
+        candidates = getCandidates(container, options.includeContainer, isNodeMatchingSelectorFocusable.bind(null, options));
+    }
+    return candidates;
+};
+var isTabbable = function isTabbable(node, options) {
+    options = options || {};
+    if (!node) {
+        throw new Error('No node provided');
+    }
+    if (matches.call(node, candidateSelector) === false) {
+        return false;
+    }
+    return isNodeMatchingSelectorTabbable(options, node);
+};
+var focusableCandidateSelector = /* #__PURE__ */ candidateSelectors.concat('iframe:not([inert]):not([inert] *)').join(',');
+var isFocusable = function isFocusable(node, options) {
+    options = options || {};
+    if (!node) {
+        throw new Error('No node provided');
+    }
+    if (matches.call(node, focusableCandidateSelector) === false) {
+        return false;
+    }
+    return isNodeMatchingSelectorFocusable(options, node);
+};
+;
+ //# sourceMappingURL=index.esm.js.map
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/tabbable.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "disableFocusInside",
+    ()=>disableFocusInside,
+    "enableFocusInside",
+    ()=>enableFocusInside,
+    "getNextTabbable",
+    ()=>getNextTabbable,
+    "getPreviousTabbable",
+    ()=>getPreviousTabbable,
+    "getTabbableAfterElement",
+    ()=>getTabbableAfterElement,
+    "getTabbableBeforeElement",
+    ()=>getTabbableBeforeElement,
+    "getTabbableOptions",
+    ()=>getTabbableOptions,
+    "isOutsideEvent",
+    ()=>isOutsideEvent
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$tabbable$2f$dist$2f$index$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/tabbable/dist/index.esm.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+;
+;
+;
+const getTabbableOptions = ()=>({
+        getShadowRoot: true,
+        displayCheck: // JSDOM does not support the `tabbable` library. To solve this we can
+        // check if `ResizeObserver` is a real function (not polyfilled), which
+        // determines if the current environment is JSDOM-like.
+        typeof ResizeObserver === 'function' && ResizeObserver.toString().includes('[native code]') ? 'full' : 'none'
+    });
+function getTabbableIn(container, dir) {
+    const list = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$tabbable$2f$dist$2f$index$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["tabbable"])(container, getTabbableOptions());
+    const len = list.length;
+    if (len === 0) {
+        return undefined;
+    }
+    const active = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["activeElement"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(container));
+    const index = list.indexOf(active);
+    // eslint-disable-next-line no-nested-ternary
+    const nextIndex = index === -1 ? dir === 1 ? 0 : len - 1 : index + dir;
+    return list[nextIndex];
+}
+function getNextTabbable(referenceElement) {
+    return getTabbableIn((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(referenceElement).body, 1) || referenceElement;
+}
+function getPreviousTabbable(referenceElement) {
+    return getTabbableIn((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(referenceElement).body, -1) || referenceElement;
+}
+function getTabbableNearElement(referenceElement, dir) {
+    if (!referenceElement) {
+        return null;
+    }
+    const list = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$tabbable$2f$dist$2f$index$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["tabbable"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(referenceElement).body, getTabbableOptions());
+    const elementCount = list.length;
+    if (elementCount === 0) {
+        return null;
+    }
+    const index = list.indexOf(referenceElement);
+    if (index === -1) {
+        return null;
+    }
+    const nextIndex = (index + dir + elementCount) % elementCount;
+    return list[nextIndex];
+}
+function getTabbableAfterElement(referenceElement) {
+    return getTabbableNearElement(referenceElement, 1);
+}
+function getTabbableBeforeElement(referenceElement) {
+    return getTabbableNearElement(referenceElement, -1);
+}
+function isOutsideEvent(event, container) {
+    const containerElement = container || event.currentTarget;
+    const relatedTarget = event.relatedTarget;
+    return !relatedTarget || !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contains"])(containerElement, relatedTarget);
+}
+function disableFocusInside(container) {
+    const tabbableElements = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$tabbable$2f$dist$2f$index$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["tabbable"])(container, getTabbableOptions());
+    tabbableElements.forEach((element)=>{
+        element.dataset.tabindex = element.getAttribute('tabindex') || '';
+        element.setAttribute('tabindex', '-1');
+    });
+}
+function enableFocusInside(container) {
+    const elements = container.querySelectorAll('[data-tabindex]');
+    elements.forEach((element)=>{
+        const tabindex = element.dataset.tabindex;
+        delete element.dataset.tabindex;
+        if (tabindex) {
+            element.setAttribute('tabindex', tabindex);
+        } else {
+            element.removeAttribute('tabindex');
+        }
+    });
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/constants.js [app-ssr] (ecmascript) <locals>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "BASE_UI_SWIPE_IGNORE_ATTRIBUTE",
+    ()=>BASE_UI_SWIPE_IGNORE_ATTRIBUTE,
+    "BASE_UI_SWIPE_IGNORE_SELECTOR",
+    ()=>BASE_UI_SWIPE_IGNORE_SELECTOR,
+    "CLICK_TRIGGER_IDENTIFIER",
+    ()=>CLICK_TRIGGER_IDENTIFIER,
+    "DISABLED_TRANSITIONS_STYLE",
+    ()=>DISABLED_TRANSITIONS_STYLE,
+    "DROPDOWN_COLLISION_AVOIDANCE",
+    ()=>DROPDOWN_COLLISION_AVOIDANCE,
+    "LEGACY_SWIPE_IGNORE_ATTRIBUTE",
+    ()=>LEGACY_SWIPE_IGNORE_ATTRIBUTE,
+    "LEGACY_SWIPE_IGNORE_SELECTOR",
+    ()=>LEGACY_SWIPE_IGNORE_SELECTOR,
+    "PATIENT_CLICK_THRESHOLD",
+    ()=>PATIENT_CLICK_THRESHOLD,
+    "POPUP_COLLISION_AVOIDANCE",
+    ()=>POPUP_COLLISION_AVOIDANCE,
+    "TYPEAHEAD_RESET_MS",
+    ()=>TYPEAHEAD_RESET_MS,
+    "ownerVisuallyHidden",
+    ()=>ownerVisuallyHidden
+]);
+const TYPEAHEAD_RESET_MS = 500;
+const PATIENT_CLICK_THRESHOLD = 500;
+const DISABLED_TRANSITIONS_STYLE = {
+    style: {
+        transition: 'none'
+    }
+};
+;
+const CLICK_TRIGGER_IDENTIFIER = 'data-base-ui-click-trigger';
+const BASE_UI_SWIPE_IGNORE_ATTRIBUTE = 'data-base-ui-swipe-ignore';
+const LEGACY_SWIPE_IGNORE_ATTRIBUTE = 'data-swipe-ignore';
+const BASE_UI_SWIPE_IGNORE_SELECTOR = `[${BASE_UI_SWIPE_IGNORE_ATTRIBUTE}]`;
+const LEGACY_SWIPE_IGNORE_SELECTOR = `[${LEGACY_SWIPE_IGNORE_ATTRIBUTE}]`;
+const DROPDOWN_COLLISION_AVOIDANCE = {
+    fallbackAxisSide: 'none'
+};
+const POPUP_COLLISION_AVOIDANCE = {
+    fallbackAxisSide: 'end'
+};
+const ownerVisuallyHidden = {
+    clipPath: 'inset(50%)',
+    position: 'fixed',
+    top: 0,
+    left: 0
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingPortal.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FloatingPortal",
+    ()=>FloatingPortal,
+    "useFloatingPortalNode",
+    ()=>useFloatingPortalNode,
+    "usePortalContext",
+    ()=>usePortalContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useId.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$FocusGuard$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/FocusGuard.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/tabbable.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createAttribute$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/createAttribute.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/constants.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const PortalContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](null);
+if ("TURBOPACK compile-time truthy", 1) PortalContext.displayName = "PortalContext";
+const usePortalContext = ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](PortalContext);
+const attr = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$createAttribute$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createAttribute"])('portal');
+function useFloatingPortalNode(props = {}) {
+    const { ref, container: containerProp, componentProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"], elementProps } = props;
+    const uniqueId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
+    const portalContext = usePortalContext();
+    const parentPortalNode = portalContext?.portalNode;
+    const [containerElement, setContainerElement] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const [portalNode, setPortalNode] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const setPortalNodeRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((node)=>{
+        if (node !== null) {
+            // the useIsoLayoutEffect below watching containerProp / parentPortalNode
+            // sets setPortalNode(null) when the container becomes null or changes.
+            // So even though the ref callback now ignores null, the portal node still gets cleared.
+            setPortalNode(node);
+        }
+    });
+    const containerRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        // Wait for the container to be resolved if explicitly `null`.
+        if (containerProp === null) {
+            if (containerRef.current) {
+                containerRef.current = null;
+                setPortalNode(null);
+                setContainerElement(null);
+            }
+            return;
+        }
+        // React 17 does not use React.useId().
+        if (uniqueId == null) {
+            return;
+        }
+        const resolvedContainer = (containerProp && ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isNode"])(containerProp) ? containerProp : containerProp.current)) ?? parentPortalNode ?? document.body;
+        if (resolvedContainer == null) {
+            if (containerRef.current) {
+                containerRef.current = null;
+                setPortalNode(null);
+                setContainerElement(null);
+            }
+            return;
+        }
+        if (containerRef.current !== resolvedContainer) {
+            containerRef.current = resolvedContainer;
+            setPortalNode(null);
+            setContainerElement(resolvedContainer);
+        }
+    }, [
+        containerProp,
+        parentPortalNode,
+        uniqueId
+    ]);
+    const portalElement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRenderElement"])('div', componentProps, {
+        ref: [
+            ref,
+            setPortalNodeRef
+        ],
+        props: [
+            {
+                id: uniqueId,
+                [attr]: ''
+            },
+            elementProps
+        ]
+    });
+    // This `createPortal` call injects `portalElement` into the `container`.
+    // Another call inside `FloatingPortal`/`FloatingPortalLite` then injects the children into `portalElement`.
+    const portalSubtree = containerElement && portalElement ? /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createPortal"](portalElement, containerElement) : null;
+    return {
+        portalNode,
+        portalSubtree
+    };
+}
+const FloatingPortal = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function FloatingPortal(componentProps, forwardedRef) {
+    const { children, container, className, render, renderGuards, ...elementProps } = componentProps;
+    const { portalNode, portalSubtree } = useFloatingPortalNode({
+        container,
+        ref: forwardedRef,
+        componentProps,
+        elementProps
+    });
+    const beforeOutsideRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const afterOutsideRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const beforeInsideRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const afterInsideRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const [focusManagerState, setFocusManagerState] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const modal = focusManagerState?.modal;
+    const open = focusManagerState?.open;
+    const shouldRenderGuards = typeof renderGuards === 'boolean' ? renderGuards : !!focusManagerState && !focusManagerState.modal && focusManagerState.open && !!portalNode;
+    // https://codesandbox.io/s/tabbable-portal-f4tng?file=/src/TabbablePortal.tsx
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!portalNode || modal) {
+            return undefined;
+        }
+        // Make sure elements inside the portal element are tabbable only when the
+        // portal has already been focused, either by tabbing into a focus trap
+        // element outside or using the mouse.
+        function onFocus(event) {
+            if (portalNode && event.relatedTarget && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isOutsideEvent"])(event)) {
+                const focusing = event.type === 'focusin';
+                const manageFocus = focusing ? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["enableFocusInside"] : __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["disableFocusInside"];
+                manageFocus(portalNode);
+            }
+        }
+        // Listen to the event on the capture phase so they run before the focus
+        // trap elements onFocus prop is called.
+        portalNode.addEventListener('focusin', onFocus, true);
+        portalNode.addEventListener('focusout', onFocus, true);
+        return ()=>{
+            portalNode.removeEventListener('focusin', onFocus, true);
+            portalNode.removeEventListener('focusout', onFocus, true);
+        };
+    }, [
+        portalNode,
+        modal
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!portalNode || open) {
+            return;
+        }
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["enableFocusInside"])(portalNode);
+    }, [
+        open,
+        portalNode
+    ]);
+    const portalContextValue = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            beforeOutsideRef,
+            afterOutsideRef,
+            beforeInsideRef,
+            afterInsideRef,
+            portalNode,
+            setFocusManagerState
+        }), [
+        portalNode
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxs"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+        children: [
+            portalSubtree,
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxs"])(PortalContext.Provider, {
+                value: portalContextValue,
+                children: [
+                    shouldRenderGuards && portalNode && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$FocusGuard$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FocusGuard"], {
+                        "data-type": "outside",
+                        ref: beforeOutsideRef,
+                        onFocus: (event)=>{
+                            if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isOutsideEvent"])(event, portalNode)) {
+                                beforeInsideRef.current?.focus();
+                            } else {
+                                const domReference = focusManagerState ? focusManagerState.domReference : null;
+                                const prevTabbable = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getPreviousTabbable"])(domReference);
+                                prevTabbable?.focus();
+                            }
+                        }
+                    }),
+                    shouldRenderGuards && portalNode && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])("span", {
+                        "aria-owns": portalNode.id,
+                        style: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerVisuallyHidden"]
+                    }),
+                    portalNode && /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createPortal"](children, portalNode),
+                    shouldRenderGuards && portalNode && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$FocusGuard$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FocusGuard"], {
+                        "data-type": "outside",
+                        ref: afterOutsideRef,
+                        onFocus: (event)=>{
+                            if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isOutsideEvent"])(event, portalNode)) {
+                                afterInsideRef.current?.focus();
+                            } else {
+                                const domReference = focusManagerState ? focusManagerState.domReference : null;
+                                const nextTabbable = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$tabbable$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNextTabbable"])(domReference);
+                                nextTabbable?.focus();
+                                if (focusManagerState?.closeOnFocusOut) {
+                                    focusManagerState?.onOpenChange(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].focusOut, event.nativeEvent));
+                                }
+                            }
+                        }
+                    })
+                ]
+            })
+        ]
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) FloatingPortal.displayName = "FloatingPortal";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/FloatingPortalLite.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FloatingPortalLite",
+    ()=>FloatingPortalLite
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingPortal$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingPortal.js [app-ssr] (ecmascript)");
+/**
+ * `FloatingPortal` includes tabbable logic handling for focus management.
+ * For components that don't need tabbable logic, use `FloatingPortalLite`.
+ * @internal
+ */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+const FloatingPortalLite = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function FloatingPortalLite(componentProps, forwardedRef) {
+    const { children, container, className, render, ...elementProps } = componentProps;
+    const { portalNode, portalSubtree } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingPortal$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingPortalNode"])({
+        container,
+        ref: forwardedRef,
+        componentProps,
+        elementProps
+    });
+    if (!portalSubtree && !portalNode) {
+        return null;
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxs"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+        children: [
+            portalSubtree,
+            portalNode && /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createPortal"](children, portalNode)
+        ]
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) FloatingPortalLite.displayName = "FloatingPortalLite";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/portal/TooltipPortal.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipPortal",
+    ()=>TooltipPortal
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$portal$2f$TooltipPortalContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/portal/TooltipPortalContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$FloatingPortalLite$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/FloatingPortalLite.js [app-ssr] (ecmascript)");
+/**
+ * A portal element that moves the popup to a different part of the DOM.
+ * By default, the portal element is appended to `<body>`.
+ * Renders a `<div>` element.
+ *
+ * Documentation: [Base UI Tooltip](https://base-ui.com/react/components/tooltip)
+ */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+const TooltipPortal = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function TooltipPortal(props, forwardedRef) {
+    const { keepMounted = false, ...portalProps } = props;
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipRootContext"])();
+    const mounted = store.useState('mounted');
+    const shouldRender = mounted || keepMounted;
+    if (!shouldRender) {
+        return null;
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$portal$2f$TooltipPortalContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipPortalContext"].Provider, {
+        value: keepMounted,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$FloatingPortalLite$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FloatingPortalLite"], {
+            ref: forwardedRef,
+            ...portalProps
+        })
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipPortal.displayName = "TooltipPortal";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositionerContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipPositionerContext",
+    ()=>TooltipPositionerContext,
+    "useTooltipPositionerContext",
+    ()=>useTooltipPositionerContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+const TooltipPositionerContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](undefined);
+if ("TURBOPACK compile-time truthy", 1) TooltipPositionerContext.displayName = "TooltipPositionerContext";
+function useTooltipPositionerContext() {
+    const context = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](TooltipPositionerContext);
+    if (context === undefined) {
+        throw new Error(("TURBOPACK compile-time truthy", 1) ? 'Base UI: TooltipPositionerContext is missing. TooltipPositioner parts must be placed within <Tooltip.Positioner>.' : "TURBOPACK unreachable");
+    }
+    return context;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "alignments",
+    ()=>alignments,
+    "clamp",
+    ()=>clamp,
+    "createCoords",
+    ()=>createCoords,
+    "evaluate",
+    ()=>evaluate,
+    "expandPaddingObject",
+    ()=>expandPaddingObject,
+    "floor",
+    ()=>floor,
+    "getAlignment",
+    ()=>getAlignment,
+    "getAlignmentAxis",
+    ()=>getAlignmentAxis,
+    "getAlignmentSides",
+    ()=>getAlignmentSides,
+    "getAxisLength",
+    ()=>getAxisLength,
+    "getExpandedPlacements",
+    ()=>getExpandedPlacements,
+    "getOppositeAlignmentPlacement",
+    ()=>getOppositeAlignmentPlacement,
+    "getOppositeAxis",
+    ()=>getOppositeAxis,
+    "getOppositeAxisPlacements",
+    ()=>getOppositeAxisPlacements,
+    "getOppositePlacement",
+    ()=>getOppositePlacement,
+    "getPaddingObject",
+    ()=>getPaddingObject,
+    "getSide",
+    ()=>getSide,
+    "getSideAxis",
+    ()=>getSideAxis,
+    "max",
+    ()=>max,
+    "min",
+    ()=>min,
+    "placements",
+    ()=>placements,
+    "rectToClientRect",
+    ()=>rectToClientRect,
+    "round",
+    ()=>round,
+    "sides",
+    ()=>sides
+]);
+/**
+ * Custom positioning reference element.
+ * @see https://floating-ui.com/docs/virtual-elements
+ */ const sides = [
+    'top',
+    'right',
+    'bottom',
+    'left'
+];
+const alignments = [
+    'start',
+    'end'
+];
+const placements = /*#__PURE__*/ sides.reduce((acc, side)=>acc.concat(side, side + "-" + alignments[0], side + "-" + alignments[1]), []);
+const min = Math.min;
+const max = Math.max;
+const round = Math.round;
+const floor = Math.floor;
+const createCoords = (v)=>({
+        x: v,
+        y: v
+    });
+const oppositeSideMap = {
+    left: 'right',
+    right: 'left',
+    bottom: 'top',
+    top: 'bottom'
+};
+function clamp(start, value, end) {
+    return max(start, min(value, end));
+}
+function evaluate(value, param) {
+    return typeof value === 'function' ? value(param) : value;
+}
+function getSide(placement) {
+    return placement.split('-')[0];
+}
+function getAlignment(placement) {
+    return placement.split('-')[1];
+}
+function getOppositeAxis(axis) {
+    return axis === 'x' ? 'y' : 'x';
+}
+function getAxisLength(axis) {
+    return axis === 'y' ? 'height' : 'width';
+}
+function getSideAxis(placement) {
+    const firstChar = placement[0];
+    return firstChar === 't' || firstChar === 'b' ? 'y' : 'x';
+}
+function getAlignmentAxis(placement) {
+    return getOppositeAxis(getSideAxis(placement));
+}
+function getAlignmentSides(placement, rects, rtl) {
+    if (rtl === void 0) {
+        rtl = false;
+    }
+    const alignment = getAlignment(placement);
+    const alignmentAxis = getAlignmentAxis(placement);
+    const length = getAxisLength(alignmentAxis);
+    let mainAlignmentSide = alignmentAxis === 'x' ? alignment === (rtl ? 'end' : 'start') ? 'right' : 'left' : alignment === 'start' ? 'bottom' : 'top';
+    if (rects.reference[length] > rects.floating[length]) {
+        mainAlignmentSide = getOppositePlacement(mainAlignmentSide);
+    }
+    return [
+        mainAlignmentSide,
+        getOppositePlacement(mainAlignmentSide)
+    ];
+}
+function getExpandedPlacements(placement) {
+    const oppositePlacement = getOppositePlacement(placement);
+    return [
+        getOppositeAlignmentPlacement(placement),
+        oppositePlacement,
+        getOppositeAlignmentPlacement(oppositePlacement)
+    ];
+}
+function getOppositeAlignmentPlacement(placement) {
+    return placement.includes('start') ? placement.replace('start', 'end') : placement.replace('end', 'start');
+}
+const lrPlacement = [
+    'left',
+    'right'
+];
+const rlPlacement = [
+    'right',
+    'left'
+];
+const tbPlacement = [
+    'top',
+    'bottom'
+];
+const btPlacement = [
+    'bottom',
+    'top'
+];
+function getSideList(side, isStart, rtl) {
+    switch(side){
+        case 'top':
+        case 'bottom':
+            if (rtl) return isStart ? rlPlacement : lrPlacement;
+            return isStart ? lrPlacement : rlPlacement;
+        case 'left':
+        case 'right':
+            return isStart ? tbPlacement : btPlacement;
+        default:
+            return [];
+    }
+}
+function getOppositeAxisPlacements(placement, flipAlignment, direction, rtl) {
+    const alignment = getAlignment(placement);
+    let list = getSideList(getSide(placement), direction === 'start', rtl);
+    if (alignment) {
+        list = list.map((side)=>side + "-" + alignment);
+        if (flipAlignment) {
+            list = list.concat(list.map(getOppositeAlignmentPlacement));
+        }
+    }
+    return list;
+}
+function getOppositePlacement(placement) {
+    const side = getSide(placement);
+    return oppositeSideMap[side] + placement.slice(side.length);
+}
+function expandPaddingObject(padding) {
+    return {
+        top: 0,
+        right: 0,
+        bottom: 0,
+        left: 0,
+        ...padding
+    };
+}
+function getPaddingObject(padding) {
+    return typeof padding !== 'number' ? expandPaddingObject(padding) : {
+        top: padding,
+        right: padding,
+        bottom: padding,
+        left: padding
+    };
+}
+function rectToClientRect(rect) {
+    const { x, y, width, height } = rect;
+    return {
+        width,
+        height,
+        top: y,
+        left: x,
+        right: x + width,
+        bottom: y + height,
+        x,
+        y
+    };
+}
+;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/core/dist/floating-ui.core.mjs [app-ssr] (ecmascript) <locals>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "arrow",
+    ()=>arrow,
+    "autoPlacement",
+    ()=>autoPlacement,
+    "computePosition",
+    ()=>computePosition,
+    "detectOverflow",
+    ()=>detectOverflow,
+    "flip",
+    ()=>flip,
+    "hide",
+    ()=>hide,
+    "inline",
+    ()=>inline,
+    "limitShift",
+    ()=>limitShift,
+    "offset",
+    ()=>offset,
+    "shift",
+    ()=>shift,
+    "size",
+    ()=>size
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)");
+;
+;
+function computeCoordsFromPlacement(_ref, placement, rtl) {
+    let { reference, floating } = _ref;
+    const sideAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(placement);
+    const alignmentAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignmentAxis"])(placement);
+    const alignLength = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAxisLength"])(alignmentAxis);
+    const side = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement);
+    const isVertical = sideAxis === 'y';
+    const commonX = reference.x + reference.width / 2 - floating.width / 2;
+    const commonY = reference.y + reference.height / 2 - floating.height / 2;
+    const commonAlign = reference[alignLength] / 2 - floating[alignLength] / 2;
+    let coords;
+    switch(side){
+        case 'top':
+            coords = {
+                x: commonX,
+                y: reference.y - floating.height
+            };
+            break;
+        case 'bottom':
+            coords = {
+                x: commonX,
+                y: reference.y + reference.height
+            };
+            break;
+        case 'right':
+            coords = {
+                x: reference.x + reference.width,
+                y: commonY
+            };
+            break;
+        case 'left':
+            coords = {
+                x: reference.x - floating.width,
+                y: commonY
+            };
+            break;
+        default:
+            coords = {
+                x: reference.x,
+                y: reference.y
+            };
+    }
+    switch((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement)){
+        case 'start':
+            coords[alignmentAxis] -= commonAlign * (rtl && isVertical ? -1 : 1);
+            break;
+        case 'end':
+            coords[alignmentAxis] += commonAlign * (rtl && isVertical ? -1 : 1);
+            break;
+    }
+    return coords;
+}
+/**
+ * Resolves with an object of overflow side offsets that determine how much the
+ * element is overflowing a given clipping boundary on each side.
+ * - positive = overflowing the boundary by that number of pixels
+ * - negative = how many pixels left before it will overflow
+ * - 0 = lies flush with the boundary
+ * @see https://floating-ui.com/docs/detectOverflow
+ */ async function detectOverflow(state, options) {
+    var _await$platform$isEle;
+    if (options === void 0) {
+        options = {};
+    }
+    const { x, y, platform, rects, elements, strategy } = state;
+    const { boundary = 'clippingAncestors', rootBoundary = 'viewport', elementContext = 'floating', altBoundary = false, padding = 0 } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+    const paddingObject = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getPaddingObject"])(padding);
+    const altContext = elementContext === 'floating' ? 'reference' : 'floating';
+    const element = elements[altBoundary ? altContext : elementContext];
+    const clippingClientRect = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["rectToClientRect"])(await platform.getClippingRect({
+        element: ((_await$platform$isEle = await (platform.isElement == null ? void 0 : platform.isElement(element))) != null ? _await$platform$isEle : true) ? element : element.contextElement || await (platform.getDocumentElement == null ? void 0 : platform.getDocumentElement(elements.floating)),
+        boundary,
+        rootBoundary,
+        strategy
+    }));
+    const rect = elementContext === 'floating' ? {
+        x,
+        y,
+        width: rects.floating.width,
+        height: rects.floating.height
+    } : rects.reference;
+    const offsetParent = await (platform.getOffsetParent == null ? void 0 : platform.getOffsetParent(elements.floating));
+    const offsetScale = await (platform.isElement == null ? void 0 : platform.isElement(offsetParent)) ? await (platform.getScale == null ? void 0 : platform.getScale(offsetParent)) || {
+        x: 1,
+        y: 1
+    } : {
+        x: 1,
+        y: 1
+    };
+    const elementClientRect = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["rectToClientRect"])(platform.convertOffsetParentRelativeRectToViewportRelativeRect ? await platform.convertOffsetParentRelativeRectToViewportRelativeRect({
+        elements,
+        rect,
+        offsetParent,
+        strategy
+    }) : rect);
+    return {
+        top: (clippingClientRect.top - elementClientRect.top + paddingObject.top) / offsetScale.y,
+        bottom: (elementClientRect.bottom - clippingClientRect.bottom + paddingObject.bottom) / offsetScale.y,
+        left: (clippingClientRect.left - elementClientRect.left + paddingObject.left) / offsetScale.x,
+        right: (elementClientRect.right - clippingClientRect.right + paddingObject.right) / offsetScale.x
+    };
+}
+// Maximum number of resets that can occur before bailing to avoid infinite reset loops.
+const MAX_RESET_COUNT = 50;
+/**
+ * Computes the `x` and `y` coordinates that will place the floating element
+ * next to a given reference element.
+ *
+ * This export does not have any `platform` interface logic. You will need to
+ * write one for the platform you are using Floating UI with.
+ */ const computePosition = async (reference, floating, config)=>{
+    const { placement = 'bottom', strategy = 'absolute', middleware = [], platform } = config;
+    const platformWithDetectOverflow = platform.detectOverflow ? platform : {
+        ...platform,
+        detectOverflow
+    };
+    const rtl = await (platform.isRTL == null ? void 0 : platform.isRTL(floating));
+    let rects = await platform.getElementRects({
+        reference,
+        floating,
+        strategy
+    });
+    let { x, y } = computeCoordsFromPlacement(rects, placement, rtl);
+    let statefulPlacement = placement;
+    let resetCount = 0;
+    const middlewareData = {};
+    for(let i = 0; i < middleware.length; i++){
+        const currentMiddleware = middleware[i];
+        if (!currentMiddleware) {
+            continue;
+        }
+        const { name, fn } = currentMiddleware;
+        const { x: nextX, y: nextY, data, reset } = await fn({
+            x,
+            y,
+            initialPlacement: placement,
+            placement: statefulPlacement,
+            strategy,
+            middlewareData,
+            rects,
+            platform: platformWithDetectOverflow,
+            elements: {
+                reference,
+                floating
+            }
+        });
+        x = nextX != null ? nextX : x;
+        y = nextY != null ? nextY : y;
+        middlewareData[name] = {
+            ...middlewareData[name],
+            ...data
+        };
+        if (reset && resetCount < MAX_RESET_COUNT) {
+            resetCount++;
+            if (typeof reset === 'object') {
+                if (reset.placement) {
+                    statefulPlacement = reset.placement;
+                }
+                if (reset.rects) {
+                    rects = reset.rects === true ? await platform.getElementRects({
+                        reference,
+                        floating,
+                        strategy
+                    }) : reset.rects;
+                }
+                ({ x, y } = computeCoordsFromPlacement(rects, statefulPlacement, rtl));
+            }
+            i = -1;
+        }
+    }
+    return {
+        x,
+        y,
+        placement: statefulPlacement,
+        strategy,
+        middlewareData
+    };
+};
+/**
+ * Provides data to position an inner element of the floating element so that it
+ * appears centered to the reference element.
+ * @see https://floating-ui.com/docs/arrow
+ */ const arrow = (options)=>({
+        name: 'arrow',
+        options,
+        async fn (state) {
+            const { x, y, placement, rects, platform, elements, middlewareData } = state;
+            // Since `element` is required, we don't Partial<> the type.
+            const { element, padding = 0 } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state) || {};
+            if (element == null) {
+                return {};
+            }
+            const paddingObject = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getPaddingObject"])(padding);
+            const coords = {
+                x,
+                y
+            };
+            const axis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignmentAxis"])(placement);
+            const length = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAxisLength"])(axis);
+            const arrowDimensions = await platform.getDimensions(element);
+            const isYAxis = axis === 'y';
+            const minProp = isYAxis ? 'top' : 'left';
+            const maxProp = isYAxis ? 'bottom' : 'right';
+            const clientProp = isYAxis ? 'clientHeight' : 'clientWidth';
+            const endDiff = rects.reference[length] + rects.reference[axis] - coords[axis] - rects.floating[length];
+            const startDiff = coords[axis] - rects.reference[axis];
+            const arrowOffsetParent = await (platform.getOffsetParent == null ? void 0 : platform.getOffsetParent(element));
+            let clientSize = arrowOffsetParent ? arrowOffsetParent[clientProp] : 0;
+            // DOM platform can return `window` as the `offsetParent`.
+            if (!clientSize || !await (platform.isElement == null ? void 0 : platform.isElement(arrowOffsetParent))) {
+                clientSize = elements.floating[clientProp] || rects.floating[length];
+            }
+            const centerToReference = endDiff / 2 - startDiff / 2;
+            // If the padding is large enough that it causes the arrow to no longer be
+            // centered, modify the padding so that it is centered.
+            const largestPossiblePadding = clientSize / 2 - arrowDimensions[length] / 2 - 1;
+            const minPadding = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(paddingObject[minProp], largestPossiblePadding);
+            const maxPadding = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(paddingObject[maxProp], largestPossiblePadding);
+            // Make sure the arrow doesn't overflow the floating element if the center
+            // point is outside the floating element's bounds.
+            const min$1 = minPadding;
+            const max = clientSize - arrowDimensions[length] - maxPadding;
+            const center = clientSize / 2 - arrowDimensions[length] / 2 + centerToReference;
+            const offset = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clamp"])(min$1, center, max);
+            // If the reference is small enough that the arrow's padding causes it to
+            // to point to nothing for an aligned placement, adjust the offset of the
+            // floating element itself. To ensure `shift()` continues to take action,
+            // a single reset is performed when this is true.
+            const shouldAddOffset = !middlewareData.arrow && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement) != null && center !== offset && rects.reference[length] / 2 - (center < min$1 ? minPadding : maxPadding) - arrowDimensions[length] / 2 < 0;
+            const alignmentOffset = shouldAddOffset ? center < min$1 ? center - min$1 : center - max : 0;
+            return {
+                [axis]: coords[axis] + alignmentOffset,
+                data: {
+                    [axis]: offset,
+                    centerOffset: center - offset - alignmentOffset,
+                    ...shouldAddOffset && {
+                        alignmentOffset
+                    }
+                },
+                reset: shouldAddOffset
+            };
+        }
+    });
+function getPlacementList(alignment, autoAlignment, allowedPlacements) {
+    const allowedPlacementsSortedByAlignment = alignment ? [
+        ...allowedPlacements.filter((placement)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement) === alignment),
+        ...allowedPlacements.filter((placement)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement) !== alignment)
+    ] : allowedPlacements.filter((placement)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement) === placement);
+    return allowedPlacementsSortedByAlignment.filter((placement)=>{
+        if (alignment) {
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement) === alignment || (autoAlignment ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOppositeAlignmentPlacement"])(placement) !== placement : false);
+        }
+        return true;
+    });
+}
+/**
+ * Optimizes the visibility of the floating element by choosing the placement
+ * that has the most space available automatically, without needing to specify a
+ * preferred placement. Alternative to `flip`.
+ * @see https://floating-ui.com/docs/autoPlacement
+ */ const autoPlacement = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        name: 'autoPlacement',
+        options,
+        async fn (state) {
+            var _middlewareData$autoP, _middlewareData$autoP2, _placementsThatFitOnE;
+            const { rects, middlewareData, placement, platform, elements } = state;
+            const { crossAxis = false, alignment, allowedPlacements = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["placements"], autoAlignment = true, ...detectOverflowOptions } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            const placements$1 = alignment !== undefined || allowedPlacements === __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["placements"] ? getPlacementList(alignment || null, autoAlignment, allowedPlacements) : allowedPlacements;
+            const overflow = await platform.detectOverflow(state, detectOverflowOptions);
+            const currentIndex = ((_middlewareData$autoP = middlewareData.autoPlacement) == null ? void 0 : _middlewareData$autoP.index) || 0;
+            const currentPlacement = placements$1[currentIndex];
+            if (currentPlacement == null) {
+                return {};
+            }
+            const alignmentSides = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignmentSides"])(currentPlacement, rects, await (platform.isRTL == null ? void 0 : platform.isRTL(elements.floating)));
+            // Make `computeCoords` start from the right place.
+            if (placement !== currentPlacement) {
+                return {
+                    reset: {
+                        placement: placements$1[0]
+                    }
+                };
+            }
+            const currentOverflows = [
+                overflow[(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(currentPlacement)],
+                overflow[alignmentSides[0]],
+                overflow[alignmentSides[1]]
+            ];
+            const allOverflows = [
+                ...((_middlewareData$autoP2 = middlewareData.autoPlacement) == null ? void 0 : _middlewareData$autoP2.overflows) || [],
+                {
+                    placement: currentPlacement,
+                    overflows: currentOverflows
+                }
+            ];
+            const nextPlacement = placements$1[currentIndex + 1];
+            // There are more placements to check.
+            if (nextPlacement) {
+                return {
+                    data: {
+                        index: currentIndex + 1,
+                        overflows: allOverflows
+                    },
+                    reset: {
+                        placement: nextPlacement
+                    }
+                };
+            }
+            const placementsSortedByMostSpace = allOverflows.map((d)=>{
+                const alignment = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(d.placement);
+                return [
+                    d.placement,
+                    alignment && crossAxis ? // Check along the mainAxis and main crossAxis side.
+                    d.overflows.slice(0, 2).reduce((acc, v)=>acc + v, 0) : // Check only the mainAxis.
+                    d.overflows[0],
+                    d.overflows
+                ];
+            }).sort((a, b)=>a[1] - b[1]);
+            const placementsThatFitOnEachSide = placementsSortedByMostSpace.filter((d)=>d[2].slice(0, // Aligned placements should not check their opposite crossAxis
+                // side.
+                (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(d[0]) ? 2 : 3).every((v)=>v <= 0));
+            const resetPlacement = ((_placementsThatFitOnE = placementsThatFitOnEachSide[0]) == null ? void 0 : _placementsThatFitOnE[0]) || placementsSortedByMostSpace[0][0];
+            if (resetPlacement !== placement) {
+                return {
+                    data: {
+                        index: currentIndex + 1,
+                        overflows: allOverflows
+                    },
+                    reset: {
+                        placement: resetPlacement
+                    }
+                };
+            }
+            return {};
+        }
+    };
+};
+/**
+ * Optimizes the visibility of the floating element by flipping the `placement`
+ * in order to keep it in view when the preferred placement(s) will overflow the
+ * clipping boundary. Alternative to `autoPlacement`.
+ * @see https://floating-ui.com/docs/flip
+ */ const flip = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        name: 'flip',
+        options,
+        async fn (state) {
+            var _middlewareData$arrow, _middlewareData$flip;
+            const { placement, middlewareData, rects, initialPlacement, platform, elements } = state;
+            const { mainAxis: checkMainAxis = true, crossAxis: checkCrossAxis = true, fallbackPlacements: specifiedFallbackPlacements, fallbackStrategy = 'bestFit', fallbackAxisSideDirection = 'none', flipAlignment = true, ...detectOverflowOptions } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            // If a reset by the arrow was caused due to an alignment offset being
+            // added, we should skip any logic now since `flip()` has already done its
+            // work.
+            // https://github.com/floating-ui/floating-ui/issues/2549#issuecomment-1719601643
+            if ((_middlewareData$arrow = middlewareData.arrow) != null && _middlewareData$arrow.alignmentOffset) {
+                return {};
+            }
+            const side = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement);
+            const initialSideAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(initialPlacement);
+            const isBasePlacement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(initialPlacement) === initialPlacement;
+            const rtl = await (platform.isRTL == null ? void 0 : platform.isRTL(elements.floating));
+            const fallbackPlacements = specifiedFallbackPlacements || (isBasePlacement || !flipAlignment ? [
+                (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOppositePlacement"])(initialPlacement)
+            ] : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getExpandedPlacements"])(initialPlacement));
+            const hasFallbackAxisSideDirection = fallbackAxisSideDirection !== 'none';
+            if (!specifiedFallbackPlacements && hasFallbackAxisSideDirection) {
+                fallbackPlacements.push(...(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOppositeAxisPlacements"])(initialPlacement, flipAlignment, fallbackAxisSideDirection, rtl));
+            }
+            const placements = [
+                initialPlacement,
+                ...fallbackPlacements
+            ];
+            const overflow = await platform.detectOverflow(state, detectOverflowOptions);
+            const overflows = [];
+            let overflowsData = ((_middlewareData$flip = middlewareData.flip) == null ? void 0 : _middlewareData$flip.overflows) || [];
+            if (checkMainAxis) {
+                overflows.push(overflow[side]);
+            }
+            if (checkCrossAxis) {
+                const sides = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignmentSides"])(placement, rects, rtl);
+                overflows.push(overflow[sides[0]], overflow[sides[1]]);
+            }
+            overflowsData = [
+                ...overflowsData,
+                {
+                    placement,
+                    overflows
+                }
+            ];
+            // One or more sides is overflowing.
+            if (!overflows.every((side)=>side <= 0)) {
+                var _middlewareData$flip2, _overflowsData$filter;
+                const nextIndex = (((_middlewareData$flip2 = middlewareData.flip) == null ? void 0 : _middlewareData$flip2.index) || 0) + 1;
+                const nextPlacement = placements[nextIndex];
+                if (nextPlacement) {
+                    const ignoreCrossAxisOverflow = checkCrossAxis === 'alignment' ? initialSideAxis !== (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(nextPlacement) : false;
+                    if (!ignoreCrossAxisOverflow || // We leave the current main axis only if every placement on that axis
+                    // overflows the main axis.
+                    overflowsData.every((d)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(d.placement) === initialSideAxis ? d.overflows[0] > 0 : true)) {
+                        // Try next placement and re-run the lifecycle.
+                        return {
+                            data: {
+                                index: nextIndex,
+                                overflows: overflowsData
+                            },
+                            reset: {
+                                placement: nextPlacement
+                            }
+                        };
+                    }
+                }
+                // First, find the candidates that fit on the mainAxis side of overflow,
+                // then find the placement that fits the best on the main crossAxis side.
+                let resetPlacement = (_overflowsData$filter = overflowsData.filter((d)=>d.overflows[0] <= 0).sort((a, b)=>a.overflows[1] - b.overflows[1])[0]) == null ? void 0 : _overflowsData$filter.placement;
+                // Otherwise fallback.
+                if (!resetPlacement) {
+                    switch(fallbackStrategy){
+                        case 'bestFit':
+                            {
+                                var _overflowsData$filter2;
+                                const placement = (_overflowsData$filter2 = overflowsData.filter((d)=>{
+                                    if (hasFallbackAxisSideDirection) {
+                                        const currentSideAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(d.placement);
+                                        return currentSideAxis === initialSideAxis || // Create a bias to the `y` side axis due to horizontal
+                                        // reading directions favoring greater width.
+                                        currentSideAxis === 'y';
+                                    }
+                                    return true;
+                                }).map((d)=>[
+                                        d.placement,
+                                        d.overflows.filter((overflow)=>overflow > 0).reduce((acc, overflow)=>acc + overflow, 0)
+                                    ]).sort((a, b)=>a[1] - b[1])[0]) == null ? void 0 : _overflowsData$filter2[0];
+                                if (placement) {
+                                    resetPlacement = placement;
+                                }
+                                break;
+                            }
+                        case 'initialPlacement':
+                            resetPlacement = initialPlacement;
+                            break;
+                    }
+                }
+                if (placement !== resetPlacement) {
+                    return {
+                        reset: {
+                            placement: resetPlacement
+                        }
+                    };
+                }
+            }
+            return {};
+        }
+    };
+};
+function getSideOffsets(overflow, rect) {
+    return {
+        top: overflow.top - rect.height,
+        right: overflow.right - rect.width,
+        bottom: overflow.bottom - rect.height,
+        left: overflow.left - rect.width
+    };
+}
+function isAnySideFullyClipped(overflow) {
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["sides"].some((side)=>overflow[side] >= 0);
+}
+/**
+ * Provides data to hide the floating element in applicable situations, such as
+ * when it is not in the same clipping context as the reference element.
+ * @see https://floating-ui.com/docs/hide
+ */ const hide = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        name: 'hide',
+        options,
+        async fn (state) {
+            const { rects, platform } = state;
+            const { strategy = 'referenceHidden', ...detectOverflowOptions } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            switch(strategy){
+                case 'referenceHidden':
+                    {
+                        const overflow = await platform.detectOverflow(state, {
+                            ...detectOverflowOptions,
+                            elementContext: 'reference'
+                        });
+                        const offsets = getSideOffsets(overflow, rects.reference);
+                        return {
+                            data: {
+                                referenceHiddenOffsets: offsets,
+                                referenceHidden: isAnySideFullyClipped(offsets)
+                            }
+                        };
+                    }
+                case 'escaped':
+                    {
+                        const overflow = await platform.detectOverflow(state, {
+                            ...detectOverflowOptions,
+                            altBoundary: true
+                        });
+                        const offsets = getSideOffsets(overflow, rects.floating);
+                        return {
+                            data: {
+                                escapedOffsets: offsets,
+                                escaped: isAnySideFullyClipped(offsets)
+                            }
+                        };
+                    }
+                default:
+                    {
+                        return {};
+                    }
+            }
+        }
+    };
+};
+function getBoundingRect(rects) {
+    const minX = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(...rects.map((rect)=>rect.left));
+    const minY = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(...rects.map((rect)=>rect.top));
+    const maxX = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(...rects.map((rect)=>rect.right));
+    const maxY = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(...rects.map((rect)=>rect.bottom));
+    return {
+        x: minX,
+        y: minY,
+        width: maxX - minX,
+        height: maxY - minY
+    };
+}
+function getRectsByLine(rects) {
+    const sortedRects = rects.slice().sort((a, b)=>a.y - b.y);
+    const groups = [];
+    let prevRect = null;
+    for(let i = 0; i < sortedRects.length; i++){
+        const rect = sortedRects[i];
+        if (!prevRect || rect.y - prevRect.y > prevRect.height / 2) {
+            groups.push([
+                rect
+            ]);
+        } else {
+            groups[groups.length - 1].push(rect);
+        }
+        prevRect = rect;
+    }
+    return groups.map((rect)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["rectToClientRect"])(getBoundingRect(rect)));
+}
+/**
+ * Provides improved positioning for inline reference elements that can span
+ * over multiple lines, such as hyperlinks or range selections.
+ * @see https://floating-ui.com/docs/inline
+ */ const inline = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        name: 'inline',
+        options,
+        async fn (state) {
+            const { placement, elements, rects, platform, strategy } = state;
+            // A MouseEvent's client{X,Y} coords can be up to 2 pixels off a
+            // ClientRect's bounds, despite the event listener being triggered. A
+            // padding of 2 seems to handle this issue.
+            const { padding = 2, x, y } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            const nativeClientRects = Array.from(await (platform.getClientRects == null ? void 0 : platform.getClientRects(elements.reference)) || []);
+            const clientRects = getRectsByLine(nativeClientRects);
+            const fallback = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["rectToClientRect"])(getBoundingRect(nativeClientRects));
+            const paddingObject = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getPaddingObject"])(padding);
+            function getBoundingClientRect() {
+                // There are two rects and they are disjoined.
+                if (clientRects.length === 2 && clientRects[0].left > clientRects[1].right && x != null && y != null) {
+                    // Find the first rect in which the point is fully inside.
+                    return clientRects.find((rect)=>x > rect.left - paddingObject.left && x < rect.right + paddingObject.right && y > rect.top - paddingObject.top && y < rect.bottom + paddingObject.bottom) || fallback;
+                }
+                // There are 2 or more connected rects.
+                if (clientRects.length >= 2) {
+                    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(placement) === 'y') {
+                        const firstRect = clientRects[0];
+                        const lastRect = clientRects[clientRects.length - 1];
+                        const isTop = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement) === 'top';
+                        const top = firstRect.top;
+                        const bottom = lastRect.bottom;
+                        const left = isTop ? firstRect.left : lastRect.left;
+                        const right = isTop ? firstRect.right : lastRect.right;
+                        const width = right - left;
+                        const height = bottom - top;
+                        return {
+                            top,
+                            bottom,
+                            left,
+                            right,
+                            width,
+                            height,
+                            x: left,
+                            y: top
+                        };
+                    }
+                    const isLeftSide = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement) === 'left';
+                    const maxRight = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(...clientRects.map((rect)=>rect.right));
+                    const minLeft = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(...clientRects.map((rect)=>rect.left));
+                    const measureRects = clientRects.filter((rect)=>isLeftSide ? rect.left === minLeft : rect.right === maxRight);
+                    const top = measureRects[0].top;
+                    const bottom = measureRects[measureRects.length - 1].bottom;
+                    const left = minLeft;
+                    const right = maxRight;
+                    const width = right - left;
+                    const height = bottom - top;
+                    return {
+                        top,
+                        bottom,
+                        left,
+                        right,
+                        width,
+                        height,
+                        x: left,
+                        y: top
+                    };
+                }
+                return fallback;
+            }
+            const resetRects = await platform.getElementRects({
+                reference: {
+                    getBoundingClientRect
+                },
+                floating: elements.floating,
+                strategy
+            });
+            if (rects.reference.x !== resetRects.reference.x || rects.reference.y !== resetRects.reference.y || rects.reference.width !== resetRects.reference.width || rects.reference.height !== resetRects.reference.height) {
+                return {
+                    reset: {
+                        rects: resetRects
+                    }
+                };
+            }
+            return {};
+        }
+    };
+};
+const originSides = /*#__PURE__*/ new Set([
+    'left',
+    'top'
+]);
+// For type backwards-compatibility, the `OffsetOptions` type was also
+// Derivable.
+async function convertValueToCoords(state, options) {
+    const { placement, platform, elements } = state;
+    const rtl = await (platform.isRTL == null ? void 0 : platform.isRTL(elements.floating));
+    const side = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement);
+    const alignment = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement);
+    const isVertical = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(placement) === 'y';
+    const mainAxisMulti = originSides.has(side) ? -1 : 1;
+    const crossAxisMulti = rtl && isVertical ? -1 : 1;
+    const rawValue = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+    // eslint-disable-next-line prefer-const
+    let { mainAxis, crossAxis, alignmentAxis } = typeof rawValue === 'number' ? {
+        mainAxis: rawValue,
+        crossAxis: 0,
+        alignmentAxis: null
+    } : {
+        mainAxis: rawValue.mainAxis || 0,
+        crossAxis: rawValue.crossAxis || 0,
+        alignmentAxis: rawValue.alignmentAxis
+    };
+    if (alignment && typeof alignmentAxis === 'number') {
+        crossAxis = alignment === 'end' ? alignmentAxis * -1 : alignmentAxis;
+    }
+    return isVertical ? {
+        x: crossAxis * crossAxisMulti,
+        y: mainAxis * mainAxisMulti
+    } : {
+        x: mainAxis * mainAxisMulti,
+        y: crossAxis * crossAxisMulti
+    };
+}
+/**
+ * Modifies the placement by translating the floating element along the
+ * specified axes.
+ * A number (shorthand for `mainAxis` or distance), or an axes configuration
+ * object may be passed.
+ * @see https://floating-ui.com/docs/offset
+ */ const offset = function(options) {
+    if (options === void 0) {
+        options = 0;
+    }
+    return {
+        name: 'offset',
+        options,
+        async fn (state) {
+            var _middlewareData$offse, _middlewareData$arrow;
+            const { x, y, placement, middlewareData } = state;
+            const diffCoords = await convertValueToCoords(state, options);
+            // If the placement is the same and the arrow caused an alignment offset
+            // then we don't need to change the positioning coordinates.
+            if (placement === ((_middlewareData$offse = middlewareData.offset) == null ? void 0 : _middlewareData$offse.placement) && (_middlewareData$arrow = middlewareData.arrow) != null && _middlewareData$arrow.alignmentOffset) {
+                return {};
+            }
+            return {
+                x: x + diffCoords.x,
+                y: y + diffCoords.y,
+                data: {
+                    ...diffCoords,
+                    placement
+                }
+            };
+        }
+    };
+};
+/**
+ * Optimizes the visibility of the floating element by shifting it in order to
+ * keep it in view when it will overflow the clipping boundary.
+ * @see https://floating-ui.com/docs/shift
+ */ const shift = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        name: 'shift',
+        options,
+        async fn (state) {
+            const { x, y, placement, platform } = state;
+            const { mainAxis: checkMainAxis = true, crossAxis: checkCrossAxis = false, limiter = {
+                fn: (_ref)=>{
+                    let { x, y } = _ref;
+                    return {
+                        x,
+                        y
+                    };
+                }
+            }, ...detectOverflowOptions } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            const coords = {
+                x,
+                y
+            };
+            const overflow = await platform.detectOverflow(state, detectOverflowOptions);
+            const crossAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement));
+            const mainAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOppositeAxis"])(crossAxis);
+            let mainAxisCoord = coords[mainAxis];
+            let crossAxisCoord = coords[crossAxis];
+            if (checkMainAxis) {
+                const minSide = mainAxis === 'y' ? 'top' : 'left';
+                const maxSide = mainAxis === 'y' ? 'bottom' : 'right';
+                const min = mainAxisCoord + overflow[minSide];
+                const max = mainAxisCoord - overflow[maxSide];
+                mainAxisCoord = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clamp"])(min, mainAxisCoord, max);
+            }
+            if (checkCrossAxis) {
+                const minSide = crossAxis === 'y' ? 'top' : 'left';
+                const maxSide = crossAxis === 'y' ? 'bottom' : 'right';
+                const min = crossAxisCoord + overflow[minSide];
+                const max = crossAxisCoord - overflow[maxSide];
+                crossAxisCoord = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clamp"])(min, crossAxisCoord, max);
+            }
+            const limitedCoords = limiter.fn({
+                ...state,
+                [mainAxis]: mainAxisCoord,
+                [crossAxis]: crossAxisCoord
+            });
+            return {
+                ...limitedCoords,
+                data: {
+                    x: limitedCoords.x - x,
+                    y: limitedCoords.y - y,
+                    enabled: {
+                        [mainAxis]: checkMainAxis,
+                        [crossAxis]: checkCrossAxis
+                    }
+                }
+            };
+        }
+    };
+};
+/**
+ * Built-in `limiter` that will stop `shift()` at a certain point.
+ */ const limitShift = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        options,
+        fn (state) {
+            const { x, y, placement, rects, middlewareData } = state;
+            const { offset = 0, mainAxis: checkMainAxis = true, crossAxis: checkCrossAxis = true } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            const coords = {
+                x,
+                y
+            };
+            const crossAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(placement);
+            const mainAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOppositeAxis"])(crossAxis);
+            let mainAxisCoord = coords[mainAxis];
+            let crossAxisCoord = coords[crossAxis];
+            const rawOffset = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(offset, state);
+            const computedOffset = typeof rawOffset === 'number' ? {
+                mainAxis: rawOffset,
+                crossAxis: 0
+            } : {
+                mainAxis: 0,
+                crossAxis: 0,
+                ...rawOffset
+            };
+            if (checkMainAxis) {
+                const len = mainAxis === 'y' ? 'height' : 'width';
+                const limitMin = rects.reference[mainAxis] - rects.floating[len] + computedOffset.mainAxis;
+                const limitMax = rects.reference[mainAxis] + rects.reference[len] - computedOffset.mainAxis;
+                if (mainAxisCoord < limitMin) {
+                    mainAxisCoord = limitMin;
+                } else if (mainAxisCoord > limitMax) {
+                    mainAxisCoord = limitMax;
+                }
+            }
+            if (checkCrossAxis) {
+                var _middlewareData$offse, _middlewareData$offse2;
+                const len = mainAxis === 'y' ? 'width' : 'height';
+                const isOriginSide = originSides.has((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement));
+                const limitMin = rects.reference[crossAxis] - rects.floating[len] + (isOriginSide ? ((_middlewareData$offse = middlewareData.offset) == null ? void 0 : _middlewareData$offse[crossAxis]) || 0 : 0) + (isOriginSide ? 0 : computedOffset.crossAxis);
+                const limitMax = rects.reference[crossAxis] + rects.reference[len] + (isOriginSide ? 0 : ((_middlewareData$offse2 = middlewareData.offset) == null ? void 0 : _middlewareData$offse2[crossAxis]) || 0) - (isOriginSide ? computedOffset.crossAxis : 0);
+                if (crossAxisCoord < limitMin) {
+                    crossAxisCoord = limitMin;
+                } else if (crossAxisCoord > limitMax) {
+                    crossAxisCoord = limitMax;
+                }
+            }
+            return {
+                [mainAxis]: mainAxisCoord,
+                [crossAxis]: crossAxisCoord
+            };
+        }
+    };
+};
+/**
+ * Provides data that allows you to change the size of the floating element —
+ * for instance, prevent it from overflowing the clipping boundary or match the
+ * width of the reference element.
+ * @see https://floating-ui.com/docs/size
+ */ const size = function(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    return {
+        name: 'size',
+        options,
+        async fn (state) {
+            var _state$middlewareData, _state$middlewareData2;
+            const { placement, rects, platform, elements } = state;
+            const { apply = ()=>{}, ...detectOverflowOptions } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state);
+            const overflow = await platform.detectOverflow(state, detectOverflowOptions);
+            const side = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement);
+            const alignment = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement);
+            const isYAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(placement) === 'y';
+            const { width, height } = rects.floating;
+            let heightSide;
+            let widthSide;
+            if (side === 'top' || side === 'bottom') {
+                heightSide = side;
+                widthSide = alignment === (await (platform.isRTL == null ? void 0 : platform.isRTL(elements.floating)) ? 'start' : 'end') ? 'left' : 'right';
+            } else {
+                widthSide = side;
+                heightSide = alignment === 'end' ? 'top' : 'bottom';
+            }
+            const maximumClippingHeight = height - overflow.top - overflow.bottom;
+            const maximumClippingWidth = width - overflow.left - overflow.right;
+            const overflowAvailableHeight = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(height - overflow[heightSide], maximumClippingHeight);
+            const overflowAvailableWidth = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(width - overflow[widthSide], maximumClippingWidth);
+            const noShift = !state.middlewareData.shift;
+            let availableHeight = overflowAvailableHeight;
+            let availableWidth = overflowAvailableWidth;
+            if ((_state$middlewareData = state.middlewareData.shift) != null && _state$middlewareData.enabled.x) {
+                availableWidth = maximumClippingWidth;
+            }
+            if ((_state$middlewareData2 = state.middlewareData.shift) != null && _state$middlewareData2.enabled.y) {
+                availableHeight = maximumClippingHeight;
+            }
+            if (noShift && !alignment) {
+                const xMin = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(overflow.left, 0);
+                const xMax = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(overflow.right, 0);
+                const yMin = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(overflow.top, 0);
+                const yMax = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(overflow.bottom, 0);
+                if (isYAxis) {
+                    availableWidth = width - 2 * (xMin !== 0 || xMax !== 0 ? xMin + xMax : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(overflow.left, overflow.right));
+                } else {
+                    availableHeight = height - 2 * (yMin !== 0 || yMax !== 0 ? yMin + yMax : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(overflow.top, overflow.bottom));
+                }
+            }
+            await apply({
+                ...state,
+                availableWidth,
+                availableHeight
+            });
+            const nextDimensions = await platform.getDimensions(elements.floating);
+            if (width !== nextDimensions.width || height !== nextDimensions.height) {
+                return {
+                    reset: {
+                        rects: true
+                    }
+                };
+            }
+            return {};
+        }
+    };
+};
+;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs [app-ssr] (ecmascript) <locals>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "arrow",
+    ()=>arrow,
+    "autoPlacement",
+    ()=>autoPlacement,
+    "autoUpdate",
+    ()=>autoUpdate,
+    "computePosition",
+    ()=>computePosition,
+    "detectOverflow",
+    ()=>detectOverflow,
+    "flip",
+    ()=>flip,
+    "hide",
+    ()=>hide,
+    "inline",
+    ()=>inline,
+    "limitShift",
+    ()=>limitShift,
+    "offset",
+    ()=>offset,
+    "platform",
+    ()=>platform,
+    "shift",
+    ()=>shift,
+    "size",
+    ()=>size
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/core/dist/floating-ui.core.mjs [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+;
+;
+;
+;
+function getCssDimensions(element) {
+    const css = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(element);
+    // In testing environments, the `width` and `height` properties are empty
+    // strings for SVG elements, returning NaN. Fallback to `0` in this case.
+    let width = parseFloat(css.width) || 0;
+    let height = parseFloat(css.height) || 0;
+    const hasOffset = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(element);
+    const offsetWidth = hasOffset ? element.offsetWidth : width;
+    const offsetHeight = hasOffset ? element.offsetHeight : height;
+    const shouldFallback = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"])(width) !== offsetWidth || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"])(height) !== offsetHeight;
+    if (shouldFallback) {
+        width = offsetWidth;
+        height = offsetHeight;
+    }
+    return {
+        width,
+        height,
+        $: shouldFallback
+    };
+}
+function unwrapElement(element) {
+    return !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(element) ? element.contextElement : element;
+}
+function getScale(element) {
+    const domElement = unwrapElement(element);
+    if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(domElement)) {
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(1);
+    }
+    const rect = domElement.getBoundingClientRect();
+    const { width, height, $ } = getCssDimensions(domElement);
+    let x = ($ ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"])(rect.width) : rect.width) / width;
+    let y = ($ ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"])(rect.height) : rect.height) / height;
+    // 0, NaN, or Infinity should always fallback to 1.
+    if (!x || !Number.isFinite(x)) {
+        x = 1;
+    }
+    if (!y || !Number.isFinite(y)) {
+        y = 1;
+    }
+    return {
+        x,
+        y
+    };
+}
+const noOffsets = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(0);
+function getVisualOffsets(element) {
+    const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(element);
+    if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isWebKit"])() || !win.visualViewport) {
+        return noOffsets;
+    }
+    return {
+        x: win.visualViewport.offsetLeft,
+        y: win.visualViewport.offsetTop
+    };
+}
+function shouldAddVisualOffsets(element, isFixed, floatingOffsetParent) {
+    if (isFixed === void 0) {
+        isFixed = false;
+    }
+    if (!floatingOffsetParent || isFixed && floatingOffsetParent !== (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(element)) {
+        return false;
+    }
+    return isFixed;
+}
+function getBoundingClientRect(element, includeScale, isFixedStrategy, offsetParent) {
+    if (includeScale === void 0) {
+        includeScale = false;
+    }
+    if (isFixedStrategy === void 0) {
+        isFixedStrategy = false;
+    }
+    const clientRect = element.getBoundingClientRect();
+    const domElement = unwrapElement(element);
+    let scale = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(1);
+    if (includeScale) {
+        if (offsetParent) {
+            if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(offsetParent)) {
+                scale = getScale(offsetParent);
+            }
+        } else {
+            scale = getScale(element);
+        }
+    }
+    const visualOffsets = shouldAddVisualOffsets(domElement, isFixedStrategy, offsetParent) ? getVisualOffsets(domElement) : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(0);
+    let x = (clientRect.left + visualOffsets.x) / scale.x;
+    let y = (clientRect.top + visualOffsets.y) / scale.y;
+    let width = clientRect.width / scale.x;
+    let height = clientRect.height / scale.y;
+    if (domElement) {
+        const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(domElement);
+        const offsetWin = offsetParent && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(offsetParent) ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(offsetParent) : offsetParent;
+        let currentWin = win;
+        let currentIFrame = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getFrameElement"])(currentWin);
+        while(currentIFrame && offsetParent && offsetWin !== currentWin){
+            const iframeScale = getScale(currentIFrame);
+            const iframeRect = currentIFrame.getBoundingClientRect();
+            const css = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(currentIFrame);
+            const left = iframeRect.left + (currentIFrame.clientLeft + parseFloat(css.paddingLeft)) * iframeScale.x;
+            const top = iframeRect.top + (currentIFrame.clientTop + parseFloat(css.paddingTop)) * iframeScale.y;
+            x *= iframeScale.x;
+            y *= iframeScale.y;
+            width *= iframeScale.x;
+            height *= iframeScale.y;
+            x += left;
+            y += top;
+            currentWin = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(currentIFrame);
+            currentIFrame = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getFrameElement"])(currentWin);
+        }
+    }
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["rectToClientRect"])({
+        width,
+        height,
+        x,
+        y
+    });
+}
+// If <html> has a CSS width greater than the viewport, then this will be
+// incorrect for RTL.
+function getWindowScrollBarX(element, rect) {
+    const leftScroll = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeScroll"])(element).scrollLeft;
+    if (!rect) {
+        return getBoundingClientRect((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(element)).left + leftScroll;
+    }
+    return rect.left + leftScroll;
+}
+function getHTMLOffset(documentElement, scroll) {
+    const htmlRect = documentElement.getBoundingClientRect();
+    const x = htmlRect.left + scroll.scrollLeft - getWindowScrollBarX(documentElement, htmlRect);
+    const y = htmlRect.top + scroll.scrollTop;
+    return {
+        x,
+        y
+    };
+}
+function convertOffsetParentRelativeRectToViewportRelativeRect(_ref) {
+    let { elements, rect, offsetParent, strategy } = _ref;
+    const isFixed = strategy === 'fixed';
+    const documentElement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(offsetParent);
+    const topLayer = elements ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTopLayer"])(elements.floating) : false;
+    if (offsetParent === documentElement || topLayer && isFixed) {
+        return rect;
+    }
+    let scroll = {
+        scrollLeft: 0,
+        scrollTop: 0
+    };
+    let scale = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(1);
+    const offsets = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(0);
+    const isOffsetParentAnElement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(offsetParent);
+    if (isOffsetParentAnElement || !isOffsetParentAnElement && !isFixed) {
+        if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeName"])(offsetParent) !== 'body' || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isOverflowElement"])(documentElement)) {
+            scroll = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeScroll"])(offsetParent);
+        }
+        if (isOffsetParentAnElement) {
+            const offsetRect = getBoundingClientRect(offsetParent);
+            scale = getScale(offsetParent);
+            offsets.x = offsetRect.x + offsetParent.clientLeft;
+            offsets.y = offsetRect.y + offsetParent.clientTop;
+        }
+    }
+    const htmlOffset = documentElement && !isOffsetParentAnElement && !isFixed ? getHTMLOffset(documentElement, scroll) : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(0);
+    return {
+        width: rect.width * scale.x,
+        height: rect.height * scale.y,
+        x: rect.x * scale.x - scroll.scrollLeft * scale.x + offsets.x + htmlOffset.x,
+        y: rect.y * scale.y - scroll.scrollTop * scale.y + offsets.y + htmlOffset.y
+    };
+}
+function getClientRects(element) {
+    return Array.from(element.getClientRects());
+}
+// Gets the entire size of the scrollable document area, even extending outside
+// of the `<html>` and `<body>` rect bounds if horizontally scrollable.
+function getDocumentRect(element) {
+    const html = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(element);
+    const scroll = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeScroll"])(element);
+    const body = element.ownerDocument.body;
+    const width = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(html.scrollWidth, html.clientWidth, body.scrollWidth, body.clientWidth);
+    const height = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(html.scrollHeight, html.clientHeight, body.scrollHeight, body.clientHeight);
+    let x = -scroll.scrollLeft + getWindowScrollBarX(element);
+    const y = -scroll.scrollTop;
+    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(body).direction === 'rtl') {
+        x += (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(html.clientWidth, body.clientWidth) - width;
+    }
+    return {
+        width,
+        height,
+        x,
+        y
+    };
+}
+// Safety check: ensure the scrollbar space is reasonable in case this
+// calculation is affected by unusual styles.
+// Most scrollbars leave 15-18px of space.
+const SCROLLBAR_MAX = 25;
+function getViewportRect(element, strategy) {
+    const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(element);
+    const html = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(element);
+    const visualViewport = win.visualViewport;
+    let width = html.clientWidth;
+    let height = html.clientHeight;
+    let x = 0;
+    let y = 0;
+    if (visualViewport) {
+        width = visualViewport.width;
+        height = visualViewport.height;
+        const visualViewportBased = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isWebKit"])();
+        if (!visualViewportBased || visualViewportBased && strategy === 'fixed') {
+            x = visualViewport.offsetLeft;
+            y = visualViewport.offsetTop;
+        }
+    }
+    const windowScrollbarX = getWindowScrollBarX(html);
+    // <html> `overflow: hidden` + `scrollbar-gutter: stable` reduces the
+    // visual width of the <html> but this is not considered in the size
+    // of `html.clientWidth`.
+    if (windowScrollbarX <= 0) {
+        const doc = html.ownerDocument;
+        const body = doc.body;
+        const bodyStyles = getComputedStyle(body);
+        const bodyMarginInline = doc.compatMode === 'CSS1Compat' ? parseFloat(bodyStyles.marginLeft) + parseFloat(bodyStyles.marginRight) || 0 : 0;
+        const clippingStableScrollbarWidth = Math.abs(html.clientWidth - body.clientWidth - bodyMarginInline);
+        if (clippingStableScrollbarWidth <= SCROLLBAR_MAX) {
+            width -= clippingStableScrollbarWidth;
+        }
+    } else if (windowScrollbarX <= SCROLLBAR_MAX) {
+        // If the <body> scrollbar is on the left, the width needs to be extended
+        // by the scrollbar amount so there isn't extra space on the right.
+        width += windowScrollbarX;
+    }
+    return {
+        width,
+        height,
+        x,
+        y
+    };
+}
+// Returns the inner client rect, subtracting scrollbars if present.
+function getInnerBoundingClientRect(element, strategy) {
+    const clientRect = getBoundingClientRect(element, true, strategy === 'fixed');
+    const top = clientRect.top + element.clientTop;
+    const left = clientRect.left + element.clientLeft;
+    const scale = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(element) ? getScale(element) : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(1);
+    const width = element.clientWidth * scale.x;
+    const height = element.clientHeight * scale.y;
+    const x = left * scale.x;
+    const y = top * scale.y;
+    return {
+        width,
+        height,
+        x,
+        y
+    };
+}
+function getClientRectFromClippingAncestor(element, clippingAncestor, strategy) {
+    let rect;
+    if (clippingAncestor === 'viewport') {
+        rect = getViewportRect(element, strategy);
+    } else if (clippingAncestor === 'document') {
+        rect = getDocumentRect((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(element));
+    } else if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(clippingAncestor)) {
+        rect = getInnerBoundingClientRect(clippingAncestor, strategy);
+    } else {
+        const visualOffsets = getVisualOffsets(element);
+        rect = {
+            x: clippingAncestor.x - visualOffsets.x,
+            y: clippingAncestor.y - visualOffsets.y,
+            width: clippingAncestor.width,
+            height: clippingAncestor.height
+        };
+    }
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["rectToClientRect"])(rect);
+}
+function hasFixedPositionAncestor(element, stopNode) {
+    const parentNode = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getParentNode"])(element);
+    if (parentNode === stopNode || !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(parentNode) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(parentNode)) {
+        return false;
+    }
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(parentNode).position === 'fixed' || hasFixedPositionAncestor(parentNode, stopNode);
+}
+// A "clipping ancestor" is an `overflow` element with the characteristic of
+// clipping (or hiding) child elements. This returns all clipping ancestors
+// of the given element up the tree.
+function getClippingElementAncestors(element, cache) {
+    const cachedResult = cache.get(element);
+    if (cachedResult) {
+        return cachedResult;
+    }
+    let result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOverflowAncestors"])(element, [], false).filter((el)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(el) && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeName"])(el) !== 'body');
+    let currentContainingBlockComputedStyle = null;
+    const elementIsFixed = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(element).position === 'fixed';
+    let currentNode = elementIsFixed ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getParentNode"])(element) : element;
+    // https://developer.mozilla.org/en-US/docs/Web/CSS/Containing_block#identifying_the_containing_block
+    while((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(currentNode) && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(currentNode)){
+        const computedStyle = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(currentNode);
+        const currentNodeIsContaining = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isContainingBlock"])(currentNode);
+        if (!currentNodeIsContaining && computedStyle.position === 'fixed') {
+            currentContainingBlockComputedStyle = null;
+        }
+        const shouldDropCurrentNode = elementIsFixed ? !currentNodeIsContaining && !currentContainingBlockComputedStyle : !currentNodeIsContaining && computedStyle.position === 'static' && !!currentContainingBlockComputedStyle && (currentContainingBlockComputedStyle.position === 'absolute' || currentContainingBlockComputedStyle.position === 'fixed') || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isOverflowElement"])(currentNode) && !currentNodeIsContaining && hasFixedPositionAncestor(element, currentNode);
+        if (shouldDropCurrentNode) {
+            // Drop non-containing blocks.
+            result = result.filter((ancestor)=>ancestor !== currentNode);
+        } else {
+            // Record last containing block for next iteration.
+            currentContainingBlockComputedStyle = computedStyle;
+        }
+        currentNode = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getParentNode"])(currentNode);
+    }
+    cache.set(element, result);
+    return result;
+}
+// Gets the maximum area that the element is visible in due to any number of
+// clipping ancestors.
+function getClippingRect(_ref) {
+    let { element, boundary, rootBoundary, strategy } = _ref;
+    const elementClippingAncestors = boundary === 'clippingAncestors' ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTopLayer"])(element) ? [] : getClippingElementAncestors(element, this._c) : [].concat(boundary);
+    const clippingAncestors = [
+        ...elementClippingAncestors,
+        rootBoundary
+    ];
+    const firstRect = getClientRectFromClippingAncestor(element, clippingAncestors[0], strategy);
+    let top = firstRect.top;
+    let right = firstRect.right;
+    let bottom = firstRect.bottom;
+    let left = firstRect.left;
+    for(let i = 1; i < clippingAncestors.length; i++){
+        const rect = getClientRectFromClippingAncestor(element, clippingAncestors[i], strategy);
+        top = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(rect.top, top);
+        right = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(rect.right, right);
+        bottom = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(rect.bottom, bottom);
+        left = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(rect.left, left);
+    }
+    return {
+        width: right - left,
+        height: bottom - top,
+        x: left,
+        y: top
+    };
+}
+function getDimensions(element) {
+    const { width, height } = getCssDimensions(element);
+    return {
+        width,
+        height
+    };
+}
+function getRectRelativeToOffsetParent(element, offsetParent, strategy) {
+    const isOffsetParentAnElement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(offsetParent);
+    const documentElement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(offsetParent);
+    const isFixed = strategy === 'fixed';
+    const rect = getBoundingClientRect(element, true, isFixed, offsetParent);
+    let scroll = {
+        scrollLeft: 0,
+        scrollTop: 0
+    };
+    const offsets = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(0);
+    // If the <body> scrollbar appears on the left (e.g. RTL systems). Use
+    // Firefox with layout.scrollbar.side = 3 in about:config to test this.
+    function setLeftRTLScrollbarOffset() {
+        offsets.x = getWindowScrollBarX(documentElement);
+    }
+    if (isOffsetParentAnElement || !isOffsetParentAnElement && !isFixed) {
+        if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeName"])(offsetParent) !== 'body' || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isOverflowElement"])(documentElement)) {
+            scroll = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeScroll"])(offsetParent);
+        }
+        if (isOffsetParentAnElement) {
+            const offsetRect = getBoundingClientRect(offsetParent, true, isFixed, offsetParent);
+            offsets.x = offsetRect.x + offsetParent.clientLeft;
+            offsets.y = offsetRect.y + offsetParent.clientTop;
+        } else if (documentElement) {
+            setLeftRTLScrollbarOffset();
+        }
+    }
+    if (isFixed && !isOffsetParentAnElement && documentElement) {
+        setLeftRTLScrollbarOffset();
+    }
+    const htmlOffset = documentElement && !isOffsetParentAnElement && !isFixed ? getHTMLOffset(documentElement, scroll) : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createCoords"])(0);
+    const x = rect.left + scroll.scrollLeft - offsets.x - htmlOffset.x;
+    const y = rect.top + scroll.scrollTop - offsets.y - htmlOffset.y;
+    return {
+        x,
+        y,
+        width: rect.width,
+        height: rect.height
+    };
+}
+function isStaticPositioned(element) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(element).position === 'static';
+}
+function getTrueOffsetParent(element, polyfill) {
+    if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(element) || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(element).position === 'fixed') {
+        return null;
+    }
+    if (polyfill) {
+        return polyfill(element);
+    }
+    let rawOffsetParent = element.offsetParent;
+    // Firefox returns the <html> element as the offsetParent if it's non-static,
+    // while Chrome and Safari return the <body> element. The <body> element must
+    // be used to perform the correct calculations even if the <html> element is
+    // non-static.
+    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(element) === rawOffsetParent) {
+        rawOffsetParent = rawOffsetParent.ownerDocument.body;
+    }
+    return rawOffsetParent;
+}
+// Gets the closest ancestor positioned element. Handles some edge cases,
+// such as table ancestors and cross browser bugs.
+function getOffsetParent(element, polyfill) {
+    const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"])(element);
+    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTopLayer"])(element)) {
+        return win;
+    }
+    if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(element)) {
+        let svgOffsetParent = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getParentNode"])(element);
+        while(svgOffsetParent && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(svgOffsetParent)){
+            if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(svgOffsetParent) && !isStaticPositioned(svgOffsetParent)) {
+                return svgOffsetParent;
+            }
+            svgOffsetParent = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getParentNode"])(svgOffsetParent);
+        }
+        return win;
+    }
+    let offsetParent = getTrueOffsetParent(element, polyfill);
+    while(offsetParent && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTableElement"])(offsetParent) && isStaticPositioned(offsetParent)){
+        offsetParent = getTrueOffsetParent(offsetParent, polyfill);
+    }
+    if (offsetParent && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isLastTraversableNode"])(offsetParent) && isStaticPositioned(offsetParent) && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isContainingBlock"])(offsetParent)) {
+        return win;
+    }
+    return offsetParent || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getContainingBlock"])(element) || win;
+}
+const getElementRects = async function(data) {
+    const getOffsetParentFn = this.getOffsetParent || getOffsetParent;
+    const getDimensionsFn = this.getDimensions;
+    const floatingDimensions = await getDimensionsFn(data.floating);
+    return {
+        reference: getRectRelativeToOffsetParent(data.reference, await getOffsetParentFn(data.floating), data.strategy),
+        floating: {
+            x: 0,
+            y: 0,
+            width: floatingDimensions.width,
+            height: floatingDimensions.height
+        }
+    };
+};
+function isRTL(element) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(element).direction === 'rtl';
+}
+const platform = {
+    convertOffsetParentRelativeRectToViewportRelativeRect,
+    getDocumentElement: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"],
+    getClippingRect,
+    getOffsetParent,
+    getElementRects,
+    getClientRects,
+    getDimensions,
+    getScale,
+    isElement: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"],
+    isRTL
+};
+function rectsAreEqual(a, b) {
+    return a.x === b.x && a.y === b.y && a.width === b.width && a.height === b.height;
+}
+// https://samthor.au/2021/observing-dom/
+function observeMove(element, onMove) {
+    let io = null;
+    let timeoutId;
+    const root = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDocumentElement"])(element);
+    function cleanup() {
+        var _io;
+        clearTimeout(timeoutId);
+        (_io = io) == null || _io.disconnect();
+        io = null;
+    }
+    function refresh(skip, threshold) {
+        if (skip === void 0) {
+            skip = false;
+        }
+        if (threshold === void 0) {
+            threshold = 1;
+        }
+        cleanup();
+        const elementRectForRootMargin = element.getBoundingClientRect();
+        const { left, top, width, height } = elementRectForRootMargin;
+        if (!skip) {
+            onMove();
+        }
+        if (!width || !height) {
+            return;
+        }
+        const insetTop = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["floor"])(top);
+        const insetRight = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["floor"])(root.clientWidth - (left + width));
+        const insetBottom = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["floor"])(root.clientHeight - (top + height));
+        const insetLeft = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["floor"])(left);
+        const rootMargin = -insetTop + "px " + -insetRight + "px " + -insetBottom + "px " + -insetLeft + "px";
+        const options = {
+            rootMargin,
+            threshold: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["max"])(0, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["min"])(1, threshold)) || 1
+        };
+        let isFirstUpdate = true;
+        function handleObserve(entries) {
+            const ratio = entries[0].intersectionRatio;
+            if (ratio !== threshold) {
+                if (!isFirstUpdate) {
+                    return refresh();
+                }
+                if (!ratio) {
+                    // If the reference is clipped, the ratio is 0. Throttle the refresh
+                    // to prevent an infinite loop of updates.
+                    timeoutId = setTimeout(()=>{
+                        refresh(false, 1e-7);
+                    }, 1000);
+                } else {
+                    refresh(false, ratio);
+                }
+            }
+            if (ratio === 1 && !rectsAreEqual(elementRectForRootMargin, element.getBoundingClientRect())) {
+                // It's possible that even though the ratio is reported as 1, the
+                // element is not actually fully within the IntersectionObserver's root
+                // area anymore. This can happen under performance constraints. This may
+                // be a bug in the browser's IntersectionObserver implementation. To
+                // work around this, we compare the element's bounding rect now with
+                // what it was at the time we created the IntersectionObserver. If they
+                // are not equal then the element moved, so we refresh.
+                refresh();
+            }
+            isFirstUpdate = false;
+        }
+        // Older browsers don't support a `document` as the root and will throw an
+        // error.
+        try {
+            io = new IntersectionObserver(handleObserve, {
+                ...options,
+                // Handle <iframe>s
+                root: root.ownerDocument
+            });
+        } catch (_e) {
+            io = new IntersectionObserver(handleObserve, options);
+        }
+        io.observe(element);
+    }
+    refresh(true);
+    return cleanup;
+}
+/**
+ * Automatically updates the position of the floating element when necessary.
+ * Should only be called when the floating element is mounted on the DOM or
+ * visible on the screen.
+ * @returns cleanup function that should be invoked when the floating element is
+ * removed from the DOM or hidden from the screen.
+ * @see https://floating-ui.com/docs/autoUpdate
+ */ function autoUpdate(reference, floating, update, options) {
+    if (options === void 0) {
+        options = {};
+    }
+    const { ancestorScroll = true, ancestorResize = true, elementResize = typeof ResizeObserver === 'function', layoutShift = typeof IntersectionObserver === 'function', animationFrame = false } = options;
+    const referenceEl = unwrapElement(reference);
+    const ancestors = ancestorScroll || ancestorResize ? [
+        ...referenceEl ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOverflowAncestors"])(referenceEl) : [],
+        ...floating ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getOverflowAncestors"])(floating) : []
+    ] : [];
+    ancestors.forEach((ancestor)=>{
+        ancestorScroll && ancestor.addEventListener('scroll', update, {
+            passive: true
+        });
+        ancestorResize && ancestor.addEventListener('resize', update);
+    });
+    const cleanupIo = referenceEl && layoutShift ? observeMove(referenceEl, update) : null;
+    let reobserveFrame = -1;
+    let resizeObserver = null;
+    if (elementResize) {
+        resizeObserver = new ResizeObserver((_ref)=>{
+            let [firstEntry] = _ref;
+            if (firstEntry && firstEntry.target === referenceEl && resizeObserver && floating) {
+                // Prevent update loops when using the `size` middleware.
+                // https://github.com/floating-ui/floating-ui/issues/1740
+                resizeObserver.unobserve(floating);
+                cancelAnimationFrame(reobserveFrame);
+                reobserveFrame = requestAnimationFrame(()=>{
+                    var _resizeObserver;
+                    (_resizeObserver = resizeObserver) == null || _resizeObserver.observe(floating);
+                });
+            }
+            update();
+        });
+        if (referenceEl && !animationFrame) {
+            resizeObserver.observe(referenceEl);
+        }
+        if (floating) {
+            resizeObserver.observe(floating);
+        }
+    }
+    let frameId;
+    let prevRefRect = animationFrame ? getBoundingClientRect(reference) : null;
+    if (animationFrame) {
+        frameLoop();
+    }
+    function frameLoop() {
+        const nextRefRect = getBoundingClientRect(reference);
+        if (prevRefRect && !rectsAreEqual(prevRefRect, nextRefRect)) {
+            update();
+        }
+        prevRefRect = nextRefRect;
+        frameId = requestAnimationFrame(frameLoop);
+    }
+    update();
+    return ()=>{
+        var _resizeObserver2;
+        ancestors.forEach((ancestor)=>{
+            ancestorScroll && ancestor.removeEventListener('scroll', update);
+            ancestorResize && ancestor.removeEventListener('resize', update);
+        });
+        cleanupIo == null || cleanupIo();
+        (_resizeObserver2 = resizeObserver) == null || _resizeObserver2.disconnect();
+        resizeObserver = null;
+        if (animationFrame) {
+            cancelAnimationFrame(frameId);
+        }
+    };
+}
+/**
+ * Resolves with an object of overflow side offsets that determine how much the
+ * element is overflowing a given clipping boundary on each side.
+ * - positive = overflowing the boundary by that number of pixels
+ * - negative = how many pixels left before it will overflow
+ * - 0 = lies flush with the boundary
+ * @see https://floating-ui.com/docs/detectOverflow
+ */ const detectOverflow = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["detectOverflow"];
+/**
+ * Modifies the placement by translating the floating element along the
+ * specified axes.
+ * A number (shorthand for `mainAxis` or distance), or an axes configuration
+ * object may be passed.
+ * @see https://floating-ui.com/docs/offset
+ */ const offset = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["offset"];
+/**
+ * Optimizes the visibility of the floating element by choosing the placement
+ * that has the most space available automatically, without needing to specify a
+ * preferred placement. Alternative to `flip`.
+ * @see https://floating-ui.com/docs/autoPlacement
+ */ const autoPlacement = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["autoPlacement"];
+/**
+ * Optimizes the visibility of the floating element by shifting it in order to
+ * keep it in view when it will overflow the clipping boundary.
+ * @see https://floating-ui.com/docs/shift
+ */ const shift = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["shift"];
+/**
+ * Optimizes the visibility of the floating element by flipping the `placement`
+ * in order to keep it in view when the preferred placement(s) will overflow the
+ * clipping boundary. Alternative to `autoPlacement`.
+ * @see https://floating-ui.com/docs/flip
+ */ const flip = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["flip"];
+/**
+ * Provides data that allows you to change the size of the floating element —
+ * for instance, prevent it from overflowing the clipping boundary or match the
+ * width of the reference element.
+ * @see https://floating-ui.com/docs/size
+ */ const size = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["size"];
+/**
+ * Provides data to hide the floating element in applicable situations, such as
+ * when it is not in the same clipping context as the reference element.
+ * @see https://floating-ui.com/docs/hide
+ */ const hide = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["hide"];
+/**
+ * Provides data to position an inner element of the floating element so that it
+ * appears centered to the reference element.
+ * @see https://floating-ui.com/docs/arrow
+ */ const arrow = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["arrow"];
+/**
+ * Provides improved positioning for inline reference elements that can span
+ * over multiple lines, such as hyperlinks or range selections.
+ * @see https://floating-ui.com/docs/inline
+ */ const inline = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["inline"];
+/**
+ * Built-in `limiter` that will stop `shift()` at a certain point.
+ */ const limitShift = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["limitShift"];
+/**
+ * Computes the `x` and `y` coordinates that will place the floating element
+ * next to a given reference element.
+ */ const computePosition = (reference, floating, options)=>{
+    // This caches the expensive `getClippingElementAncestors` function so that
+    // multiple lifecycle resets re-use the same result. It only lives for a
+    // single call. If other functions become expensive, we can add them as well.
+    const cache = new Map();
+    const mergedOptions = {
+        platform,
+        ...options
+    };
+    const platformWithCache = {
+        ...mergedOptions.platform,
+        _c: cache
+    };
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$core$2f$dist$2f$floating$2d$ui$2e$core$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["computePosition"])(reference, floating, {
+        ...mergedOptions,
+        platform: platformWithCache
+    });
+};
+;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs [app-ssr] (ecmascript) <locals>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "arrow",
+    ()=>arrow,
+    "autoPlacement",
+    ()=>autoPlacement,
+    "flip",
+    ()=>flip,
+    "hide",
+    ()=>hide,
+    "inline",
+    ()=>inline,
+    "limitShift",
+    ()=>limitShift,
+    "offset",
+    ()=>offset,
+    "shift",
+    ()=>shift,
+    "size",
+    ()=>size,
+    "useFloating",
+    ()=>useFloating
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+;
+;
+;
+;
+;
+var isClient = typeof document !== 'undefined';
+var noop = function noop() {};
+var index = isClient ? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLayoutEffect"] : noop;
+// Fork of `fast-deep-equal` that only does the comparisons we need and compares
+// functions
+function deepEqual(a, b) {
+    if (a === b) {
+        return true;
+    }
+    if (typeof a !== typeof b) {
+        return false;
+    }
+    if (typeof a === 'function' && a.toString() === b.toString()) {
+        return true;
+    }
+    let length;
+    let i;
+    let keys;
+    if (a && b && typeof a === 'object') {
+        if (Array.isArray(a)) {
+            length = a.length;
+            if (length !== b.length) return false;
+            for(i = length; i-- !== 0;){
+                if (!deepEqual(a[i], b[i])) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        keys = Object.keys(a);
+        length = keys.length;
+        if (length !== Object.keys(b).length) {
+            return false;
+        }
+        for(i = length; i-- !== 0;){
+            if (!({}).hasOwnProperty.call(b, keys[i])) {
+                return false;
+            }
+        }
+        for(i = length; i-- !== 0;){
+            const key = keys[i];
+            if (key === '_owner' && a.$$typeof) {
+                continue;
+            }
+            if (!deepEqual(a[key], b[key])) {
+                return false;
+            }
+        }
+        return true;
+    }
+    return a !== a && b !== b;
+}
+function getDPR(element) {
+    if ("TURBOPACK compile-time truthy", 1) {
+        return 1;
+    }
+    //TURBOPACK unreachable
+    ;
+    const win = undefined;
+}
+function roundByDPR(element, value) {
+    const dpr = getDPR(element);
+    return Math.round(value * dpr) / dpr;
+}
+function useLatestRef(value) {
+    const ref = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](value);
+    index(()=>{
+        ref.current = value;
+    });
+    return ref;
+}
+/**
+ * Provides data to position a floating element.
+ * @see https://floating-ui.com/docs/useFloating
+ */ function useFloating(options) {
+    if (options === void 0) {
+        options = {};
+    }
+    const { placement = 'bottom', strategy = 'absolute', middleware = [], platform, elements: { reference: externalReference, floating: externalFloating } = {}, transform = true, whileElementsMounted, open } = options;
+    const [data, setData] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"]({
+        x: 0,
+        y: 0,
+        strategy,
+        placement,
+        middlewareData: {},
+        isPositioned: false
+    });
+    const [latestMiddleware, setLatestMiddleware] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](middleware);
+    if (!deepEqual(latestMiddleware, middleware)) {
+        setLatestMiddleware(middleware);
+    }
+    const [_reference, _setReference] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const [_floating, _setFloating] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const setReference = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((node)=>{
+        if (node !== referenceRef.current) {
+            referenceRef.current = node;
+            _setReference(node);
+        }
+    }, []);
+    const setFloating = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((node)=>{
+        if (node !== floatingRef.current) {
+            floatingRef.current = node;
+            _setFloating(node);
+        }
+    }, []);
+    const referenceEl = externalReference || _reference;
+    const floatingEl = externalFloating || _floating;
+    const referenceRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const floatingRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const dataRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](data);
+    const hasWhileElementsMounted = whileElementsMounted != null;
+    const whileElementsMountedRef = useLatestRef(whileElementsMounted);
+    const platformRef = useLatestRef(platform);
+    const openRef = useLatestRef(open);
+    const update = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"](()=>{
+        if (!referenceRef.current || !floatingRef.current) {
+            return;
+        }
+        const config = {
+            placement,
+            strategy,
+            middleware: latestMiddleware
+        };
+        if (platformRef.current) {
+            config.platform = platformRef.current;
+        }
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["computePosition"])(referenceRef.current, floatingRef.current, config).then((data)=>{
+            const fullData = {
+                ...data,
+                // The floating element's position may be recomputed while it's closed
+                // but still mounted (such as when transitioning out). To ensure
+                // `isPositioned` will be `false` initially on the next open, avoid
+                // setting it to `true` when `open === false` (must be specified).
+                isPositioned: openRef.current !== false
+            };
+            if (isMountedRef.current && !deepEqual(dataRef.current, fullData)) {
+                dataRef.current = fullData;
+                __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["flushSync"](()=>{
+                    setData(fullData);
+                });
+            }
+        });
+    }, [
+        latestMiddleware,
+        placement,
+        strategy,
+        platformRef,
+        openRef
+    ]);
+    index(()=>{
+        if (open === false && dataRef.current.isPositioned) {
+            dataRef.current.isPositioned = false;
+            setData((data)=>({
+                    ...data,
+                    isPositioned: false
+                }));
+        }
+    }, [
+        open
+    ]);
+    const isMountedRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    index(()=>{
+        isMountedRef.current = true;
+        return ()=>{
+            isMountedRef.current = false;
+        };
+    }, []);
+    index(()=>{
+        if (referenceEl) referenceRef.current = referenceEl;
+        if (floatingEl) floatingRef.current = floatingEl;
+        if (referenceEl && floatingEl) {
+            if (whileElementsMountedRef.current) {
+                return whileElementsMountedRef.current(referenceEl, floatingEl, update);
+            }
+            update();
+        }
+    }, [
+        referenceEl,
+        floatingEl,
+        update,
+        whileElementsMountedRef,
+        hasWhileElementsMounted
+    ]);
+    const refs = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            reference: referenceRef,
+            floating: floatingRef,
+            setReference,
+            setFloating
+        }), [
+        setReference,
+        setFloating
+    ]);
+    const elements = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            reference: referenceEl,
+            floating: floatingEl
+        }), [
+        referenceEl,
+        floatingEl
+    ]);
+    const floatingStyles = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>{
+        const initialStyles = {
+            position: strategy,
+            left: 0,
+            top: 0
+        };
+        if (!elements.floating) {
+            return initialStyles;
+        }
+        const x = roundByDPR(elements.floating, data.x);
+        const y = roundByDPR(elements.floating, data.y);
+        if (transform) {
+            return {
+                ...initialStyles,
+                transform: "translate(" + x + "px, " + y + "px)",
+                ...getDPR(elements.floating) >= 1.5 && {
+                    willChange: 'transform'
+                }
+            };
+        }
+        return {
+            position: strategy,
+            left: x,
+            top: y
+        };
+    }, [
+        strategy,
+        transform,
+        elements.floating,
+        data.x,
+        data.y
+    ]);
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            ...data,
+            update,
+            refs,
+            elements,
+            floatingStyles
+        }), [
+        data,
+        update,
+        refs,
+        elements,
+        floatingStyles
+    ]);
+}
+/**
+ * Provides data to position an inner element of the floating element so that it
+ * appears centered to the reference element.
+ * This wraps the core `arrow` middleware to allow React refs as the element.
+ * @see https://floating-ui.com/docs/arrow
+ */ const arrow$1 = (options)=>{
+    function isRef(value) {
+        return ({}).hasOwnProperty.call(value, 'current');
+    }
+    return {
+        name: 'arrow',
+        options,
+        fn (state) {
+            const { element, padding } = typeof options === 'function' ? options(state) : options;
+            if (element && isRef(element)) {
+                if (element.current != null) {
+                    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["arrow"])({
+                        element: element.current,
+                        padding
+                    }).fn(state);
+                }
+                return {};
+            }
+            if (element) {
+                return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["arrow"])({
+                    element,
+                    padding
+                }).fn(state);
+            }
+            return {};
+        }
+    };
+};
+/**
+ * Modifies the placement by translating the floating element along the
+ * specified axes.
+ * A number (shorthand for `mainAxis` or distance), or an axes configuration
+ * object may be passed.
+ * @see https://floating-ui.com/docs/offset
+ */ const offset = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["offset"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Optimizes the visibility of the floating element by shifting it in order to
+ * keep it in view when it will overflow the clipping boundary.
+ * @see https://floating-ui.com/docs/shift
+ */ const shift = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["shift"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Built-in `limiter` that will stop `shift()` at a certain point.
+ */ const limitShift = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["limitShift"])(options);
+    return {
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Optimizes the visibility of the floating element by flipping the `placement`
+ * in order to keep it in view when the preferred placement(s) will overflow the
+ * clipping boundary. Alternative to `autoPlacement`.
+ * @see https://floating-ui.com/docs/flip
+ */ const flip = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["flip"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Provides data that allows you to change the size of the floating element —
+ * for instance, prevent it from overflowing the clipping boundary or match the
+ * width of the reference element.
+ * @see https://floating-ui.com/docs/size
+ */ const size = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["size"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Optimizes the visibility of the floating element by choosing the placement
+ * that has the most space available automatically, without needing to specify a
+ * preferred placement. Alternative to `flip`.
+ * @see https://floating-ui.com/docs/autoPlacement
+ */ const autoPlacement = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["autoPlacement"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Provides data to hide the floating element in applicable situations, such as
+ * when it is not in the same clipping context as the reference element.
+ * @see https://floating-ui.com/docs/hide
+ */ const hide = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["hide"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Provides improved positioning for inline reference elements that can span
+ * over multiple lines, such as hyperlinks or range selections.
+ * @see https://floating-ui.com/docs/inline
+ */ const inline = (options, deps)=>{
+    const result = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["inline"])(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+/**
+ * Provides data to position an inner element of the floating element so that it
+ * appears centered to the reference element.
+ * This wraps the core `arrow` middleware to allow React refs as the element.
+ * @see https://floating-ui.com/docs/arrow
+ */ const arrow = (options, deps)=>{
+    const result = arrow$1(options);
+    return {
+        name: result.name,
+        fn: result.fn,
+        options: [
+            options,
+            deps
+        ]
+    };
+};
+;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useFloatingRootContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useFloatingRootContext",
+    ()=>useFloatingRootContext
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useId.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useRefWithInit.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingRootStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingRootStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupTriggerMap$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popups/popupTriggerMap.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+function useFloatingRootContext(options) {
+    const { open = false, onOpenChange, elements = {} } = options;
+    const floatingId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useId$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
+    const nested = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingParentNodeId"])() != null;
+    if ("TURBOPACK compile-time truthy", 1) {
+        const optionDomReference = elements.reference;
+        if (optionDomReference && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(optionDomReference)) {
+            console.error('Cannot pass a virtual element to the `elements.reference` option,', 'as it must be a real DOM element. Use `context.setPositionReference()`', 'instead.');
+        }
+    }
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useRefWithInit$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRefWithInit"])(()=>new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingRootStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FloatingRootStore"]({
+            open,
+            onOpenChange,
+            referenceElement: elements.reference ?? null,
+            floatingElement: elements.floating ?? null,
+            triggerElements: new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popups$2f$popupTriggerMap$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PopupTriggerMap"](),
+            floatingId,
+            nested,
+            noEmit: false
+        })).current;
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        const valuesToSync = {
+            open,
+            floatingId
+        };
+        // Only sync elements that are defined to avoid overwriting existing ones
+        if (elements.reference !== undefined) {
+            valuesToSync.referenceElement = elements.reference;
+            valuesToSync.domReferenceElement = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(elements.reference) ? elements.reference : null;
+        }
+        if (elements.floating !== undefined) {
+            valuesToSync.floatingElement = elements.floating;
+        }
+        store.update(valuesToSync);
+    }, [
+        open,
+        floatingId,
+        elements.reference,
+        elements.floating,
+        store
+    ]);
+    store.context.onOpenChange = onOpenChange;
+    store.context.nested = nested;
+    store.context.noEmit = false;
+    return store;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useFloating.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useFloating",
+    ()=>useFloating
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useFloatingRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useFloatingRootContext.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+function useFloating(options = {}) {
+    const { nodeId, externalTree } = options;
+    const internalRootStore = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useFloatingRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingRootContext"])(options);
+    const rootContext = options.rootContext || internalRootStore;
+    const rootContextElements = {
+        reference: rootContext.useState('referenceElement'),
+        floating: rootContext.useState('floatingElement'),
+        domReference: rootContext.useState('domReferenceElement')
+    };
+    const [positionReference, setPositionReferenceRaw] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const domReferenceRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const tree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingTree"])(externalTree);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (rootContextElements.domReference) {
+            domReferenceRef.current = rootContextElements.domReference;
+        }
+    }, [
+        rootContextElements.domReference
+    ]);
+    const position = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["useFloating"])({
+        ...options,
+        elements: {
+            ...rootContextElements,
+            ...positionReference && {
+                reference: positionReference
+            }
+        }
+    });
+    const setPositionReference = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((node)=>{
+        const computedPositionReference = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(node) ? {
+            getBoundingClientRect: ()=>node.getBoundingClientRect(),
+            getClientRects: ()=>node.getClientRects(),
+            contextElement: node
+        } : node;
+        // Store the positionReference in state if the DOM reference is specified externally via the
+        // `elements.reference` option. This ensures that it won't be overridden on future renders.
+        setPositionReferenceRaw(computedPositionReference);
+        position.refs.setReference(computedPositionReference);
+    }, [
+        position.refs
+    ]);
+    const [localDomReference, setLocalDomReference] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const [localFloatingElement, setLocalFloatingElement] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    rootContext.useSyncedValue('referenceElement', localDomReference);
+    rootContext.useSyncedValue('domReferenceElement', (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(localDomReference) ? localDomReference : null);
+    rootContext.useSyncedValue('floatingElement', localFloatingElement);
+    const setReference = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((node)=>{
+        if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(node) || node === null) {
+            domReferenceRef.current = node;
+            setLocalDomReference(node);
+        }
+        // Backwards-compatibility for passing a virtual element to `reference`
+        // after it has set the DOM reference.
+        if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(position.refs.reference.current) || position.refs.reference.current === null || // Don't allow setting virtual elements using the old technique back to
+        // `null` to support `positionReference` + an unstable `reference`
+        // callback ref.
+        node !== null && !(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(node)) {
+            position.refs.setReference(node);
+        }
+    }, [
+        position.refs,
+        setLocalDomReference
+    ]);
+    const setFloating = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((node)=>{
+        setLocalFloatingElement(node);
+        position.refs.setFloating(node);
+    }, [
+        position.refs
+    ]);
+    const refs = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            ...position.refs,
+            setReference,
+            setFloating,
+            setPositionReference,
+            domReference: domReferenceRef
+        }), [
+        position.refs,
+        setReference,
+        setFloating,
+        setPositionReference
+    ]);
+    const elements = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            ...position.elements,
+            domReference: rootContextElements.domReference
+        }), [
+        position.elements,
+        rootContextElements.domReference
+    ]);
+    const open = rootContext.useState('open');
+    const floatingId = rootContext.useState('floatingId');
+    const context = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            ...position,
+            dataRef: rootContext.context.dataRef,
+            open,
+            onOpenChange: rootContext.setOpen,
+            events: rootContext.context.events,
+            floatingId,
+            refs,
+            elements,
+            nodeId,
+            rootStore: rootContext
+        }), [
+        position,
+        refs,
+        elements,
+        nodeId,
+        rootContext,
+        open,
+        floatingId
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        rootContext.context.dataRef.current.floatingContext = context;
+        const node = tree?.nodesRef.current.find((n)=>n.id === nodeId);
+        if (node) {
+            node.context = context;
+        }
+    });
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            ...position,
+            context,
+            refs,
+            elements,
+            rootStore: rootContext
+        }), [
+        position,
+        refs,
+        elements,
+        context,
+        rootContext
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/direction-provider/DirectionContext.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "DirectionContext",
+    ()=>DirectionContext,
+    "useDirection",
+    ()=>useDirection
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+const DirectionContext = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createContext"](undefined);
+if ("TURBOPACK compile-time truthy", 1) DirectionContext.displayName = "DirectionContext";
+function useDirection() {
+    const context = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"](DirectionContext);
+    return context?.direction ?? 'ltr';
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/middleware/arrow.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "arrow",
+    ()=>arrow,
+    "baseArrow",
+    ()=>baseArrow
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)");
+;
+const baseArrow = (options)=>({
+        name: 'arrow',
+        options,
+        async fn (state) {
+            const { x, y, placement, rects, platform, elements, middlewareData } = state;
+            // Since `element` is required, we don't Partial<> the type.
+            const { element, padding = 0, offsetParent = 'real' } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["evaluate"])(options, state) || {};
+            if (element == null) {
+                return {};
+            }
+            const paddingObject = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getPaddingObject"])(padding);
+            const coords = {
+                x,
+                y
+            };
+            const axis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignmentAxis"])(placement);
+            const length = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAxisLength"])(axis);
+            const arrowDimensions = await platform.getDimensions(element);
+            const isYAxis = axis === 'y';
+            const minProp = isYAxis ? 'top' : 'left';
+            const maxProp = isYAxis ? 'bottom' : 'right';
+            const clientProp = isYAxis ? 'clientHeight' : 'clientWidth';
+            const endDiff = rects.reference[length] + rects.reference[axis] - coords[axis] - rects.floating[length];
+            const startDiff = coords[axis] - rects.reference[axis];
+            const arrowOffsetParent = offsetParent === 'real' ? await platform.getOffsetParent?.(element) : elements.floating;
+            let clientSize = elements.floating[clientProp] || rects.floating[length];
+            // DOM platform can return `window` as the `offsetParent`.
+            if (!clientSize || !await platform.isElement?.(arrowOffsetParent)) {
+                clientSize = elements.floating[clientProp] || rects.floating[length];
+            }
+            const centerToReference = endDiff / 2 - startDiff / 2;
+            // If the padding is large enough that it causes the arrow to no longer be
+            // centered, modify the padding so that it is centered.
+            const largestPossiblePadding = clientSize / 2 - arrowDimensions[length] / 2 - 1;
+            const minPadding = Math.min(paddingObject[minProp], largestPossiblePadding);
+            const maxPadding = Math.min(paddingObject[maxProp], largestPossiblePadding);
+            // Make sure the arrow doesn't overflow the floating element if the center
+            // point is outside the floating element's bounds.
+            const min = minPadding;
+            const max = clientSize - arrowDimensions[length] - maxPadding;
+            const center = clientSize / 2 - arrowDimensions[length] / 2 + centerToReference;
+            const offset = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clamp"])(min, center, max);
+            // If the reference is small enough that the arrow's padding causes it to
+            // to point to nothing for an aligned placement, adjust the offset of the
+            // floating element itself. To ensure `shift()` continues to take action,
+            // a single reset is performed when this is true.
+            const shouldAddOffset = !middlewareData.arrow && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement) != null && center !== offset && rects.reference[length] / 2 - (center < min ? minPadding : maxPadding) - arrowDimensions[length] / 2 < 0;
+            // eslint-disable-next-line no-nested-ternary
+            const alignmentOffset = shouldAddOffset ? center < min ? center - min : center - max : 0;
+            return {
+                [axis]: coords[axis] + alignmentOffset,
+                data: {
+                    [axis]: offset,
+                    centerOffset: center - offset - alignmentOffset,
+                    ...shouldAddOffset && {
+                        alignmentOffset
+                    }
+                },
+                reset: shouldAddOffset
+            };
+        }
+    });
+const arrow = (options, deps)=>({
+        ...baseArrow(options),
+        options: [
+            options,
+            deps
+        ]
+    });
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/hideMiddleware.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "hide",
+    ()=>hide
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs [app-ssr] (ecmascript) <locals>");
+;
+const hide = {
+    name: 'hide',
+    async fn (state) {
+        const { width, height, x, y } = state.rects.reference;
+        const anchorHidden = width === 0 && height === 0 && x === 0 && y === 0;
+        const nativeHideResult = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["hide"])().fn(state);
+        return {
+            data: {
+                referenceHidden: nativeHideResult.data?.referenceHidden || anchorHidden
+            }
+        };
+    }
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript) <export getWindow as ownerWindow>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ownerWindow",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getWindow"]
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/adaptiveOriginMiddleware.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "DEFAULT_SIDES",
+    ()=>DEFAULT_SIDES,
+    "adaptiveOrigin",
+    ()=>adaptiveOrigin
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__getWindow__as__ownerWindow$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript) <export getWindow as ownerWindow>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)");
+;
+;
+const DEFAULT_SIDES = {
+    sideX: 'left',
+    sideY: 'top'
+};
+const adaptiveOrigin = {
+    name: 'adaptiveOrigin',
+    async fn (state) {
+        const { x: rawX, y: rawY, rects: { floating: floatRect }, elements: { floating }, platform, strategy, placement } = state;
+        const win = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__getWindow__as__ownerWindow$3e$__["ownerWindow"])(floating);
+        const styles = win.getComputedStyle(floating);
+        const hasTransition = styles.transitionDuration !== '0s' && styles.transitionDuration !== '';
+        if (!hasTransition) {
+            return {
+                x: rawX,
+                y: rawY,
+                data: DEFAULT_SIDES
+            };
+        }
+        const offsetParent = await platform.getOffsetParent?.(floating);
+        let offsetDimensions = {
+            width: 0,
+            height: 0
+        };
+        // For fixed strategy, prefer visualViewport if available
+        if (strategy === 'fixed' && win?.visualViewport) {
+            offsetDimensions = {
+                width: win.visualViewport.width,
+                height: win.visualViewport.height
+            };
+        } else if (offsetParent === win) {
+            const doc = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(floating);
+            offsetDimensions = {
+                width: doc.documentElement.clientWidth,
+                height: doc.documentElement.clientHeight
+            };
+        } else if (await platform.isElement?.(offsetParent)) {
+            offsetDimensions = await platform.getDimensions(offsetParent);
+        }
+        const currentSide = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement);
+        let x = rawX;
+        let y = rawY;
+        if (currentSide === 'left') {
+            x = offsetDimensions.width - (rawX + floatRect.width);
+        }
+        if (currentSide === 'top') {
+            y = offsetDimensions.height - (rawY + floatRect.height);
+        }
+        const sideX = currentSide === 'left' ? 'right' : DEFAULT_SIDES.sideX;
+        const sideY = currentSide === 'top' ? 'bottom' : DEFAULT_SIDES.sideY;
+        return {
+            x,
+            y,
+            data: {
+                sideX,
+                sideY
+            }
+        };
+    }
+};
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useAnchorPositioning.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useAnchorPositioning",
+    ()=>useAnchorPositioning
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useValueAsRef.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useFloating$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useFloating.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$direction$2d$provider$2f$DirectionContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/direction-provider/DirectionContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$middleware$2f$arrow$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/middleware/arrow.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$hideMiddleware$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/hideMiddleware.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$adaptiveOriginMiddleware$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/adaptiveOriginMiddleware.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+function getLogicalSide(sideParam, renderedSide, isRtl) {
+    const isLogicalSideParam = sideParam === 'inline-start' || sideParam === 'inline-end';
+    const logicalRight = isRtl ? 'inline-start' : 'inline-end';
+    const logicalLeft = isRtl ? 'inline-end' : 'inline-start';
+    return ({
+        top: 'top',
+        right: isLogicalSideParam ? logicalRight : 'right',
+        bottom: 'bottom',
+        left: isLogicalSideParam ? logicalLeft : 'left'
+    })[renderedSide];
+}
+function getOffsetData(state, sideParam, isRtl) {
+    const { rects, placement } = state;
+    const data = {
+        side: getLogicalSide(sideParam, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(placement), isRtl),
+        align: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(placement) || 'center',
+        anchor: {
+            width: rects.reference.width,
+            height: rects.reference.height
+        },
+        positioner: {
+            width: rects.floating.width,
+            height: rects.floating.height
+        }
+    };
+    return data;
+}
+function useAnchorPositioning(params) {
+    const { // Public parameters
+    anchor, positionMethod = 'absolute', side: sideParam = 'bottom', sideOffset = 0, align = 'center', alignOffset = 0, collisionBoundary, collisionPadding: collisionPaddingParam = 5, sticky = false, arrowPadding = 5, disableAnchorTracking = false, // Private parameters
+    keepMounted = false, floatingRootContext, mounted, collisionAvoidance, shiftCrossAxis = false, nodeId, adaptiveOrigin, lazyFlip = false, externalTree } = params;
+    const [mountSide, setMountSide] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    if (!mounted && mountSide !== null) {
+        setMountSide(null);
+    }
+    const collisionAvoidanceSide = collisionAvoidance.side || 'flip';
+    const collisionAvoidanceAlign = collisionAvoidance.align || 'flip';
+    const collisionAvoidanceFallbackAxisSide = collisionAvoidance.fallbackAxisSide || 'end';
+    const anchorFn = typeof anchor === 'function' ? anchor : undefined;
+    const anchorFnCallback = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(anchorFn);
+    const anchorDep = anchorFn ? anchorFnCallback : anchor;
+    const anchorValueRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(anchor);
+    const direction = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$direction$2d$provider$2f$DirectionContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDirection"])();
+    const isRtl = direction === 'rtl';
+    const side = mountSide || ({
+        top: 'top',
+        right: 'right',
+        bottom: 'bottom',
+        left: 'left',
+        'inline-end': isRtl ? 'left' : 'right',
+        'inline-start': isRtl ? 'right' : 'left'
+    })[sideParam];
+    const placement = align === 'center' ? side : `${side}-${align}`;
+    let collisionPadding = collisionPaddingParam;
+    // Create a bias to the preferred side.
+    // On iOS, when the mobile software keyboard opens, the input is exactly centered
+    // in the viewport, but this can cause it to flip to the top undesirably.
+    const bias = 1;
+    const biasTop = sideParam === 'bottom' ? bias : 0;
+    const biasBottom = sideParam === 'top' ? bias : 0;
+    const biasLeft = sideParam === 'right' ? bias : 0;
+    const biasRight = sideParam === 'left' ? bias : 0;
+    if (typeof collisionPadding === 'number') {
+        collisionPadding = {
+            top: collisionPadding + biasTop,
+            right: collisionPadding + biasRight,
+            bottom: collisionPadding + biasBottom,
+            left: collisionPadding + biasLeft
+        };
+    } else if (collisionPadding) {
+        collisionPadding = {
+            top: (collisionPadding.top || 0) + biasTop,
+            right: (collisionPadding.right || 0) + biasRight,
+            bottom: (collisionPadding.bottom || 0) + biasBottom,
+            left: (collisionPadding.left || 0) + biasLeft
+        };
+    }
+    const commonCollisionProps = {
+        boundary: collisionBoundary === 'clipping-ancestors' ? 'clippingAncestors' : collisionBoundary,
+        padding: collisionPadding
+    };
+    // Using a ref assumes that the arrow element is always present in the DOM for the lifetime of the
+    // popup. If this assumption ends up being false, we can switch to state to manage the arrow's
+    // presence.
+    const arrowRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    // Keep these reactive if they're not functions
+    const sideOffsetRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(sideOffset);
+    const alignOffsetRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useValueAsRef$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useValueAsRef"])(alignOffset);
+    const sideOffsetDep = typeof sideOffset !== 'function' ? sideOffset : 0;
+    const alignOffsetDep = typeof alignOffset !== 'function' ? alignOffset : 0;
+    const middleware = [
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["offset"])((state)=>{
+            const data = getOffsetData(state, sideParam, isRtl);
+            const sideAxis = typeof sideOffsetRef.current === 'function' ? sideOffsetRef.current(data) : sideOffsetRef.current;
+            const alignAxis = typeof alignOffsetRef.current === 'function' ? alignOffsetRef.current(data) : alignOffsetRef.current;
+            return {
+                mainAxis: sideAxis,
+                crossAxis: alignAxis,
+                alignmentAxis: alignAxis
+            };
+        }, [
+            sideOffsetDep,
+            alignOffsetDep,
+            isRtl,
+            sideParam
+        ])
+    ];
+    const shiftDisabled = collisionAvoidanceAlign === 'none' && collisionAvoidanceSide !== 'shift';
+    const crossAxisShiftEnabled = !shiftDisabled && (sticky || shiftCrossAxis || collisionAvoidanceSide === 'shift');
+    const flipMiddleware = collisionAvoidanceSide === 'none' ? null : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["flip"])({
+        ...commonCollisionProps,
+        // Ensure the popup flips if it's been limited by its --available-height and it resizes.
+        // Since the size() padding is smaller than the flip() padding, flip() will take precedence.
+        padding: {
+            top: collisionPadding.top + bias,
+            right: collisionPadding.right + bias,
+            bottom: collisionPadding.bottom + bias,
+            left: collisionPadding.left + bias
+        },
+        mainAxis: !shiftCrossAxis && collisionAvoidanceSide === 'flip',
+        crossAxis: collisionAvoidanceAlign === 'flip' ? 'alignment' : false,
+        fallbackAxisSideDirection: collisionAvoidanceFallbackAxisSide
+    });
+    const shiftMiddleware = shiftDisabled ? null : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["shift"])((data)=>{
+        const html = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(data.elements.floating).documentElement;
+        return {
+            ...commonCollisionProps,
+            // Use the Layout Viewport to avoid shifting around when pinch-zooming
+            // for context menus.
+            rootBoundary: shiftCrossAxis ? {
+                x: 0,
+                y: 0,
+                width: html.clientWidth,
+                height: html.clientHeight
+            } : undefined,
+            mainAxis: collisionAvoidanceAlign !== 'none',
+            crossAxis: crossAxisShiftEnabled,
+            limiter: sticky || shiftCrossAxis ? undefined : (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["limitShift"])((limitData)=>{
+                if (!arrowRef.current) {
+                    return {};
+                }
+                const { width, height } = arrowRef.current.getBoundingClientRect();
+                const sideAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(limitData.placement));
+                const arrowSize = sideAxis === 'y' ? width : height;
+                const offsetAmount = sideAxis === 'y' ? collisionPadding.left + collisionPadding.right : collisionPadding.top + collisionPadding.bottom;
+                return {
+                    offset: arrowSize / 2 + offsetAmount / 2
+                };
+            })
+        };
+    }, [
+        commonCollisionProps,
+        sticky,
+        shiftCrossAxis,
+        collisionPadding,
+        collisionAvoidanceAlign
+    ]);
+    // https://floating-ui.com/docs/flip#combining-with-shift
+    if (collisionAvoidanceSide === 'shift' || collisionAvoidanceAlign === 'shift' || align === 'center') {
+        middleware.push(shiftMiddleware, flipMiddleware);
+    } else {
+        middleware.push(flipMiddleware, shiftMiddleware);
+    }
+    middleware.push((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$react$2d$dom$2f$dist$2f$floating$2d$ui$2e$react$2d$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["size"])({
+        ...commonCollisionProps,
+        apply ({ elements: { floating }, availableWidth, availableHeight, rects }) {
+            const floatingStyle = floating.style;
+            floatingStyle.setProperty('--available-width', `${availableWidth}px`);
+            floatingStyle.setProperty('--available-height', `${availableHeight}px`);
+            // Snap anchor dimensions to device pixels to ensure the popup's visual width matches the anchor's one.
+            const dpr = window.devicePixelRatio || 1;
+            const { x, y, width, height } = rects.reference;
+            const anchorWidth = (Math.round((x + width) * dpr) - Math.round(x * dpr)) / dpr;
+            const anchorHeight = (Math.round((y + height) * dpr) - Math.round(y * dpr)) / dpr;
+            floatingStyle.setProperty('--anchor-width', `${anchorWidth}px`);
+            floatingStyle.setProperty('--anchor-height', `${anchorHeight}px`);
+        }
+    }), (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$middleware$2f$arrow$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["arrow"])(()=>({
+            // `transform-origin` calculations rely on an element existing. If the arrow hasn't been set,
+            // we'll create a fake element.
+            element: arrowRef.current || document.createElement('div'),
+            padding: arrowPadding,
+            offsetParent: 'floating'
+        }), [
+        arrowPadding
+    ]), {
+        name: 'transformOrigin',
+        fn (state) {
+            const { elements, middlewareData, placement: renderedPlacement, rects, y } = state;
+            const currentRenderedSide = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(renderedPlacement);
+            const currentRenderedAxis = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSideAxis"])(currentRenderedSide);
+            const arrowEl = arrowRef.current;
+            const arrowX = middlewareData.arrow?.x || 0;
+            const arrowY = middlewareData.arrow?.y || 0;
+            const arrowWidth = arrowEl?.clientWidth || 0;
+            const arrowHeight = arrowEl?.clientHeight || 0;
+            const transformX = arrowX + arrowWidth / 2;
+            const transformY = arrowY + arrowHeight / 2;
+            const shiftY = Math.abs(middlewareData.shift?.y || 0);
+            const halfAnchorHeight = rects.reference.height / 2;
+            const sideOffsetValue = typeof sideOffset === 'function' ? sideOffset(getOffsetData(state, sideParam, isRtl)) : sideOffset;
+            const isOverlappingAnchor = shiftY > sideOffsetValue;
+            const adjacentTransformOrigin = {
+                top: `${transformX}px calc(100% + ${sideOffsetValue}px)`,
+                bottom: `${transformX}px ${-sideOffsetValue}px`,
+                left: `calc(100% + ${sideOffsetValue}px) ${transformY}px`,
+                right: `${-sideOffsetValue}px ${transformY}px`
+            }[currentRenderedSide];
+            const overlapTransformOrigin = `${transformX}px ${rects.reference.y + halfAnchorHeight - y}px`;
+            elements.floating.style.setProperty('--transform-origin', crossAxisShiftEnabled && currentRenderedAxis === 'y' && isOverlappingAnchor ? overlapTransformOrigin : adjacentTransformOrigin);
+            return {};
+        }
+    }, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$hideMiddleware$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["hide"], adaptiveOrigin);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        // Ensure positioning doesn't run initially for `keepMounted` elements that
+        // aren't initially open.
+        if (!mounted && floatingRootContext) {
+            floatingRootContext.update({
+                referenceElement: null,
+                floatingElement: null,
+                domReferenceElement: null
+            });
+        }
+    }, [
+        mounted,
+        floatingRootContext
+    ]);
+    const autoUpdateOptions = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            elementResize: !disableAnchorTracking && typeof ResizeObserver !== 'undefined',
+            layoutShift: !disableAnchorTracking && typeof IntersectionObserver !== 'undefined'
+        }), [
+        disableAnchorTracking
+    ]);
+    const { refs, elements, x, y, middlewareData, update, placement: renderedPlacement, context, isPositioned, floatingStyles: originalFloatingStyles } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useFloating$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloating"])({
+        rootContext: floatingRootContext,
+        placement,
+        middleware,
+        strategy: positionMethod,
+        whileElementsMounted: keepMounted ? undefined : (...args)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["autoUpdate"])(...args, autoUpdateOptions),
+        nodeId,
+        externalTree
+    });
+    const { sideX, sideY } = middlewareData.adaptiveOrigin || __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$adaptiveOriginMiddleware$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["DEFAULT_SIDES"];
+    // Default to `fixed` when not positioned to prevent `autoFocus` scroll jumps.
+    // This ensures the popup is inside the viewport initially before it gets positioned.
+    const resolvedPosition = isPositioned ? positionMethod : 'fixed';
+    const floatingStyles = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>{
+        const base = adaptiveOrigin ? {
+            position: resolvedPosition,
+            [sideX]: x,
+            [sideY]: y
+        } : {
+            position: resolvedPosition,
+            ...originalFloatingStyles
+        };
+        if (!isPositioned) {
+            base.opacity = 0;
+        }
+        return base;
+    }, [
+        adaptiveOrigin,
+        resolvedPosition,
+        sideX,
+        x,
+        sideY,
+        y,
+        originalFloatingStyles,
+        isPositioned
+    ]);
+    const registeredPositionReferenceRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!mounted) {
+            return;
+        }
+        const anchorValue = anchorValueRef.current;
+        const resolvedAnchor = typeof anchorValue === 'function' ? anchorValue() : anchorValue;
+        const unwrappedElement = (isRef(resolvedAnchor) ? resolvedAnchor.current : resolvedAnchor) || null;
+        const finalAnchor = unwrappedElement || null;
+        if (finalAnchor !== registeredPositionReferenceRef.current) {
+            refs.setPositionReference(finalAnchor);
+            registeredPositionReferenceRef.current = finalAnchor;
+        }
+    }, [
+        mounted,
+        refs,
+        anchorDep,
+        anchorValueRef
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!mounted) {
+            return;
+        }
+        const anchorValue = anchorValueRef.current;
+        // Refs from parent components are set after useLayoutEffect runs and are available in useEffect.
+        // Therefore, if the anchor is a ref, we need to update the position reference in useEffect.
+        if (typeof anchorValue === 'function') {
+            return;
+        }
+        if (isRef(anchorValue) && anchorValue.current !== registeredPositionReferenceRef.current) {
+            refs.setPositionReference(anchorValue.current);
+            registeredPositionReferenceRef.current = anchorValue.current;
+        }
+    }, [
+        mounted,
+        refs,
+        anchorDep,
+        anchorValueRef
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (keepMounted && mounted && elements.domReference && elements.floating) {
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$dom$2f$dist$2f$floating$2d$ui$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["autoUpdate"])(elements.domReference, elements.floating, update, autoUpdateOptions);
+        }
+        return undefined;
+    }, [
+        keepMounted,
+        mounted,
+        elements,
+        update,
+        autoUpdateOptions
+    ]);
+    const renderedSide = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getSide"])(renderedPlacement);
+    const logicalRenderedSide = getLogicalSide(sideParam, renderedSide, isRtl);
+    const renderedAlign = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getAlignment"])(renderedPlacement) || 'center';
+    const anchorHidden = Boolean(middlewareData.hide?.referenceHidden);
+    /**
+   * Locks the flip (makes it "sticky") so it doesn't prefer a given placement
+   * and flips back lazily, not eagerly. Ideal for filtered lists that change
+   * the size of the popup dynamically to avoid unwanted flipping when typing.
+   */ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (lazyFlip && mounted && isPositioned) {
+            setMountSide(renderedSide);
+        }
+    }, [
+        lazyFlip,
+        mounted,
+        isPositioned,
+        renderedSide
+    ]);
+    const arrowStyles = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            position: 'absolute',
+            top: middlewareData.arrow?.y,
+            left: middlewareData.arrow?.x
+        }), [
+        middlewareData.arrow
+    ]);
+    const arrowUncentered = middlewareData.arrow?.centerOffset !== 0;
+    return __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            positionerStyles: floatingStyles,
+            arrowStyles,
+            arrowRef,
+            arrowUncentered,
+            side: logicalRenderedSide,
+            align: renderedAlign,
+            physicalSide: renderedSide,
+            anchorHidden,
+            refs,
+            context,
+            isPositioned,
+            update
+        }), [
+        floatingStyles,
+        arrowStyles,
+        arrowRef,
+        arrowUncentered,
+        logicalRenderedSide,
+        renderedAlign,
+        renderedSide,
+        anchorHidden,
+        refs,
+        context,
+        isPositioned,
+        update
+    ]);
+}
+function isRef(param) {
+    return param != null && 'current' in param;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getDisabledMountTransitionStyles.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getDisabledMountTransitionStyles",
+    ()=>getDisabledMountTransitionStyles
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/constants.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+;
+function getDisabledMountTransitionStyles(transitionStatus) {
+    return transitionStatus === 'starting' ? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["DISABLED_TRANSITIONS_STYLE"] : __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositioner.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipPositioner",
+    ()=>TooltipPositioner
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositionerContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnchorPositioning$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useAnchorPositioning.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popupStateMapping.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$portal$2f$TooltipPortalContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/portal/TooltipPortalContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/constants.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$adaptiveOriginMiddleware$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/adaptiveOriginMiddleware.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getDisabledMountTransitionStyles$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getDisabledMountTransitionStyles.js [app-ssr] (ecmascript)");
+/**
+ * Positions the tooltip against the trigger.
+ * Renders a `<div>` element.
+ *
+ * Documentation: [Base UI Tooltip](https://base-ui.com/react/components/tooltip)
+ */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const TooltipPositioner = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function TooltipPositioner(componentProps, forwardedRef) {
+    const { render, className, anchor, positionMethod = 'absolute', side = 'top', align = 'center', sideOffset = 0, alignOffset = 0, collisionBoundary = 'clipping-ancestors', collisionPadding = 5, arrowPadding = 5, sticky = false, disableAnchorTracking = false, collisionAvoidance = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["POPUP_COLLISION_AVOIDANCE"], ...elementProps } = componentProps;
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipRootContext"])();
+    const keepMounted = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$portal$2f$TooltipPortalContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipPortalContext"])();
+    const open = store.useState('open');
+    const mounted = store.useState('mounted');
+    const trackCursorAxis = store.useState('trackCursorAxis');
+    const disableHoverablePopup = store.useState('disableHoverablePopup');
+    const floatingRootContext = store.useState('floatingRootContext');
+    const instantType = store.useState('instantType');
+    const transitionStatus = store.useState('transitionStatus');
+    const hasViewport = store.useState('hasViewport');
+    const positioning = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnchorPositioning$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnchorPositioning"])({
+        anchor,
+        positionMethod,
+        floatingRootContext,
+        mounted,
+        side,
+        sideOffset,
+        align,
+        alignOffset,
+        collisionBoundary,
+        collisionPadding,
+        sticky,
+        arrowPadding,
+        disableAnchorTracking,
+        keepMounted,
+        collisionAvoidance,
+        adaptiveOrigin: hasViewport ? __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$adaptiveOriginMiddleware$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["adaptiveOrigin"] : undefined
+    });
+    const defaultProps = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>{
+        const hiddenStyles = {};
+        if (!open || trackCursorAxis === 'both' || disableHoverablePopup) {
+            hiddenStyles.pointerEvents = 'none';
+        }
+        return {
+            role: 'presentation',
+            hidden: !mounted,
+            style: {
+                ...positioning.positionerStyles,
+                ...hiddenStyles
+            }
+        };
+    }, [
+        open,
+        trackCursorAxis,
+        disableHoverablePopup,
+        mounted,
+        positioning.positionerStyles
+    ]);
+    const state = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            open,
+            side: positioning.side,
+            align: positioning.align,
+            anchorHidden: positioning.anchorHidden,
+            instant: trackCursorAxis !== 'none' ? 'tracking-cursor' : instantType
+        }), [
+        open,
+        positioning.side,
+        positioning.align,
+        positioning.anchorHidden,
+        trackCursorAxis,
+        instantType
+    ]);
+    const contextValue = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            ...state,
+            arrowRef: positioning.arrowRef,
+            arrowStyles: positioning.arrowStyles,
+            arrowUncentered: positioning.arrowUncentered
+        }), [
+        state,
+        positioning.arrowRef,
+        positioning.arrowStyles,
+        positioning.arrowUncentered
+    ]);
+    const element = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRenderElement"])('div', componentProps, {
+        state,
+        props: [
+            defaultProps,
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getDisabledMountTransitionStyles$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDisabledMountTransitionStyles"])(transitionStatus),
+            elementProps
+        ],
+        ref: [
+            forwardedRef,
+            store.useStateSetter('positionerElement')
+        ],
+        stateAttributesMapping: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["popupStateMapping"]
+    });
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipPositionerContext"].Provider, {
+        value: contextValue,
+        children: element
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipPositioner.displayName = "TooltipPositioner";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverFloatingInteraction.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "useHoverFloatingInteraction",
+    ()=>useHoverFloatingInteraction
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useTimeout.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/owner.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/nodes.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/utils/element.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingTree.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverInteractionSharedState.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverShared.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+function useHoverFloatingInteraction(context, parameters = {}) {
+    const store = 'rootStore' in context ? context.rootStore : context;
+    const open = store.useState('open');
+    const floatingElement = store.useState('floatingElement');
+    const domReferenceElement = store.useState('domReferenceElement');
+    const { dataRef } = store.context;
+    const { enabled = true, closeDelay: closeDelayProp = 0 } = parameters;
+    const instance = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useHoverInteractionSharedState"])(store);
+    const tree = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingTree"])();
+    const parentId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingTree$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useFloatingParentNodeId"])();
+    const isClickLikeOpenEvent = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isClickLikeOpenEvent"])(dataRef.current.openEvent?.type, instance.interactedInside);
+    });
+    const isHoverOpen = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        const type = dataRef.current.openEvent?.type;
+        return type?.includes('mouse') && type !== 'mousedown';
+    });
+    const isRelatedTargetInsideEnabledTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((target)=>{
+        return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isTargetInsideEnabledTrigger"])(target, store.context.triggerElements);
+    });
+    const closeWithDelay = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"]((event)=>{
+        const closeDelay = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverShared$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDelay"])(closeDelayProp, 'close', instance.pointerType);
+        const close = ()=>{
+            store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event));
+            tree?.events.emit('floating.closed', event);
+        };
+        if (closeDelay) {
+            instance.openChangeTimeout.start(closeDelay, close);
+        } else {
+            instance.openChangeTimeout.clear();
+            close();
+        }
+    }, [
+        closeDelayProp,
+        store,
+        instance,
+        tree
+    ]);
+    const clearPointerEvents = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clearSafePolygonPointerEventsMutation"])(instance);
+    });
+    const handleInteractInside = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((event)=>{
+        const target = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$element$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getTarget"])(event);
+        if (!(0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isInteractiveElement"])(target)) {
+            instance.interactedInside = false;
+            return;
+        }
+        instance.interactedInside = target?.closest('[aria-haspopup]') != null;
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!open) {
+            instance.pointerType = undefined;
+            instance.restTimeoutPending = false;
+            instance.interactedInside = false;
+            clearPointerEvents();
+        }
+    }, [
+        open,
+        instance,
+        clearPointerEvents
+    ]);
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        return clearPointerEvents;
+    }, [
+        clearPointerEvents
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        if (open && instance.handleCloseOptions?.blockPointerEvents && isHoverOpen() && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isElement"])(domReferenceElement) && floatingElement) {
+            const ref = domReferenceElement;
+            const floatingEl = floatingElement;
+            const doc = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$owner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ownerDocument"])(floatingElement);
+            const parentFloating = tree?.nodesRef.current.find((node)=>node.id === parentId)?.context?.elements.floating;
+            if (parentFloating) {
+                parentFloating.style.pointerEvents = '';
+            }
+            const scopeElement = instance.handleCloseOptions?.getScope?.() ?? instance.pointerEventsScopeElement ?? parentFloating ?? ref.closest('[data-rootownerid]') ?? doc.body;
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverInteractionSharedState$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["applySafePolygonPointerEventsMutation"])(instance, {
+                scopeElement,
+                referenceElement: ref,
+                floatingElement: floatingEl
+            });
+            return ()=>{
+                clearPointerEvents();
+            };
+        }
+        return undefined;
+    }, [
+        enabled,
+        open,
+        domReferenceElement,
+        floatingElement,
+        instance,
+        isHoverOpen,
+        tree,
+        parentId,
+        clearPointerEvents
+    ]);
+    const childClosedTimeout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useTimeout$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTimeout"])();
+    __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"](()=>{
+        if (!enabled) {
+            return undefined;
+        }
+        function onFloatingMouseEnter() {
+            instance.openChangeTimeout.clear();
+            childClosedTimeout.clear();
+            tree?.events.off('floating.closed', onNodeClosed);
+            clearPointerEvents();
+        }
+        function onFloatingMouseLeave(event) {
+            if (tree && parentId && (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeChildren"])(tree.nodesRef.current, parentId).length > 0) {
+                tree.events.on('floating.closed', onNodeClosed);
+                return;
+            }
+            if (isRelatedTargetInsideEnabledTrigger(event.relatedTarget)) {
+                // If the mouse is leaving the reference element to another trigger, don't explicitly close the popup
+                // as it will be moved.
+                return;
+            }
+            // If the safePolygon handler is active, let it handle the close logic.
+            if (instance.handler) {
+                instance.handler(event);
+                return;
+            }
+            clearPointerEvents();
+            if (!isClickLikeOpenEvent()) {
+                closeWithDelay(event);
+            }
+        }
+        function onNodeClosed(event) {
+            if (!tree || !parentId || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$utils$2f$nodes$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getNodeChildren"])(tree.nodesRef.current, parentId).length > 0) {
+                return;
+            }
+            // Allow the mouseenter event to fire in case child was closed because mouse moved into parent.
+            childClosedTimeout.start(0, ()=>{
+                tree.events.off('floating.closed', onNodeClosed);
+                store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].triggerHover, event));
+                tree.events.emit('floating.closed', event);
+            });
+        }
+        const floating = floatingElement;
+        if (floating) {
+            floating.addEventListener('mouseenter', onFloatingMouseEnter);
+            floating.addEventListener('mouseleave', onFloatingMouseLeave);
+            floating.addEventListener('pointerdown', handleInteractInside, true);
+        }
+        return ()=>{
+            if (floating) {
+                floating.removeEventListener('mouseenter', onFloatingMouseEnter);
+                floating.removeEventListener('mouseleave', onFloatingMouseLeave);
+                floating.removeEventListener('pointerdown', handleInteractInside, true);
+            }
+            tree?.events.off('floating.closed', onNodeClosed);
+        };
+    }, [
+        enabled,
+        floatingElement,
+        store,
+        dataRef,
+        isClickLikeOpenEvent,
+        isRelatedTargetInsideEnabledTrigger,
+        closeWithDelay,
+        clearPointerEvents,
+        handleInteractInside,
+        instance,
+        tree,
+        parentId,
+        childClosedTimeout
+    ]);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/popup/TooltipPopup.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipPopup",
+    ()=>TooltipPopup
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositionerContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popupStateMapping.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/stateAttributesMapping.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useOpenChangeComplete$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useOpenChangeComplete.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getDisabledMountTransitionStyles$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getDisabledMountTransitionStyles.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverFloatingInteraction$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/hooks/useHoverFloatingInteraction.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const stateAttributesMapping = {
+    ...__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["popupStateMapping"],
+    ...__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$stateAttributesMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["transitionStatusMapping"]
+};
+const TooltipPopup = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function TooltipPopup(componentProps, forwardedRef) {
+    const { className, render, ...elementProps } = componentProps;
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipRootContext"])();
+    const { side, align } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipPositionerContext"])();
+    const open = store.useState('open');
+    const instantType = store.useState('instantType');
+    const transitionStatus = store.useState('transitionStatus');
+    const popupProps = store.useState('popupProps');
+    const floatingContext = store.useState('floatingRootContext');
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useOpenChangeComplete$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useOpenChangeComplete"])({
+        open,
+        ref: store.context.popupRef,
+        onComplete () {
+            if (open) {
+                store.context.onOpenChangeComplete?.(true);
+            }
+        }
+    });
+    const disabled = store.useState('disabled');
+    const closeDelay = store.useState('closeDelay');
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$hooks$2f$useHoverFloatingInteraction$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useHoverFloatingInteraction"])(floatingContext, {
+        enabled: !disabled,
+        closeDelay
+    });
+    const state = {
+        open,
+        side,
+        align,
+        instant: instantType,
+        transitionStatus
+    };
+    const element = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRenderElement"])('div', componentProps, {
+        state,
+        ref: [
+            forwardedRef,
+            store.context.popupRef,
+            store.useStateSetter('popupElement')
+        ],
+        props: [
+            popupProps,
+            (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getDisabledMountTransitionStyles$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getDisabledMountTransitionStyles"])(transitionStatus),
+            elementProps
+        ],
+        stateAttributesMapping
+    });
+    return element;
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipPopup.displayName = "TooltipPopup";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/arrow/TooltipArrow.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipArrow",
+    ()=>TooltipArrow
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositionerContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/popupStateMapping.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+const TooltipArrow = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function TooltipArrow(componentProps, forwardedRef) {
+    const { className, render, ...elementProps } = componentProps;
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipRootContext"])();
+    const instantType = store.useState('instantType');
+    const { open, arrowRef, side, align, arrowUncentered, arrowStyles } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipPositionerContext"])();
+    const state = {
+        open,
+        side,
+        align,
+        uncentered: arrowUncentered,
+        instant: instantType
+    };
+    const element = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRenderElement"])('div', componentProps, {
+        state,
+        ref: [
+            forwardedRef,
+            arrowRef
+        ],
+        props: [
+            {
+                style: arrowStyles,
+                'aria-hidden': true
+            },
+            elementProps
+        ],
+        stateAttributesMapping: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$popupStateMapping$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["popupStateMapping"]
+    });
+    return element;
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipArrow.displayName = "TooltipArrow";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/provider/TooltipProvider.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipProvider",
+    ()=>TooltipProvider
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingDelayGroup$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingDelayGroup.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$provider$2f$TooltipProviderContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/provider/TooltipProviderContext.js [app-ssr] (ecmascript)");
+/**
+ * Provides a shared delay for multiple tooltips. The grouping logic ensures that
+ * once a tooltip becomes visible, the adjacent tooltips will be shown instantly.
+ *
+ * Documentation: [Base UI Tooltip](https://base-ui.com/react/components/tooltip)
+ */ var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+const TooltipProvider = function TooltipProvider(props) {
+    const { delay, closeDelay, timeout = 400 } = props;
+    const contextValue = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            delay,
+            closeDelay
+        }), [
+        delay,
+        closeDelay
+    ]);
+    const delayValue = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>({
+            open: delay,
+            close: closeDelay
+        }), [
+        delay,
+        closeDelay
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$provider$2f$TooltipProviderContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipProviderContext"].Provider, {
+        value: contextValue,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$floating$2d$ui$2d$react$2f$components$2f$FloatingDelayGroup$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FloatingDelayGroup"], {
+            delay: delayValue,
+            timeoutMs: timeout,
+            children: props.children
+        })
+    });
+};
+if ("TURBOPACK compile-time truthy", 1) TooltipProvider.displayName = "TooltipProvider";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/viewport/TooltipViewportCssVars.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipViewportCssVars",
+    ()=>TooltipViewportCssVars
+]);
+let TooltipViewportCssVars = /*#__PURE__*/ function(TooltipViewportCssVars) {
+    /**
+   * The width of the parent popup.
+   * This variable is placed on the 'previous' container and stores the width of the popup when the previous content was rendered.
+   * It can be used to freeze the dimensions of the popup when animating between different content.
+   */ TooltipViewportCssVars["popupWidth"] = "--popup-width";
+    /**
+   * The height of the parent popup.
+   * This variable is placed on the 'previous' container and stores the height of the popup when the previous content was rendered.
+   * It can be used to freeze the dimensions of the popup when animating between different content.
+   */ TooltipViewportCssVars["popupHeight"] = "--popup-height";
+    return TooltipViewportCssVars;
+}({});
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/inertValue.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "inertValue",
+    ()=>inertValue
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$reactVersion$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/reactVersion.js [app-ssr] (ecmascript)");
+;
+function inertValue(value) {
+    if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$reactVersion$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isReactVersionAtLeast"])(19)) {
+        return value;
+    }
+    // compatibility with React < 19
+    return value ? 'true' : undefined;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/usePreviousValue.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "usePreviousValue",
+    ()=>usePreviousValue
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+'use client';
+;
+function usePreviousValue(value) {
+    const [state, setState] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"]({
+        current: value,
+        previous: null
+    });
+    if (value !== state.current) {
+        setState({
+            current: value,
+            previous: state.current
+        });
+    }
+    return state.previous;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getCssDimensions.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getCssDimensions",
+    ()=>getCssDimensions
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs [app-ssr] (ecmascript)");
+;
+;
+function getCssDimensions(element) {
+    const css = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getComputedStyle"])(element);
+    // In testing environments, the `width` and `height` properties are empty
+    // strings for SVG elements, returning NaN. Fallback to `0` in this case.
+    let width = parseFloat(css.width) || 0;
+    let height = parseFloat(css.height) || 0;
+    const hasOffset = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$dom$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["isHTMLElement"])(element);
+    const offsetWidth = hasOffset ? element.offsetWidth : width;
+    const offsetHeight = hasOffset ? element.offsetHeight : height;
+    const shouldFallback = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"])(width) !== offsetWidth || (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$floating$2d$ui$2f$utils$2f$dist$2f$floating$2d$ui$2e$utils$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"])(height) !== offsetHeight;
+    if (shouldFallback) {
+        width = offsetWidth;
+        height = offsetHeight;
+    }
+    return {
+        width,
+        height
+    };
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/usePopupAutoResize.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "usePopupAutoResize",
+    ()=>usePopupAutoResize
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useAnimationFrame.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/empty.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnimationsFinished$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useAnimationsFinished.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getCssDimensions$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/getCssDimensions.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+const DEFAULT_ENABLED = ()=>true;
+function usePopupAutoResize(parameters) {
+    const { popupElement, positionerElement, content, mounted, enabled = DEFAULT_ENABLED, onMeasureLayout: onMeasureLayoutParam, onMeasureLayoutComplete: onMeasureLayoutCompleteParam, side, direction } = parameters;
+    const runOnceAnimationsFinish = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnimationsFinished$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnimationsFinished"])(popupElement, true, false);
+    const animationFrame = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnimationFrame"])();
+    const committedDimensionsRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const liveDimensionsRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const isInitialRenderRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](true);
+    const restoreAnchoringStylesRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"]);
+    const onMeasureLayout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(onMeasureLayoutParam);
+    const onMeasureLayoutComplete = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(onMeasureLayoutCompleteParam);
+    const anchoringStyles = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"](()=>{
+        // Ensure popup size transitions correctly when anchored to `bottom` (side=top) or `right` (side=left).
+        let isOriginSide = side === 'top';
+        let isPhysicalLeft = side === 'left';
+        if (direction === 'rtl') {
+            isOriginSide = isOriginSide || side === 'inline-end';
+            isPhysicalLeft = isPhysicalLeft || side === 'inline-end';
+        } else {
+            isOriginSide = isOriginSide || side === 'inline-start';
+            isPhysicalLeft = isPhysicalLeft || side === 'inline-start';
+        }
+        return isOriginSide ? {
+            position: 'absolute',
+            [side === 'top' ? 'bottom' : 'top']: '0',
+            [isPhysicalLeft ? 'right' : 'left']: '0'
+        } : __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EMPTY_OBJECT"];
+    }, [
+        side,
+        direction
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        // Reset the state when the popup is closed.
+        if (!mounted || !enabled() || typeof ResizeObserver !== 'function') {
+            restoreAnchoringStylesRef.current = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"];
+            isInitialRenderRef.current = true;
+            committedDimensionsRef.current = null;
+            liveDimensionsRef.current = null;
+            return undefined;
+        }
+        if (!popupElement || !positionerElement) {
+            return undefined;
+        }
+        restoreAnchoringStylesRef.current = applyElementStyles(popupElement, anchoringStyles);
+        const observer = new ResizeObserver((entries)=>{
+            const entry = entries[0];
+            if (entry) {
+                liveDimensionsRef.current = {
+                    width: Math.ceil(entry.borderBoxSize[0].inlineSize),
+                    height: Math.ceil(entry.borderBoxSize[0].blockSize)
+                };
+            }
+        });
+        observer.observe(popupElement);
+        // Measure the rendered size to enable transitions:
+        setPopupCssSize(popupElement, 'auto');
+        const restorePopupPosition = overrideElementStyle(popupElement, 'position', 'static');
+        const restorePopupTransform = overrideElementStyle(popupElement, 'transform', 'none');
+        const restorePopupScale = overrideElementStyle(popupElement, 'scale', '1');
+        const restorePositionerAvailableSize = applyElementStyles(positionerElement, {
+            '--available-width': 'max-content',
+            '--available-height': 'max-content'
+        });
+        function restoreMeasurementOverrides() {
+            restorePopupPosition();
+            restorePopupTransform();
+            restorePositionerAvailableSize();
+        }
+        function restoreMeasurementOverridesIncludingScale() {
+            restoreMeasurementOverrides();
+            restorePopupScale();
+        }
+        onMeasureLayout?.();
+        // Initial render (for each time the popup opens).
+        if (isInitialRenderRef.current || committedDimensionsRef.current === null) {
+            setPositionerCssSize(positionerElement, 'max-content');
+            const dimensions = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getCssDimensions$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getCssDimensions"])(popupElement);
+            committedDimensionsRef.current = dimensions;
+            setPositionerCssSize(positionerElement, dimensions);
+            restoreMeasurementOverridesIncludingScale();
+            onMeasureLayoutComplete?.(null, dimensions);
+            isInitialRenderRef.current = false;
+            return ()=>{
+                observer.disconnect();
+                restoreAnchoringStylesRef.current();
+                restoreAnchoringStylesRef.current = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"];
+            };
+        }
+        // Subsequent renders while open (when `content` changes).
+        setPopupCssSize(popupElement, 'auto');
+        setPositionerCssSize(positionerElement, 'max-content');
+        const previousDimensions = committedDimensionsRef.current ?? liveDimensionsRef.current;
+        const newDimensions = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$getCssDimensions$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getCssDimensions"])(popupElement);
+        // Commit immediately so future content changes have a stable previous size, even if
+        // ResizeObserver runs after this point.
+        committedDimensionsRef.current = newDimensions;
+        if (!previousDimensions) {
+            setPositionerCssSize(positionerElement, newDimensions);
+            restoreMeasurementOverridesIncludingScale();
+            onMeasureLayoutComplete?.(null, newDimensions);
+            return ()=>{
+                observer.disconnect();
+                animationFrame.cancel();
+                restoreAnchoringStylesRef.current();
+                restoreAnchoringStylesRef.current = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"];
+            };
+        }
+        setPopupCssSize(popupElement, previousDimensions);
+        restoreMeasurementOverridesIncludingScale();
+        onMeasureLayoutComplete?.(previousDimensions, newDimensions);
+        setPositionerCssSize(positionerElement, newDimensions);
+        const abortController = new AbortController();
+        animationFrame.request(()=>{
+            setPopupCssSize(popupElement, newDimensions);
+            runOnceAnimationsFinish(()=>{
+                popupElement.style.setProperty('--popup-width', 'auto');
+                popupElement.style.setProperty('--popup-height', 'auto');
+            }, abortController.signal);
+        });
+        return ()=>{
+            observer.disconnect();
+            abortController.abort();
+            animationFrame.cancel();
+            restoreAnchoringStylesRef.current();
+            restoreAnchoringStylesRef.current = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"];
+        };
+    }, [
+        content,
+        popupElement,
+        positionerElement,
+        runOnceAnimationsFinish,
+        animationFrame,
+        enabled,
+        mounted,
+        onMeasureLayout,
+        onMeasureLayoutComplete,
+        anchoringStyles
+    ]);
+}
+function overrideElementStyle(element, property, value) {
+    const originalValue = element.style.getPropertyValue(property);
+    element.style.setProperty(property, value);
+    return ()=>{
+        element.style.setProperty(property, originalValue);
+    };
+}
+function applyElementStyles(element, styles) {
+    const restorers = [];
+    for (const [key, value] of Object.entries(styles)){
+        restorers.push(overrideElementStyle(element, key, value));
+    }
+    return restorers.length ? ()=>{
+        restorers.forEach((restore)=>restore());
+    } : __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$empty$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["NOOP"];
+}
+function setPopupCssSize(popupElement, size) {
+    const width = size === 'auto' ? 'auto' : `${size.width}px`;
+    const height = size === 'auto' ? 'auto' : `${size.height}px`;
+    popupElement.style.setProperty('--popup-width', width);
+    popupElement.style.setProperty('--popup-height', height);
+}
+function setPositionerCssSize(positionerElement, size) {
+    const width = size === 'max-content' ? 'max-content' : `${size.width}px`;
+    const height = size === 'max-content' ? 'max-content' : `${size.height}px`;
+    positionerElement.style.setProperty('--positioner-width', width);
+    positionerElement.style.setProperty('--positioner-height', height);
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/usePopupViewport.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "usePopupViewport",
+    ()=>usePopupViewport
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-dom.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$inertValue$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/inertValue.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useAnimationFrame.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$usePreviousValue$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/usePreviousValue.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useIsoLayoutEffect.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/utils/esm/useStableCallback.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnimationsFinished$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useAnimationsFinished.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$usePopupAutoResize$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/usePopupAutoResize.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$direction$2d$provider$2f$DirectionContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/direction-provider/DirectionContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-runtime.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+function usePopupViewport(parameters) {
+    const { store, side, cssVars, children } = parameters;
+    const direction = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$direction$2d$provider$2f$DirectionContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useDirection"])();
+    const activeTrigger = store.useState('activeTriggerElement');
+    const activeTriggerId = store.useState('activeTriggerId');
+    const open = store.useState('open');
+    const payload = store.useState('payload');
+    const mounted = store.useState('mounted');
+    const popupElement = store.useState('popupElement');
+    const positionerElement = store.useState('positionerElement');
+    const previousActiveTrigger = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$usePreviousValue$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["usePreviousValue"])(open ? activeTrigger : null);
+    // Remount current content on trigger changes (and once more when payload lags) to avoid DOM reuse flashes.
+    // The key bumps immediately on trigger switches, then again if the payload arrives on a later render.
+    const currentContentKey = usePopupContentKey(activeTriggerId, payload);
+    const capturedNodeRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const [previousContentNode, setPreviousContentNode] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const [newTriggerOffset, setNewTriggerOffset] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const currentContainerRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const previousContainerRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    const onAnimationsFinished = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useAnimationsFinished$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnimationsFinished"])(currentContainerRef, true, false);
+    const cleanupFrame = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useAnimationFrame$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useAnimationFrame"])();
+    const [previousContentDimensions, setPreviousContentDimensions] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](null);
+    const [showStartingStyleAttribute, setShowStartingStyleAttribute] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        store.set('hasViewport', true);
+        return ()=>{
+            store.set('hasViewport', false);
+        };
+    }, [
+        store
+    ]);
+    const handleMeasureLayout = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])(()=>{
+        currentContainerRef.current?.style.setProperty('animation', 'none');
+        currentContainerRef.current?.style.setProperty('transition', 'none');
+        previousContainerRef.current?.style.setProperty('display', 'none');
+    });
+    const handleMeasureLayoutComplete = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useStableCallback$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStableCallback"])((previousDimensions)=>{
+        currentContainerRef.current?.style.removeProperty('animation');
+        currentContainerRef.current?.style.removeProperty('transition');
+        previousContainerRef.current?.style.removeProperty('display');
+        if (previousDimensions) {
+            setPreviousContentDimensions(previousDimensions);
+        }
+    });
+    const lastHandledTriggerRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        // When a trigger changes, set the captured children HTML to state,
+        // so we can render both new and old content.
+        if (activeTrigger && previousActiveTrigger && activeTrigger !== previousActiveTrigger && lastHandledTriggerRef.current !== activeTrigger && capturedNodeRef.current) {
+            setPreviousContentNode(capturedNodeRef.current);
+            setShowStartingStyleAttribute(true);
+            // Calculate the relative position between the previous and new trigger,
+            // so we can pass it to the style hook for animation purposes.
+            const offset = calculateRelativePosition(previousActiveTrigger, activeTrigger);
+            setNewTriggerOffset(offset);
+            cleanupFrame.request(()=>{
+                __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$dom$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["flushSync"](()=>{
+                    setShowStartingStyleAttribute(false);
+                });
+                onAnimationsFinished(()=>{
+                    setPreviousContentNode(null);
+                    setPreviousContentDimensions(null);
+                    capturedNodeRef.current = null;
+                });
+            });
+            lastHandledTriggerRef.current = activeTrigger;
+        }
+    }, [
+        activeTrigger,
+        previousActiveTrigger,
+        previousContentNode,
+        onAnimationsFinished,
+        cleanupFrame
+    ]);
+    // Capture a clone of the current content DOM subtree when not transitioning.
+    // We can't store previous React nodes as they may be stateful; instead we capture DOM clones for visual continuity.
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        // When a transition is in progress, we store the next content in capturedNodeRef.
+        // This handles the case where the trigger changes multiple times before the transition finishes.
+        // We want to always capture the latest content for the previous snapshot.
+        // So clicking quickly on T1, T2, T3 will result in the following sequence:
+        // 1. T1 -> T2: previousContent = T1, currentContent = T2
+        // 2. T2 -> T3: previousContent = T2, currentContent = T3
+        const source = currentContainerRef.current;
+        if (!source) {
+            return;
+        }
+        const wrapper = document.createElement('div');
+        for (const child of Array.from(source.childNodes)){
+            wrapper.appendChild(child.cloneNode(true));
+        }
+        capturedNodeRef.current = wrapper;
+    });
+    const isTransitioning = previousContentNode != null;
+    let childrenToRender;
+    if (!isTransitioning) {
+        childrenToRender = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])("div", {
+            "data-current": true,
+            ref: currentContainerRef,
+            children: children
+        }, currentContentKey);
+    } else {
+        childrenToRender = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxs"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])("div", {
+                    "data-previous": true,
+                    inert: (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$inertValue$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["inertValue"])(true),
+                    ref: previousContainerRef,
+                    style: {
+                        ...previousContentDimensions ? {
+                            [cssVars.popupWidth]: `${previousContentDimensions.width}px`,
+                            [cssVars.popupHeight]: `${previousContentDimensions.height}px`
+                        } : null,
+                        position: 'absolute'
+                    },
+                    "data-ending-style": showStartingStyleAttribute ? undefined : ''
+                }, "previous"),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsx"])("div", {
+                    "data-current": true,
+                    ref: currentContainerRef,
+                    "data-starting-style": showStartingStyleAttribute ? '' : undefined,
+                    children: children
+                }, currentContentKey)
+            ]
+        });
+    }
+    // When previousContentNode is present, imperatively populate the previous container with the cloned children.
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        const container = previousContainerRef.current;
+        if (!container || !previousContentNode) {
+            return;
+        }
+        container.replaceChildren(...Array.from(previousContentNode.childNodes));
+    }, [
+        previousContentNode
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$usePopupAutoResize$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["usePopupAutoResize"])({
+        popupElement,
+        positionerElement,
+        mounted,
+        content: payload,
+        onMeasureLayout: handleMeasureLayout,
+        onMeasureLayoutComplete: handleMeasureLayoutComplete,
+        side,
+        direction
+    });
+    const state = {
+        activationDirection: getActivationDirection(newTriggerOffset),
+        transitioning: isTransitioning
+    };
+    return {
+        children: childrenToRender,
+        state
+    };
+}
+/**
+ * Returns a string describing the provided offset.
+ * It describes both the horizontal and vertical offset, separated by a space.
+ *
+ * @param offset
+ */ function getActivationDirection(offset) {
+    if (!offset) {
+        return undefined;
+    }
+    return `${getValueWithTolerance(offset.horizontal, 5, 'right', 'left')} ${getValueWithTolerance(offset.vertical, 5, 'down', 'up')}`;
+}
+/**
+ * Returns a label describing the value (positive/negative) treating values
+ * within tolerance as zero.
+ *
+ * @param value Value to check
+ * @param tolerance Tolerance to treat the value as zero.
+ * @param positiveLabel
+ * @param negativeLabel
+ * @returns If 0 < abs(value) < tolerance, returns an empty string. Otherwise returns positiveLabel or negativeLabel.
+ */ function getValueWithTolerance(value, tolerance, positiveLabel, negativeLabel) {
+    if (value > tolerance) {
+        return positiveLabel;
+    }
+    if (value < -tolerance) {
+        return negativeLabel;
+    }
+    return '';
+}
+/**
+ * Calculates the relative position between centers of two elements.
+ */ function calculateRelativePosition(from, to) {
+    const fromRect = from.getBoundingClientRect();
+    const toRect = to.getBoundingClientRect();
+    const fromCenter = {
+        x: fromRect.left + fromRect.width / 2,
+        y: fromRect.top + fromRect.height / 2
+    };
+    const toCenter = {
+        x: toRect.left + toRect.width / 2,
+        y: toRect.top + toRect.height / 2
+    };
+    return {
+        horizontal: toCenter.x - fromCenter.x,
+        vertical: toCenter.y - fromCenter.y
+    };
+}
+/**
+ * Returns a key that forces remounting content when triggers change or a payload is updated.
+ */ function usePopupContentKey(activeTriggerId, payload) {
+    const [contentKey, setContentKey] = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"](0);
+    const previousActiveTriggerIdRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](activeTriggerId);
+    const previousPayloadRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](payload);
+    const pendingPayloadUpdateRef = __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"](false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$utils$2f$esm$2f$useIsoLayoutEffect$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useIsoLayoutEffect"])(()=>{
+        // Compare against the last committed values to decide whether we need a new DOM subtree.
+        const previousActiveTriggerId = previousActiveTriggerIdRef.current;
+        const previousPayload = previousPayloadRef.current;
+        const triggerIdChanged = activeTriggerId !== previousActiveTriggerId;
+        const payloadChanged = payload !== previousPayload;
+        if (triggerIdChanged) {
+            // Remount immediately on trigger change; remember if payload hasn't caught up yet.
+            setContentKey((value)=>value + 1);
+            pendingPayloadUpdateRef.current = !payloadChanged;
+        } else if (pendingPayloadUpdateRef.current && payloadChanged) {
+            // Payload arrived a render later, so remount once more to avoid reusing the old <img>.
+            setContentKey((value)=>value + 1);
+            pendingPayloadUpdateRef.current = false;
+        }
+        // Persist current values for the next render's comparison.
+        previousActiveTriggerIdRef.current = activeTriggerId;
+        previousPayloadRef.current = payload;
+    }, [
+        activeTriggerId,
+        payload
+    ]);
+    return `${activeTriggerId ?? 'current'}-${contentKey}`;
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/viewport/TooltipViewport.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipViewport",
+    ()=>TooltipViewport
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRootContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositionerContext.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/useRenderElement.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$viewport$2f$TooltipViewportCssVars$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/viewport/TooltipViewportCssVars.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$usePopupViewport$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/usePopupViewport.js [app-ssr] (ecmascript)");
+'use client';
+;
+;
+;
+;
+;
+;
+const stateAttributesMapping = {
+    activationDirection: (value)=>value ? {
+            'data-activation-direction': value
+        } : null
+};
+const TooltipViewport = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["forwardRef"](function TooltipViewport(componentProps, forwardedRef) {
+    const { render, className, children, ...elementProps } = componentProps;
+    const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRootContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipRootContext"])();
+    const positioner = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositionerContext$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTooltipPositionerContext"])();
+    const instantType = store.useState('instantType');
+    const { children: childrenToRender, state: viewportState } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$usePopupViewport$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["usePopupViewport"])({
+        store,
+        side: positioner.side,
+        cssVars: __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$viewport$2f$TooltipViewportCssVars$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipViewportCssVars"],
+        children
+    });
+    const state = {
+        activationDirection: viewportState.activationDirection,
+        transitioning: viewportState.transitioning,
+        instant: instantType
+    };
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$useRenderElement$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRenderElement"])('div', componentProps, {
+        state,
+        ref: forwardedRef,
+        props: [
+            elementProps,
+            {
+                children: childrenToRender
+            }
+        ],
+        stateAttributesMapping
+    });
+});
+if ("TURBOPACK compile-time truthy", 1) TooltipViewport.displayName = "TooltipViewport";
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/store/TooltipHandle.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TooltipHandle",
+    ()=>TooltipHandle,
+    "createTooltipHandle",
+    ()=>createTooltipHandle
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/store/TooltipStore.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/createBaseUIEventDetails.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/utils/reason-parts.js [app-ssr] (ecmascript) <export * as REASONS>");
+;
+;
+;
+;
+class TooltipHandle {
+    /**
+   * Internal store holding the tooltip state.
+   * @internal
+   */ constructor(){
+        this.store = new __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipStore$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipStore"]();
+    }
+    /**
+   * Opens the tooltip and associates it with the trigger with the given ID.
+   * The trigger must be a Tooltip.Trigger component with this handle passed as a prop.
+   *
+   * This method should only be called in an event handler or an effect (not during rendering).
+   *
+   * @param triggerId ID of the trigger to associate with the tooltip.
+   */ open(triggerId) {
+        const triggerElement = triggerId ? this.store.context.triggerElements.getById(triggerId) : undefined;
+        if (triggerId && !triggerElement) {
+            throw new Error(("TURBOPACK compile-time truthy", 1) ? `Base UI: TooltipHandle.open: No trigger found with id "${triggerId}".` : "TURBOPACK unreachable");
+        }
+        this.store.setOpen(true, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].imperativeAction, undefined, triggerElement));
+    }
+    /**
+   * Closes the tooltip.
+   */ close() {
+        this.store.setOpen(false, (0, __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$createBaseUIEventDetails$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createChangeEventDetails"])(__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$utils$2f$reason$2d$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__$2a$__as__REASONS$3e$__["REASONS"].imperativeAction, undefined, undefined));
+    }
+    /**
+   * Indicates whether the tooltip is currently open.
+   */ get isOpen() {
+        return this.store.state.open;
+    }
+}
+function createTooltipHandle() {
+    return new TooltipHandle();
+}
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/index.parts.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Arrow",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$arrow$2f$TooltipArrow$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipArrow"],
+    "Handle",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipHandle$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipHandle"],
+    "Popup",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$popup$2f$TooltipPopup$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipPopup"],
+    "Portal",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$portal$2f$TooltipPortal$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipPortal"],
+    "Positioner",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositioner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipPositioner"],
+    "Provider",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$provider$2f$TooltipProvider$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipProvider"],
+    "Root",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRoot$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipRoot"],
+    "Trigger",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$trigger$2f$TooltipTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipTrigger"],
+    "Viewport",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$viewport$2f$TooltipViewport$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TooltipViewport"],
+    "createHandle",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipHandle$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["createTooltipHandle"]
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$index$2e$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/index.parts.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$root$2f$TooltipRoot$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/root/TooltipRoot.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$trigger$2f$TooltipTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/trigger/TooltipTrigger.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$portal$2f$TooltipPortal$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/portal/TooltipPortal.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$positioner$2f$TooltipPositioner$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/positioner/TooltipPositioner.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$popup$2f$TooltipPopup$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/popup/TooltipPopup.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$arrow$2f$TooltipArrow$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/arrow/TooltipArrow.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$provider$2f$TooltipProvider$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/provider/TooltipProvider.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$viewport$2f$TooltipViewport$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/viewport/TooltipViewport.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$store$2f$TooltipHandle$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/store/TooltipHandle.js [app-ssr] (ecmascript)");
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/index.parts.js [app-ssr] (ecmascript) <export * as Tooltip>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Tooltip",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$index$2e$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$workspace$2f$hackathon$2f$moonchat$2f$node_modules$2f40$base$2d$ui$2f$react$2f$esm$2f$tooltip$2f$index$2e$parts$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/workspace/hackathon/moonchat/node_modules/@base-ui/react/esm/tooltip/index.parts.js [app-ssr] (ecmascript)");
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/clsx/dist/clsx.mjs [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "clsx",
+    ()=>clsx,
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+function r(e) {
+    var t, f, n = "";
+    if ("string" == typeof e || "number" == typeof e) n += e;
+    else if ("object" == typeof e) if (Array.isArray(e)) {
+        var o = e.length;
+        for(t = 0; t < o; t++)e[t] && (f = r(e[t])) && (n && (n += " "), n += f);
+    } else for(f in e)e[f] && (n && (n += " "), n += f);
+    return n;
+}
+function clsx() {
+    for(var e, t, f = 0, n = "", o = arguments.length; f < o; f++)(e = arguments[f]) && (t = r(e)) && (n && (n += " "), n += t);
+    return n;
+}
+const __TURBOPACK__default__export__ = clsx;
+}),
+"[project]/workspace/hackathon/moonchat/node_modules/tailwind-merge/dist/bundle-mjs.mjs [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "createTailwindMerge",
+    ()=>createTailwindMerge,
+    "extendTailwindMerge",
+    ()=>extendTailwindMerge,
+    "fromTheme",
+    ()=>fromTheme,
+    "getDefaultConfig",
+    ()=>getDefaultConfig,
+    "mergeConfigs",
+    ()=>mergeConfigs,
+    "twJoin",
+    ()=>twJoin,
+    "twMerge",
+    ()=>twMerge,
+    "validators",
+    ()=>validators
+]);
+/**
+ * Concatenates two arrays faster than the array spread operator.
+ */ const concatArrays = (array1, array2)=>{
+    // Pre-allocate for better V8 optimization
+    const combinedArray = new Array(array1.length + array2.length);
+    for(let i = 0; i < array1.length; i++){
+        combinedArray[i] = array1[i];
+    }
+    for(let i = 0; i < array2.length; i++){
+        combinedArray[array1.length + i] = array2[i];
+    }
+    return combinedArray;
+};
+// Factory function ensures consistent object shapes
+const createClassValidatorObject = (classGroupId, validator)=>({
+        classGroupId,
+        validator
+    });
+// Factory ensures consistent ClassPartObject shape
+const createClassPartObject = (nextPart = new Map(), validators = null, classGroupId)=>({
+        nextPart,
+        validators,
+        classGroupId
+    });
+const CLASS_PART_SEPARATOR = '-';
+const EMPTY_CONFLICTS = [];
+// I use two dots here because one dot is used as prefix for class groups in plugins
+const ARBITRARY_PROPERTY_PREFIX = 'arbitrary..';
+const createClassGroupUtils = (config)=>{
+    const classMap = createClassMap(config);
+    const { conflictingClassGroups, conflictingClassGroupModifiers } = config;
+    const getClassGroupId = (className)=>{
+        if (className.startsWith('[') && className.endsWith(']')) {
+            return getGroupIdForArbitraryProperty(className);
+        }
+        const classParts = className.split(CLASS_PART_SEPARATOR);
+        // Classes like `-inset-1` produce an empty string as first classPart. We assume that classes for negative values are used correctly and skip it.
+        const startIndex = classParts[0] === '' && classParts.length > 1 ? 1 : 0;
+        return getGroupRecursive(classParts, startIndex, classMap);
+    };
+    const getConflictingClassGroupIds = (classGroupId, hasPostfixModifier)=>{
+        if (hasPostfixModifier) {
+            const modifierConflicts = conflictingClassGroupModifiers[classGroupId];
+            const baseConflicts = conflictingClassGroups[classGroupId];
+            if (modifierConflicts) {
+                if (baseConflicts) {
+                    // Merge base conflicts with modifier conflicts
+                    return concatArrays(baseConflicts, modifierConflicts);
+                }
+                // Only modifier conflicts
+                return modifierConflicts;
+            }
+            // Fall back to without postfix if no modifier conflicts
+            return baseConflicts || EMPTY_CONFLICTS;
+        }
+        return conflictingClassGroups[classGroupId] || EMPTY_CONFLICTS;
+    };
+    return {
+        getClassGroupId,
+        getConflictingClassGroupIds
+    };
+};
+const getGroupRecursive = (classParts, startIndex, classPartObject)=>{
+    const classPathsLength = classParts.length - startIndex;
+    if (classPathsLength === 0) {
+        return classPartObject.classGroupId;
+    }
+    const currentClassPart = classParts[startIndex];
+    const nextClassPartObject = classPartObject.nextPart.get(currentClassPart);
+    if (nextClassPartObject) {
+        const result = getGroupRecursive(classParts, startIndex + 1, nextClassPartObject);
+        if (result) return result;
+    }
+    const validators = classPartObject.validators;
+    if (validators === null) {
+        return undefined;
+    }
+    // Build classRest string efficiently by joining from startIndex onwards
+    const classRest = startIndex === 0 ? classParts.join(CLASS_PART_SEPARATOR) : classParts.slice(startIndex).join(CLASS_PART_SEPARATOR);
+    const validatorsLength = validators.length;
+    for(let i = 0; i < validatorsLength; i++){
+        const validatorObj = validators[i];
+        if (validatorObj.validator(classRest)) {
+            return validatorObj.classGroupId;
+        }
+    }
+    return undefined;
+};
+/**
+ * Get the class group ID for an arbitrary property.
+ *
+ * @param className - The class name to get the group ID for. Is expected to be string starting with `[` and ending with `]`.
+ */ const getGroupIdForArbitraryProperty = (className)=>className.slice(1, -1).indexOf(':') === -1 ? undefined : (()=>{
+        const content = className.slice(1, -1);
+        const colonIndex = content.indexOf(':');
+        const property = content.slice(0, colonIndex);
+        return property ? ARBITRARY_PROPERTY_PREFIX + property : undefined;
+    })();
+/**
+ * Exported for testing only
+ */ const createClassMap = (config)=>{
+    const { theme, classGroups } = config;
+    return processClassGroups(classGroups, theme);
+};
+// Split into separate functions to maintain monomorphic call sites
+const processClassGroups = (classGroups, theme)=>{
+    const classMap = createClassPartObject();
+    for(const classGroupId in classGroups){
+        const group = classGroups[classGroupId];
+        processClassesRecursively(group, classMap, classGroupId, theme);
+    }
+    return classMap;
+};
+const processClassesRecursively = (classGroup, classPartObject, classGroupId, theme)=>{
+    const len = classGroup.length;
+    for(let i = 0; i < len; i++){
+        const classDefinition = classGroup[i];
+        processClassDefinition(classDefinition, classPartObject, classGroupId, theme);
+    }
+};
+// Split into separate functions for each type to maintain monomorphic call sites
+const processClassDefinition = (classDefinition, classPartObject, classGroupId, theme)=>{
+    if (typeof classDefinition === 'string') {
+        processStringDefinition(classDefinition, classPartObject, classGroupId);
+        return;
+    }
+    if (typeof classDefinition === 'function') {
+        processFunctionDefinition(classDefinition, classPartObject, classGroupId, theme);
+        return;
+    }
+    processObjectDefinition(classDefinition, classPartObject, classGroupId, theme);
+};
+const processStringDefinition = (classDefinition, classPartObject, classGroupId)=>{
+    const classPartObjectToEdit = classDefinition === '' ? classPartObject : getPart(classPartObject, classDefinition);
+    classPartObjectToEdit.classGroupId = classGroupId;
+};
+const processFunctionDefinition = (classDefinition, classPartObject, classGroupId, theme)=>{
+    if (isThemeGetter(classDefinition)) {
+        processClassesRecursively(classDefinition(theme), classPartObject, classGroupId, theme);
+        return;
+    }
+    if (classPartObject.validators === null) {
+        classPartObject.validators = [];
+    }
+    classPartObject.validators.push(createClassValidatorObject(classGroupId, classDefinition));
+};
+const processObjectDefinition = (classDefinition, classPartObject, classGroupId, theme)=>{
+    const entries = Object.entries(classDefinition);
+    const len = entries.length;
+    for(let i = 0; i < len; i++){
+        const [key, value] = entries[i];
+        processClassesRecursively(value, getPart(classPartObject, key), classGroupId, theme);
+    }
+};
+const getPart = (classPartObject, path)=>{
+    let current = classPartObject;
+    const parts = path.split(CLASS_PART_SEPARATOR);
+    const len = parts.length;
+    for(let i = 0; i < len; i++){
+        const part = parts[i];
+        let next = current.nextPart.get(part);
+        if (!next) {
+            next = createClassPartObject();
+            current.nextPart.set(part, next);
+        }
+        current = next;
+    }
+    return current;
+};
+// Type guard maintains monomorphic check
+const isThemeGetter = (func)=>'isThemeGetter' in func && func.isThemeGetter === true;
+// LRU cache implementation using plain objects for simplicity
+const createLruCache = (maxCacheSize)=>{
+    if (maxCacheSize < 1) {
+        return {
+            get: ()=>undefined,
+            set: ()=>{}
+        };
+    }
+    let cacheSize = 0;
+    let cache = Object.create(null);
+    let previousCache = Object.create(null);
+    const update = (key, value)=>{
+        cache[key] = value;
+        cacheSize++;
+        if (cacheSize > maxCacheSize) {
+            cacheSize = 0;
+            previousCache = cache;
+            cache = Object.create(null);
+        }
+    };
+    return {
+        get (key) {
+            let value = cache[key];
+            if (value !== undefined) {
+                return value;
+            }
+            if ((value = previousCache[key]) !== undefined) {
+                update(key, value);
+                return value;
+            }
+        },
+        set (key, value) {
+            if (key in cache) {
+                cache[key] = value;
+            } else {
+                update(key, value);
+            }
+        }
+    };
+};
+const IMPORTANT_MODIFIER = '!';
+const MODIFIER_SEPARATOR = ':';
+const EMPTY_MODIFIERS = [];
+// Pre-allocated result object shape for consistency
+const createResultObject = (modifiers, hasImportantModifier, baseClassName, maybePostfixModifierPosition, isExternal)=>({
+        modifiers,
+        hasImportantModifier,
+        baseClassName,
+        maybePostfixModifierPosition,
+        isExternal
+    });
+const createParseClassName = (config)=>{
+    const { prefix, experimentalParseClassName } = config;
+    /**
+   * Parse class name into parts.
+   *
+   * Inspired by `splitAtTopLevelOnly` used in Tailwind CSS
+   * @see https://github.com/tailwindlabs/tailwindcss/blob/v3.2.2/src/util/splitAtTopLevelOnly.js
+   */ let parseClassName = (className)=>{
+        // Use simple array with push for better performance
+        const modifiers = [];
+        let bracketDepth = 0;
+        let parenDepth = 0;
+        let modifierStart = 0;
+        let postfixModifierPosition;
+        const len = className.length;
+        for(let index = 0; index < len; index++){
+            const currentCharacter = className[index];
+            if (bracketDepth === 0 && parenDepth === 0) {
+                if (currentCharacter === MODIFIER_SEPARATOR) {
+                    modifiers.push(className.slice(modifierStart, index));
+                    modifierStart = index + 1;
+                    continue;
+                }
+                if (currentCharacter === '/') {
+                    postfixModifierPosition = index;
+                    continue;
+                }
+            }
+            if (currentCharacter === '[') bracketDepth++;
+            else if (currentCharacter === ']') bracketDepth--;
+            else if (currentCharacter === '(') parenDepth++;
+            else if (currentCharacter === ')') parenDepth--;
+        }
+        const baseClassNameWithImportantModifier = modifiers.length === 0 ? className : className.slice(modifierStart);
+        // Inline important modifier check
+        let baseClassName = baseClassNameWithImportantModifier;
+        let hasImportantModifier = false;
+        if (baseClassNameWithImportantModifier.endsWith(IMPORTANT_MODIFIER)) {
+            baseClassName = baseClassNameWithImportantModifier.slice(0, -1);
+            hasImportantModifier = true;
+        } else if (/**
+     * In Tailwind CSS v3 the important modifier was at the start of the base class name. This is still supported for legacy reasons.
+     * @see https://github.com/dcastil/tailwind-merge/issues/513#issuecomment-2614029864
+     */ baseClassNameWithImportantModifier.startsWith(IMPORTANT_MODIFIER)) {
+            baseClassName = baseClassNameWithImportantModifier.slice(1);
+            hasImportantModifier = true;
+        }
+        const maybePostfixModifierPosition = postfixModifierPosition && postfixModifierPosition > modifierStart ? postfixModifierPosition - modifierStart : undefined;
+        return createResultObject(modifiers, hasImportantModifier, baseClassName, maybePostfixModifierPosition);
+    };
+    if (prefix) {
+        const fullPrefix = prefix + MODIFIER_SEPARATOR;
+        const parseClassNameOriginal = parseClassName;
+        parseClassName = (className)=>className.startsWith(fullPrefix) ? parseClassNameOriginal(className.slice(fullPrefix.length)) : createResultObject(EMPTY_MODIFIERS, false, className, undefined, true);
+    }
+    if (experimentalParseClassName) {
+        const parseClassNameOriginal = parseClassName;
+        parseClassName = (className)=>experimentalParseClassName({
+                className,
+                parseClassName: parseClassNameOriginal
+            });
+    }
+    return parseClassName;
+};
+/**
+ * Sorts modifiers according to following schema:
+ * - Predefined modifiers are sorted alphabetically
+ * - When an arbitrary variant appears, it must be preserved which modifiers are before and after it
+ */ const createSortModifiers = (config)=>{
+    // Pre-compute weights for all known modifiers for O(1) comparison
+    const modifierWeights = new Map();
+    // Assign weights to sensitive modifiers (highest priority, but preserve order)
+    config.orderSensitiveModifiers.forEach((mod, index)=>{
+        modifierWeights.set(mod, 1000000 + index); // High weights for sensitive mods
+    });
+    return (modifiers)=>{
+        const result = [];
+        let currentSegment = [];
+        // Process modifiers in one pass
+        for(let i = 0; i < modifiers.length; i++){
+            const modifier = modifiers[i];
+            // Check if modifier is sensitive (starts with '[' or in orderSensitiveModifiers)
+            const isArbitrary = modifier[0] === '[';
+            const isOrderSensitive = modifierWeights.has(modifier);
+            if (isArbitrary || isOrderSensitive) {
+                // Sort and flush current segment alphabetically
+                if (currentSegment.length > 0) {
+                    currentSegment.sort();
+                    result.push(...currentSegment);
+                    currentSegment = [];
+                }
+                result.push(modifier);
+            } else {
+                // Regular modifier - add to current segment for batch sorting
+                currentSegment.push(modifier);
+            }
+        }
+        // Sort and add any remaining segment items
+        if (currentSegment.length > 0) {
+            currentSegment.sort();
+            result.push(...currentSegment);
+        }
+        return result;
+    };
+};
+const createConfigUtils = (config)=>({
+        cache: createLruCache(config.cacheSize),
+        parseClassName: createParseClassName(config),
+        sortModifiers: createSortModifiers(config),
+        ...createClassGroupUtils(config)
+    });
+const SPLIT_CLASSES_REGEX = /\s+/;
+const mergeClassList = (classList, configUtils)=>{
+    const { parseClassName, getClassGroupId, getConflictingClassGroupIds, sortModifiers } = configUtils;
+    /**
+   * Set of classGroupIds in following format:
+   * `{importantModifier}{variantModifiers}{classGroupId}`
+   * @example 'float'
+   * @example 'hover:focus:bg-color'
+   * @example 'md:!pr'
+   */ const classGroupsInConflict = [];
+    const classNames = classList.trim().split(SPLIT_CLASSES_REGEX);
+    let result = '';
+    for(let index = classNames.length - 1; index >= 0; index -= 1){
+        const originalClassName = classNames[index];
+        const { isExternal, modifiers, hasImportantModifier, baseClassName, maybePostfixModifierPosition } = parseClassName(originalClassName);
+        if (isExternal) {
+            result = originalClassName + (result.length > 0 ? ' ' + result : result);
+            continue;
+        }
+        let hasPostfixModifier = !!maybePostfixModifierPosition;
+        let classGroupId = getClassGroupId(hasPostfixModifier ? baseClassName.substring(0, maybePostfixModifierPosition) : baseClassName);
+        if (!classGroupId) {
+            if (!hasPostfixModifier) {
+                // Not a Tailwind class
+                result = originalClassName + (result.length > 0 ? ' ' + result : result);
+                continue;
+            }
+            classGroupId = getClassGroupId(baseClassName);
+            if (!classGroupId) {
+                // Not a Tailwind class
+                result = originalClassName + (result.length > 0 ? ' ' + result : result);
+                continue;
+            }
+            hasPostfixModifier = false;
+        }
+        // Fast path: skip sorting for empty or single modifier
+        const variantModifier = modifiers.length === 0 ? '' : modifiers.length === 1 ? modifiers[0] : sortModifiers(modifiers).join(':');
+        const modifierId = hasImportantModifier ? variantModifier + IMPORTANT_MODIFIER : variantModifier;
+        const classId = modifierId + classGroupId;
+        if (classGroupsInConflict.indexOf(classId) > -1) {
+            continue;
+        }
+        classGroupsInConflict.push(classId);
+        const conflictGroups = getConflictingClassGroupIds(classGroupId, hasPostfixModifier);
+        for(let i = 0; i < conflictGroups.length; ++i){
+            const group = conflictGroups[i];
+            classGroupsInConflict.push(modifierId + group);
+        }
+        // Tailwind class not in conflict
+        result = originalClassName + (result.length > 0 ? ' ' + result : result);
+    }
+    return result;
+};
+/**
+ * The code in this file is copied from https://github.com/lukeed/clsx and modified to suit the needs of tailwind-merge better.
+ *
+ * Specifically:
+ * - Runtime code from https://github.com/lukeed/clsx/blob/v1.2.1/src/index.js
+ * - TypeScript types from https://github.com/lukeed/clsx/blob/v1.2.1/clsx.d.ts
+ *
+ * Original code has MIT license: Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+ */ const twJoin = (...classLists)=>{
+    let index = 0;
+    let argument;
+    let resolvedValue;
+    let string = '';
+    while(index < classLists.length){
+        if (argument = classLists[index++]) {
+            if (resolvedValue = toValue(argument)) {
+                string && (string += ' ');
+                string += resolvedValue;
+            }
+        }
+    }
+    return string;
+};
+const toValue = (mix)=>{
+    // Fast path for strings
+    if (typeof mix === 'string') {
+        return mix;
+    }
+    let resolvedValue;
+    let string = '';
+    for(let k = 0; k < mix.length; k++){
+        if (mix[k]) {
+            if (resolvedValue = toValue(mix[k])) {
+                string && (string += ' ');
+                string += resolvedValue;
+            }
+        }
+    }
+    return string;
+};
+const createTailwindMerge = (createConfigFirst, ...createConfigRest)=>{
+    let configUtils;
+    let cacheGet;
+    let cacheSet;
+    let functionToCall;
+    const initTailwindMerge = (classList)=>{
+        const config = createConfigRest.reduce((previousConfig, createConfigCurrent)=>createConfigCurrent(previousConfig), createConfigFirst());
+        configUtils = createConfigUtils(config);
+        cacheGet = configUtils.cache.get;
+        cacheSet = configUtils.cache.set;
+        functionToCall = tailwindMerge;
+        return tailwindMerge(classList);
+    };
+    const tailwindMerge = (classList)=>{
+        const cachedResult = cacheGet(classList);
+        if (cachedResult) {
+            return cachedResult;
+        }
+        const result = mergeClassList(classList, configUtils);
+        cacheSet(classList, result);
+        return result;
+    };
+    functionToCall = initTailwindMerge;
+    return (...args)=>functionToCall(twJoin(...args));
+};
+const fallbackThemeArr = [];
+const fromTheme = (key)=>{
+    const themeGetter = (theme)=>theme[key] || fallbackThemeArr;
+    themeGetter.isThemeGetter = true;
+    return themeGetter;
+};
+const arbitraryValueRegex = /^\[(?:(\w[\w-]*):)?(.+)\]$/i;
+const arbitraryVariableRegex = /^\((?:(\w[\w-]*):)?(.+)\)$/i;
+const fractionRegex = /^\d+(?:\.\d+)?\/\d+(?:\.\d+)?$/;
+const tshirtUnitRegex = /^(\d+(\.\d+)?)?(xs|sm|md|lg|xl)$/;
+const lengthUnitRegex = /\d+(%|px|r?em|[sdl]?v([hwib]|min|max)|pt|pc|in|cm|mm|cap|ch|ex|r?lh|cq(w|h|i|b|min|max))|\b(calc|min|max|clamp)\(.+\)|^0$/;
+const colorFunctionRegex = /^(rgba?|hsla?|hwb|(ok)?(lab|lch)|color-mix)\(.+\)$/;
+// Shadow always begins with x and y offset separated by underscore optionally prepended by inset
+const shadowRegex = /^(inset_)?-?((\d+)?\.?(\d+)[a-z]+|0)_-?((\d+)?\.?(\d+)[a-z]+|0)/;
+const imageRegex = /^(url|image|image-set|cross-fade|element|(repeating-)?(linear|radial|conic)-gradient)\(.+\)$/;
+const isFraction = (value)=>fractionRegex.test(value);
+const isNumber = (value)=>!!value && !Number.isNaN(Number(value));
+const isInteger = (value)=>!!value && Number.isInteger(Number(value));
+const isPercent = (value)=>value.endsWith('%') && isNumber(value.slice(0, -1));
+const isTshirtSize = (value)=>tshirtUnitRegex.test(value);
+const isAny = ()=>true;
+const isLengthOnly = (value)=>// `colorFunctionRegex` check is necessary because color functions can have percentages in them which which would be incorrectly classified as lengths.
+    // For example, `hsl(0 0% 0%)` would be classified as a length without this check.
+    // I could also use lookbehind assertion in `lengthUnitRegex` but that isn't supported widely enough.
+    lengthUnitRegex.test(value) && !colorFunctionRegex.test(value);
+const isNever = ()=>false;
+const isShadow = (value)=>shadowRegex.test(value);
+const isImage = (value)=>imageRegex.test(value);
+const isAnyNonArbitrary = (value)=>!isArbitraryValue(value) && !isArbitraryVariable(value);
+const isArbitrarySize = (value)=>getIsArbitraryValue(value, isLabelSize, isNever);
+const isArbitraryValue = (value)=>arbitraryValueRegex.test(value);
+const isArbitraryLength = (value)=>getIsArbitraryValue(value, isLabelLength, isLengthOnly);
+const isArbitraryNumber = (value)=>getIsArbitraryValue(value, isLabelNumber, isNumber);
+const isArbitraryWeight = (value)=>getIsArbitraryValue(value, isLabelWeight, isAny);
+const isArbitraryFamilyName = (value)=>getIsArbitraryValue(value, isLabelFamilyName, isNever);
+const isArbitraryPosition = (value)=>getIsArbitraryValue(value, isLabelPosition, isNever);
+const isArbitraryImage = (value)=>getIsArbitraryValue(value, isLabelImage, isImage);
+const isArbitraryShadow = (value)=>getIsArbitraryValue(value, isLabelShadow, isShadow);
+const isArbitraryVariable = (value)=>arbitraryVariableRegex.test(value);
+const isArbitraryVariableLength = (value)=>getIsArbitraryVariable(value, isLabelLength);
+const isArbitraryVariableFamilyName = (value)=>getIsArbitraryVariable(value, isLabelFamilyName);
+const isArbitraryVariablePosition = (value)=>getIsArbitraryVariable(value, isLabelPosition);
+const isArbitraryVariableSize = (value)=>getIsArbitraryVariable(value, isLabelSize);
+const isArbitraryVariableImage = (value)=>getIsArbitraryVariable(value, isLabelImage);
+const isArbitraryVariableShadow = (value)=>getIsArbitraryVariable(value, isLabelShadow, true);
+const isArbitraryVariableWeight = (value)=>getIsArbitraryVariable(value, isLabelWeight, true);
+// Helpers
+const getIsArbitraryValue = (value, testLabel, testValue)=>{
+    const result = arbitraryValueRegex.exec(value);
+    if (result) {
+        if (result[1]) {
+            return testLabel(result[1]);
+        }
+        return testValue(result[2]);
+    }
+    return false;
+};
+const getIsArbitraryVariable = (value, testLabel, shouldMatchNoLabel = false)=>{
+    const result = arbitraryVariableRegex.exec(value);
+    if (result) {
+        if (result[1]) {
+            return testLabel(result[1]);
+        }
+        return shouldMatchNoLabel;
+    }
+    return false;
+};
+// Labels
+const isLabelPosition = (label)=>label === 'position' || label === 'percentage';
+const isLabelImage = (label)=>label === 'image' || label === 'url';
+const isLabelSize = (label)=>label === 'length' || label === 'size' || label === 'bg-size';
+const isLabelLength = (label)=>label === 'length';
+const isLabelNumber = (label)=>label === 'number';
+const isLabelFamilyName = (label)=>label === 'family-name';
+const isLabelWeight = (label)=>label === 'number' || label === 'weight';
+const isLabelShadow = (label)=>label === 'shadow';
+const validators = /*#__PURE__*/ Object.defineProperty({
+    __proto__: null,
+    isAny,
+    isAnyNonArbitrary,
+    isArbitraryFamilyName,
+    isArbitraryImage,
+    isArbitraryLength,
+    isArbitraryNumber,
+    isArbitraryPosition,
+    isArbitraryShadow,
+    isArbitrarySize,
+    isArbitraryValue,
+    isArbitraryVariable,
+    isArbitraryVariableFamilyName,
+    isArbitraryVariableImage,
+    isArbitraryVariableLength,
+    isArbitraryVariablePosition,
+    isArbitraryVariableShadow,
+    isArbitraryVariableSize,
+    isArbitraryVariableWeight,
+    isArbitraryWeight,
+    isFraction,
+    isInteger,
+    isNumber,
+    isPercent,
+    isTshirtSize
+}, Symbol.toStringTag, {
+    value: 'Module'
+});
+const getDefaultConfig = ()=>{
+    /**
+   * Theme getters for theme variable namespaces
+   * @see https://tailwindcss.com/docs/theme#theme-variable-namespaces
+   */ /***/ const themeColor = fromTheme('color');
+    const themeFont = fromTheme('font');
+    const themeText = fromTheme('text');
+    const themeFontWeight = fromTheme('font-weight');
+    const themeTracking = fromTheme('tracking');
+    const themeLeading = fromTheme('leading');
+    const themeBreakpoint = fromTheme('breakpoint');
+    const themeContainer = fromTheme('container');
+    const themeSpacing = fromTheme('spacing');
+    const themeRadius = fromTheme('radius');
+    const themeShadow = fromTheme('shadow');
+    const themeInsetShadow = fromTheme('inset-shadow');
+    const themeTextShadow = fromTheme('text-shadow');
+    const themeDropShadow = fromTheme('drop-shadow');
+    const themeBlur = fromTheme('blur');
+    const themePerspective = fromTheme('perspective');
+    const themeAspect = fromTheme('aspect');
+    const themeEase = fromTheme('ease');
+    const themeAnimate = fromTheme('animate');
+    /**
+   * Helpers to avoid repeating the same scales
+   *
+   * We use functions that create a new array every time they're called instead of static arrays.
+   * This ensures that users who modify any scale by mutating the array (e.g. with `array.push(element)`) don't accidentally mutate arrays in other parts of the config.
+   */ /***/ const scaleBreak = ()=>[
+            'auto',
+            'avoid',
+            'all',
+            'avoid-page',
+            'page',
+            'left',
+            'right',
+            'column'
+        ];
+    const scalePosition = ()=>[
+            'center',
+            'top',
+            'bottom',
+            'left',
+            'right',
+            'top-left',
+            // Deprecated since Tailwind CSS v4.1.0, see https://github.com/tailwindlabs/tailwindcss/pull/17378
+            'left-top',
+            'top-right',
+            // Deprecated since Tailwind CSS v4.1.0, see https://github.com/tailwindlabs/tailwindcss/pull/17378
+            'right-top',
+            'bottom-right',
+            // Deprecated since Tailwind CSS v4.1.0, see https://github.com/tailwindlabs/tailwindcss/pull/17378
+            'right-bottom',
+            'bottom-left',
+            // Deprecated since Tailwind CSS v4.1.0, see https://github.com/tailwindlabs/tailwindcss/pull/17378
+            'left-bottom'
+        ];
+    const scalePositionWithArbitrary = ()=>[
+            ...scalePosition(),
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleOverflow = ()=>[
+            'auto',
+            'hidden',
+            'clip',
+            'visible',
+            'scroll'
+        ];
+    const scaleOverscroll = ()=>[
+            'auto',
+            'contain',
+            'none'
+        ];
+    const scaleUnambiguousSpacing = ()=>[
+            isArbitraryVariable,
+            isArbitraryValue,
+            themeSpacing
+        ];
+    const scaleInset = ()=>[
+            isFraction,
+            'full',
+            'auto',
+            ...scaleUnambiguousSpacing()
+        ];
+    const scaleGridTemplateColsRows = ()=>[
+            isInteger,
+            'none',
+            'subgrid',
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleGridColRowStartAndEnd = ()=>[
+            'auto',
+            {
+                span: [
+                    'full',
+                    isInteger,
+                    isArbitraryVariable,
+                    isArbitraryValue
+                ]
+            },
+            isInteger,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleGridColRowStartOrEnd = ()=>[
+            isInteger,
+            'auto',
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleGridAutoColsRows = ()=>[
+            'auto',
+            'min',
+            'max',
+            'fr',
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleAlignPrimaryAxis = ()=>[
+            'start',
+            'end',
+            'center',
+            'between',
+            'around',
+            'evenly',
+            'stretch',
+            'baseline',
+            'center-safe',
+            'end-safe'
+        ];
+    const scaleAlignSecondaryAxis = ()=>[
+            'start',
+            'end',
+            'center',
+            'stretch',
+            'center-safe',
+            'end-safe'
+        ];
+    const scaleMargin = ()=>[
+            'auto',
+            ...scaleUnambiguousSpacing()
+        ];
+    const scaleSizing = ()=>[
+            isFraction,
+            'auto',
+            'full',
+            'dvw',
+            'dvh',
+            'lvw',
+            'lvh',
+            'svw',
+            'svh',
+            'min',
+            'max',
+            'fit',
+            ...scaleUnambiguousSpacing()
+        ];
+    const scaleSizingInline = ()=>[
+            isFraction,
+            'screen',
+            'full',
+            'dvw',
+            'lvw',
+            'svw',
+            'min',
+            'max',
+            'fit',
+            ...scaleUnambiguousSpacing()
+        ];
+    const scaleSizingBlock = ()=>[
+            isFraction,
+            'screen',
+            'full',
+            'lh',
+            'dvh',
+            'lvh',
+            'svh',
+            'min',
+            'max',
+            'fit',
+            ...scaleUnambiguousSpacing()
+        ];
+    const scaleColor = ()=>[
+            themeColor,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleBgPosition = ()=>[
+            ...scalePosition(),
+            isArbitraryVariablePosition,
+            isArbitraryPosition,
+            {
+                position: [
+                    isArbitraryVariable,
+                    isArbitraryValue
+                ]
+            }
+        ];
+    const scaleBgRepeat = ()=>[
+            'no-repeat',
+            {
+                repeat: [
+                    '',
+                    'x',
+                    'y',
+                    'space',
+                    'round'
+                ]
+            }
+        ];
+    const scaleBgSize = ()=>[
+            'auto',
+            'cover',
+            'contain',
+            isArbitraryVariableSize,
+            isArbitrarySize,
+            {
+                size: [
+                    isArbitraryVariable,
+                    isArbitraryValue
+                ]
+            }
+        ];
+    const scaleGradientStopPosition = ()=>[
+            isPercent,
+            isArbitraryVariableLength,
+            isArbitraryLength
+        ];
+    const scaleRadius = ()=>[
+            // Deprecated since Tailwind CSS v4.0.0
+            '',
+            'none',
+            'full',
+            themeRadius,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleBorderWidth = ()=>[
+            '',
+            isNumber,
+            isArbitraryVariableLength,
+            isArbitraryLength
+        ];
+    const scaleLineStyle = ()=>[
+            'solid',
+            'dashed',
+            'dotted',
+            'double'
+        ];
+    const scaleBlendMode = ()=>[
+            'normal',
+            'multiply',
+            'screen',
+            'overlay',
+            'darken',
+            'lighten',
+            'color-dodge',
+            'color-burn',
+            'hard-light',
+            'soft-light',
+            'difference',
+            'exclusion',
+            'hue',
+            'saturation',
+            'color',
+            'luminosity'
+        ];
+    const scaleMaskImagePosition = ()=>[
+            isNumber,
+            isPercent,
+            isArbitraryVariablePosition,
+            isArbitraryPosition
+        ];
+    const scaleBlur = ()=>[
+            // Deprecated since Tailwind CSS v4.0.0
+            '',
+            'none',
+            themeBlur,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleRotate = ()=>[
+            'none',
+            isNumber,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleScale = ()=>[
+            'none',
+            isNumber,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleSkew = ()=>[
+            isNumber,
+            isArbitraryVariable,
+            isArbitraryValue
+        ];
+    const scaleTranslate = ()=>[
+            isFraction,
+            'full',
+            ...scaleUnambiguousSpacing()
+        ];
+    return {
+        cacheSize: 500,
+        theme: {
+            animate: [
+                'spin',
+                'ping',
+                'pulse',
+                'bounce'
+            ],
+            aspect: [
+                'video'
+            ],
+            blur: [
+                isTshirtSize
+            ],
+            breakpoint: [
+                isTshirtSize
+            ],
+            color: [
+                isAny
+            ],
+            container: [
+                isTshirtSize
+            ],
+            'drop-shadow': [
+                isTshirtSize
+            ],
+            ease: [
+                'in',
+                'out',
+                'in-out'
+            ],
+            font: [
+                isAnyNonArbitrary
+            ],
+            'font-weight': [
+                'thin',
+                'extralight',
+                'light',
+                'normal',
+                'medium',
+                'semibold',
+                'bold',
+                'extrabold',
+                'black'
+            ],
+            'inset-shadow': [
+                isTshirtSize
+            ],
+            leading: [
+                'none',
+                'tight',
+                'snug',
+                'normal',
+                'relaxed',
+                'loose'
+            ],
+            perspective: [
+                'dramatic',
+                'near',
+                'normal',
+                'midrange',
+                'distant',
+                'none'
+            ],
+            radius: [
+                isTshirtSize
+            ],
+            shadow: [
+                isTshirtSize
+            ],
+            spacing: [
+                'px',
+                isNumber
+            ],
+            text: [
+                isTshirtSize
+            ],
+            'text-shadow': [
+                isTshirtSize
+            ],
+            tracking: [
+                'tighter',
+                'tight',
+                'normal',
+                'wide',
+                'wider',
+                'widest'
+            ]
+        },
+        classGroups: {
+            // --------------
+            // --- Layout ---
+            // --------------
+            /**
+       * Aspect Ratio
+       * @see https://tailwindcss.com/docs/aspect-ratio
+       */ aspect: [
+                {
+                    aspect: [
+                        'auto',
+                        'square',
+                        isFraction,
+                        isArbitraryValue,
+                        isArbitraryVariable,
+                        themeAspect
+                    ]
+                }
+            ],
+            /**
+       * Container
+       * @see https://tailwindcss.com/docs/container
+       * @deprecated since Tailwind CSS v4.0.0
+       */ container: [
+                'container'
+            ],
+            /**
+       * Columns
+       * @see https://tailwindcss.com/docs/columns
+       */ columns: [
+                {
+                    columns: [
+                        isNumber,
+                        isArbitraryValue,
+                        isArbitraryVariable,
+                        themeContainer
+                    ]
+                }
+            ],
+            /**
+       * Break After
+       * @see https://tailwindcss.com/docs/break-after
+       */ 'break-after': [
+                {
+                    'break-after': scaleBreak()
+                }
+            ],
+            /**
+       * Break Before
+       * @see https://tailwindcss.com/docs/break-before
+       */ 'break-before': [
+                {
+                    'break-before': scaleBreak()
+                }
+            ],
+            /**
+       * Break Inside
+       * @see https://tailwindcss.com/docs/break-inside
+       */ 'break-inside': [
+                {
+                    'break-inside': [
+                        'auto',
+                        'avoid',
+                        'avoid-page',
+                        'avoid-column'
+                    ]
+                }
+            ],
+            /**
+       * Box Decoration Break
+       * @see https://tailwindcss.com/docs/box-decoration-break
+       */ 'box-decoration': [
+                {
+                    'box-decoration': [
+                        'slice',
+                        'clone'
+                    ]
+                }
+            ],
+            /**
+       * Box Sizing
+       * @see https://tailwindcss.com/docs/box-sizing
+       */ box: [
+                {
+                    box: [
+                        'border',
+                        'content'
+                    ]
+                }
+            ],
+            /**
+       * Display
+       * @see https://tailwindcss.com/docs/display
+       */ display: [
+                'block',
+                'inline-block',
+                'inline',
+                'flex',
+                'inline-flex',
+                'table',
+                'inline-table',
+                'table-caption',
+                'table-cell',
+                'table-column',
+                'table-column-group',
+                'table-footer-group',
+                'table-header-group',
+                'table-row-group',
+                'table-row',
+                'flow-root',
+                'grid',
+                'inline-grid',
+                'contents',
+                'list-item',
+                'hidden'
+            ],
+            /**
+       * Screen Reader Only
+       * @see https://tailwindcss.com/docs/display#screen-reader-only
+       */ sr: [
+                'sr-only',
+                'not-sr-only'
+            ],
+            /**
+       * Floats
+       * @see https://tailwindcss.com/docs/float
+       */ float: [
+                {
+                    float: [
+                        'right',
+                        'left',
+                        'none',
+                        'start',
+                        'end'
+                    ]
+                }
+            ],
+            /**
+       * Clear
+       * @see https://tailwindcss.com/docs/clear
+       */ clear: [
+                {
+                    clear: [
+                        'left',
+                        'right',
+                        'both',
+                        'none',
+                        'start',
+                        'end'
+                    ]
+                }
+            ],
+            /**
+       * Isolation
+       * @see https://tailwindcss.com/docs/isolation
+       */ isolation: [
+                'isolate',
+                'isolation-auto'
+            ],
+            /**
+       * Object Fit
+       * @see https://tailwindcss.com/docs/object-fit
+       */ 'object-fit': [
+                {
+                    object: [
+                        'contain',
+                        'cover',
+                        'fill',
+                        'none',
+                        'scale-down'
+                    ]
+                }
+            ],
+            /**
+       * Object Position
+       * @see https://tailwindcss.com/docs/object-position
+       */ 'object-position': [
+                {
+                    object: scalePositionWithArbitrary()
+                }
+            ],
+            /**
+       * Overflow
+       * @see https://tailwindcss.com/docs/overflow
+       */ overflow: [
+                {
+                    overflow: scaleOverflow()
+                }
+            ],
+            /**
+       * Overflow X
+       * @see https://tailwindcss.com/docs/overflow
+       */ 'overflow-x': [
+                {
+                    'overflow-x': scaleOverflow()
+                }
+            ],
+            /**
+       * Overflow Y
+       * @see https://tailwindcss.com/docs/overflow
+       */ 'overflow-y': [
+                {
+                    'overflow-y': scaleOverflow()
+                }
+            ],
+            /**
+       * Overscroll Behavior
+       * @see https://tailwindcss.com/docs/overscroll-behavior
+       */ overscroll: [
+                {
+                    overscroll: scaleOverscroll()
+                }
+            ],
+            /**
+       * Overscroll Behavior X
+       * @see https://tailwindcss.com/docs/overscroll-behavior
+       */ 'overscroll-x': [
+                {
+                    'overscroll-x': scaleOverscroll()
+                }
+            ],
+            /**
+       * Overscroll Behavior Y
+       * @see https://tailwindcss.com/docs/overscroll-behavior
+       */ 'overscroll-y': [
+                {
+                    'overscroll-y': scaleOverscroll()
+                }
+            ],
+            /**
+       * Position
+       * @see https://tailwindcss.com/docs/position
+       */ position: [
+                'static',
+                'fixed',
+                'absolute',
+                'relative',
+                'sticky'
+            ],
+            /**
+       * Inset
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ inset: [
+                {
+                    inset: scaleInset()
+                }
+            ],
+            /**
+       * Inset Inline
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ 'inset-x': [
+                {
+                    'inset-x': scaleInset()
+                }
+            ],
+            /**
+       * Inset Block
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ 'inset-y': [
+                {
+                    'inset-y': scaleInset()
+                }
+            ],
+            /**
+       * Inset Inline Start
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       * @todo class group will be renamed to `inset-s` in next major release
+       */ start: [
+                {
+                    'inset-s': scaleInset(),
+                    /**
+         * @deprecated since Tailwind CSS v4.2.0 in favor of `inset-s-*` utilities.
+         * @see https://github.com/tailwindlabs/tailwindcss/pull/19613
+         */ start: scaleInset()
+                }
+            ],
+            /**
+       * Inset Inline End
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       * @todo class group will be renamed to `inset-e` in next major release
+       */ end: [
+                {
+                    'inset-e': scaleInset(),
+                    /**
+         * @deprecated since Tailwind CSS v4.2.0 in favor of `inset-e-*` utilities.
+         * @see https://github.com/tailwindlabs/tailwindcss/pull/19613
+         */ end: scaleInset()
+                }
+            ],
+            /**
+       * Inset Block Start
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ 'inset-bs': [
+                {
+                    'inset-bs': scaleInset()
+                }
+            ],
+            /**
+       * Inset Block End
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ 'inset-be': [
+                {
+                    'inset-be': scaleInset()
+                }
+            ],
+            /**
+       * Top
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ top: [
+                {
+                    top: scaleInset()
+                }
+            ],
+            /**
+       * Right
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ right: [
+                {
+                    right: scaleInset()
+                }
+            ],
+            /**
+       * Bottom
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ bottom: [
+                {
+                    bottom: scaleInset()
+                }
+            ],
+            /**
+       * Left
+       * @see https://tailwindcss.com/docs/top-right-bottom-left
+       */ left: [
+                {
+                    left: scaleInset()
+                }
+            ],
+            /**
+       * Visibility
+       * @see https://tailwindcss.com/docs/visibility
+       */ visibility: [
+                'visible',
+                'invisible',
+                'collapse'
+            ],
+            /**
+       * Z-Index
+       * @see https://tailwindcss.com/docs/z-index
+       */ z: [
+                {
+                    z: [
+                        isInteger,
+                        'auto',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            // ------------------------
+            // --- Flexbox and Grid ---
+            // ------------------------
+            /**
+       * Flex Basis
+       * @see https://tailwindcss.com/docs/flex-basis
+       */ basis: [
+                {
+                    basis: [
+                        isFraction,
+                        'full',
+                        'auto',
+                        themeContainer,
+                        ...scaleUnambiguousSpacing()
+                    ]
+                }
+            ],
+            /**
+       * Flex Direction
+       * @see https://tailwindcss.com/docs/flex-direction
+       */ 'flex-direction': [
+                {
+                    flex: [
+                        'row',
+                        'row-reverse',
+                        'col',
+                        'col-reverse'
+                    ]
+                }
+            ],
+            /**
+       * Flex Wrap
+       * @see https://tailwindcss.com/docs/flex-wrap
+       */ 'flex-wrap': [
+                {
+                    flex: [
+                        'nowrap',
+                        'wrap',
+                        'wrap-reverse'
+                    ]
+                }
+            ],
+            /**
+       * Flex
+       * @see https://tailwindcss.com/docs/flex
+       */ flex: [
+                {
+                    flex: [
+                        isNumber,
+                        isFraction,
+                        'auto',
+                        'initial',
+                        'none',
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Flex Grow
+       * @see https://tailwindcss.com/docs/flex-grow
+       */ grow: [
+                {
+                    grow: [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Flex Shrink
+       * @see https://tailwindcss.com/docs/flex-shrink
+       */ shrink: [
+                {
+                    shrink: [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Order
+       * @see https://tailwindcss.com/docs/order
+       */ order: [
+                {
+                    order: [
+                        isInteger,
+                        'first',
+                        'last',
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Grid Template Columns
+       * @see https://tailwindcss.com/docs/grid-template-columns
+       */ 'grid-cols': [
+                {
+                    'grid-cols': scaleGridTemplateColsRows()
+                }
+            ],
+            /**
+       * Grid Column Start / End
+       * @see https://tailwindcss.com/docs/grid-column
+       */ 'col-start-end': [
+                {
+                    col: scaleGridColRowStartAndEnd()
+                }
+            ],
+            /**
+       * Grid Column Start
+       * @see https://tailwindcss.com/docs/grid-column
+       */ 'col-start': [
+                {
+                    'col-start': scaleGridColRowStartOrEnd()
+                }
+            ],
+            /**
+       * Grid Column End
+       * @see https://tailwindcss.com/docs/grid-column
+       */ 'col-end': [
+                {
+                    'col-end': scaleGridColRowStartOrEnd()
+                }
+            ],
+            /**
+       * Grid Template Rows
+       * @see https://tailwindcss.com/docs/grid-template-rows
+       */ 'grid-rows': [
+                {
+                    'grid-rows': scaleGridTemplateColsRows()
+                }
+            ],
+            /**
+       * Grid Row Start / End
+       * @see https://tailwindcss.com/docs/grid-row
+       */ 'row-start-end': [
+                {
+                    row: scaleGridColRowStartAndEnd()
+                }
+            ],
+            /**
+       * Grid Row Start
+       * @see https://tailwindcss.com/docs/grid-row
+       */ 'row-start': [
+                {
+                    'row-start': scaleGridColRowStartOrEnd()
+                }
+            ],
+            /**
+       * Grid Row End
+       * @see https://tailwindcss.com/docs/grid-row
+       */ 'row-end': [
+                {
+                    'row-end': scaleGridColRowStartOrEnd()
+                }
+            ],
+            /**
+       * Grid Auto Flow
+       * @see https://tailwindcss.com/docs/grid-auto-flow
+       */ 'grid-flow': [
+                {
+                    'grid-flow': [
+                        'row',
+                        'col',
+                        'dense',
+                        'row-dense',
+                        'col-dense'
+                    ]
+                }
+            ],
+            /**
+       * Grid Auto Columns
+       * @see https://tailwindcss.com/docs/grid-auto-columns
+       */ 'auto-cols': [
+                {
+                    'auto-cols': scaleGridAutoColsRows()
+                }
+            ],
+            /**
+       * Grid Auto Rows
+       * @see https://tailwindcss.com/docs/grid-auto-rows
+       */ 'auto-rows': [
+                {
+                    'auto-rows': scaleGridAutoColsRows()
+                }
+            ],
+            /**
+       * Gap
+       * @see https://tailwindcss.com/docs/gap
+       */ gap: [
+                {
+                    gap: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Gap X
+       * @see https://tailwindcss.com/docs/gap
+       */ 'gap-x': [
+                {
+                    'gap-x': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Gap Y
+       * @see https://tailwindcss.com/docs/gap
+       */ 'gap-y': [
+                {
+                    'gap-y': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Justify Content
+       * @see https://tailwindcss.com/docs/justify-content
+       */ 'justify-content': [
+                {
+                    justify: [
+                        ...scaleAlignPrimaryAxis(),
+                        'normal'
+                    ]
+                }
+            ],
+            /**
+       * Justify Items
+       * @see https://tailwindcss.com/docs/justify-items
+       */ 'justify-items': [
+                {
+                    'justify-items': [
+                        ...scaleAlignSecondaryAxis(),
+                        'normal'
+                    ]
+                }
+            ],
+            /**
+       * Justify Self
+       * @see https://tailwindcss.com/docs/justify-self
+       */ 'justify-self': [
+                {
+                    'justify-self': [
+                        'auto',
+                        ...scaleAlignSecondaryAxis()
+                    ]
+                }
+            ],
+            /**
+       * Align Content
+       * @see https://tailwindcss.com/docs/align-content
+       */ 'align-content': [
+                {
+                    content: [
+                        'normal',
+                        ...scaleAlignPrimaryAxis()
+                    ]
+                }
+            ],
+            /**
+       * Align Items
+       * @see https://tailwindcss.com/docs/align-items
+       */ 'align-items': [
+                {
+                    items: [
+                        ...scaleAlignSecondaryAxis(),
+                        {
+                            baseline: [
+                                '',
+                                'last'
+                            ]
+                        }
+                    ]
+                }
+            ],
+            /**
+       * Align Self
+       * @see https://tailwindcss.com/docs/align-self
+       */ 'align-self': [
+                {
+                    self: [
+                        'auto',
+                        ...scaleAlignSecondaryAxis(),
+                        {
+                            baseline: [
+                                '',
+                                'last'
+                            ]
+                        }
+                    ]
+                }
+            ],
+            /**
+       * Place Content
+       * @see https://tailwindcss.com/docs/place-content
+       */ 'place-content': [
+                {
+                    'place-content': scaleAlignPrimaryAxis()
+                }
+            ],
+            /**
+       * Place Items
+       * @see https://tailwindcss.com/docs/place-items
+       */ 'place-items': [
+                {
+                    'place-items': [
+                        ...scaleAlignSecondaryAxis(),
+                        'baseline'
+                    ]
+                }
+            ],
+            /**
+       * Place Self
+       * @see https://tailwindcss.com/docs/place-self
+       */ 'place-self': [
+                {
+                    'place-self': [
+                        'auto',
+                        ...scaleAlignSecondaryAxis()
+                    ]
+                }
+            ],
+            // Spacing
+            /**
+       * Padding
+       * @see https://tailwindcss.com/docs/padding
+       */ p: [
+                {
+                    p: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Inline
+       * @see https://tailwindcss.com/docs/padding
+       */ px: [
+                {
+                    px: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Block
+       * @see https://tailwindcss.com/docs/padding
+       */ py: [
+                {
+                    py: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Inline Start
+       * @see https://tailwindcss.com/docs/padding
+       */ ps: [
+                {
+                    ps: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Inline End
+       * @see https://tailwindcss.com/docs/padding
+       */ pe: [
+                {
+                    pe: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Block Start
+       * @see https://tailwindcss.com/docs/padding
+       */ pbs: [
+                {
+                    pbs: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Block End
+       * @see https://tailwindcss.com/docs/padding
+       */ pbe: [
+                {
+                    pbe: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Top
+       * @see https://tailwindcss.com/docs/padding
+       */ pt: [
+                {
+                    pt: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Right
+       * @see https://tailwindcss.com/docs/padding
+       */ pr: [
+                {
+                    pr: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Bottom
+       * @see https://tailwindcss.com/docs/padding
+       */ pb: [
+                {
+                    pb: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Padding Left
+       * @see https://tailwindcss.com/docs/padding
+       */ pl: [
+                {
+                    pl: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Margin
+       * @see https://tailwindcss.com/docs/margin
+       */ m: [
+                {
+                    m: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Inline
+       * @see https://tailwindcss.com/docs/margin
+       */ mx: [
+                {
+                    mx: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Block
+       * @see https://tailwindcss.com/docs/margin
+       */ my: [
+                {
+                    my: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Inline Start
+       * @see https://tailwindcss.com/docs/margin
+       */ ms: [
+                {
+                    ms: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Inline End
+       * @see https://tailwindcss.com/docs/margin
+       */ me: [
+                {
+                    me: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Block Start
+       * @see https://tailwindcss.com/docs/margin
+       */ mbs: [
+                {
+                    mbs: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Block End
+       * @see https://tailwindcss.com/docs/margin
+       */ mbe: [
+                {
+                    mbe: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Top
+       * @see https://tailwindcss.com/docs/margin
+       */ mt: [
+                {
+                    mt: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Right
+       * @see https://tailwindcss.com/docs/margin
+       */ mr: [
+                {
+                    mr: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Bottom
+       * @see https://tailwindcss.com/docs/margin
+       */ mb: [
+                {
+                    mb: scaleMargin()
+                }
+            ],
+            /**
+       * Margin Left
+       * @see https://tailwindcss.com/docs/margin
+       */ ml: [
+                {
+                    ml: scaleMargin()
+                }
+            ],
+            /**
+       * Space Between X
+       * @see https://tailwindcss.com/docs/margin#adding-space-between-children
+       */ 'space-x': [
+                {
+                    'space-x': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Space Between X Reverse
+       * @see https://tailwindcss.com/docs/margin#adding-space-between-children
+       */ 'space-x-reverse': [
+                'space-x-reverse'
+            ],
+            /**
+       * Space Between Y
+       * @see https://tailwindcss.com/docs/margin#adding-space-between-children
+       */ 'space-y': [
+                {
+                    'space-y': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Space Between Y Reverse
+       * @see https://tailwindcss.com/docs/margin#adding-space-between-children
+       */ 'space-y-reverse': [
+                'space-y-reverse'
+            ],
+            // --------------
+            // --- Sizing ---
+            // --------------
+            /**
+       * Size
+       * @see https://tailwindcss.com/docs/width#setting-both-width-and-height
+       */ size: [
+                {
+                    size: scaleSizing()
+                }
+            ],
+            /**
+       * Inline Size
+       * @see https://tailwindcss.com/docs/width
+       */ 'inline-size': [
+                {
+                    inline: [
+                        'auto',
+                        ...scaleSizingInline()
+                    ]
+                }
+            ],
+            /**
+       * Min-Inline Size
+       * @see https://tailwindcss.com/docs/min-width
+       */ 'min-inline-size': [
+                {
+                    'min-inline': [
+                        'auto',
+                        ...scaleSizingInline()
+                    ]
+                }
+            ],
+            /**
+       * Max-Inline Size
+       * @see https://tailwindcss.com/docs/max-width
+       */ 'max-inline-size': [
+                {
+                    'max-inline': [
+                        'none',
+                        ...scaleSizingInline()
+                    ]
+                }
+            ],
+            /**
+       * Block Size
+       * @see https://tailwindcss.com/docs/height
+       */ 'block-size': [
+                {
+                    block: [
+                        'auto',
+                        ...scaleSizingBlock()
+                    ]
+                }
+            ],
+            /**
+       * Min-Block Size
+       * @see https://tailwindcss.com/docs/min-height
+       */ 'min-block-size': [
+                {
+                    'min-block': [
+                        'auto',
+                        ...scaleSizingBlock()
+                    ]
+                }
+            ],
+            /**
+       * Max-Block Size
+       * @see https://tailwindcss.com/docs/max-height
+       */ 'max-block-size': [
+                {
+                    'max-block': [
+                        'none',
+                        ...scaleSizingBlock()
+                    ]
+                }
+            ],
+            /**
+       * Width
+       * @see https://tailwindcss.com/docs/width
+       */ w: [
+                {
+                    w: [
+                        themeContainer,
+                        'screen',
+                        ...scaleSizing()
+                    ]
+                }
+            ],
+            /**
+       * Min-Width
+       * @see https://tailwindcss.com/docs/min-width
+       */ 'min-w': [
+                {
+                    'min-w': [
+                        themeContainer,
+                        'screen',
+                        /** Deprecated. @see https://github.com/tailwindlabs/tailwindcss.com/issues/2027#issuecomment-2620152757 */ 'none',
+                        ...scaleSizing()
+                    ]
+                }
+            ],
+            /**
+       * Max-Width
+       * @see https://tailwindcss.com/docs/max-width
+       */ 'max-w': [
+                {
+                    'max-w': [
+                        themeContainer,
+                        'screen',
+                        'none',
+                        /** Deprecated since Tailwind CSS v4.0.0. @see https://github.com/tailwindlabs/tailwindcss.com/issues/2027#issuecomment-2620152757 */ 'prose',
+                        /** Deprecated since Tailwind CSS v4.0.0. @see https://github.com/tailwindlabs/tailwindcss.com/issues/2027#issuecomment-2620152757 */ {
+                            screen: [
+                                themeBreakpoint
+                            ]
+                        },
+                        ...scaleSizing()
+                    ]
+                }
+            ],
+            /**
+       * Height
+       * @see https://tailwindcss.com/docs/height
+       */ h: [
+                {
+                    h: [
+                        'screen',
+                        'lh',
+                        ...scaleSizing()
+                    ]
+                }
+            ],
+            /**
+       * Min-Height
+       * @see https://tailwindcss.com/docs/min-height
+       */ 'min-h': [
+                {
+                    'min-h': [
+                        'screen',
+                        'lh',
+                        'none',
+                        ...scaleSizing()
+                    ]
+                }
+            ],
+            /**
+       * Max-Height
+       * @see https://tailwindcss.com/docs/max-height
+       */ 'max-h': [
+                {
+                    'max-h': [
+                        'screen',
+                        'lh',
+                        ...scaleSizing()
+                    ]
+                }
+            ],
+            // ------------------
+            // --- Typography ---
+            // ------------------
+            /**
+       * Font Size
+       * @see https://tailwindcss.com/docs/font-size
+       */ 'font-size': [
+                {
+                    text: [
+                        'base',
+                        themeText,
+                        isArbitraryVariableLength,
+                        isArbitraryLength
+                    ]
+                }
+            ],
+            /**
+       * Font Smoothing
+       * @see https://tailwindcss.com/docs/font-smoothing
+       */ 'font-smoothing': [
+                'antialiased',
+                'subpixel-antialiased'
+            ],
+            /**
+       * Font Style
+       * @see https://tailwindcss.com/docs/font-style
+       */ 'font-style': [
+                'italic',
+                'not-italic'
+            ],
+            /**
+       * Font Weight
+       * @see https://tailwindcss.com/docs/font-weight
+       */ 'font-weight': [
+                {
+                    font: [
+                        themeFontWeight,
+                        isArbitraryVariableWeight,
+                        isArbitraryWeight
+                    ]
+                }
+            ],
+            /**
+       * Font Stretch
+       * @see https://tailwindcss.com/docs/font-stretch
+       */ 'font-stretch': [
+                {
+                    'font-stretch': [
+                        'ultra-condensed',
+                        'extra-condensed',
+                        'condensed',
+                        'semi-condensed',
+                        'normal',
+                        'semi-expanded',
+                        'expanded',
+                        'extra-expanded',
+                        'ultra-expanded',
+                        isPercent,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Font Family
+       * @see https://tailwindcss.com/docs/font-family
+       */ 'font-family': [
+                {
+                    font: [
+                        isArbitraryVariableFamilyName,
+                        isArbitraryFamilyName,
+                        themeFont
+                    ]
+                }
+            ],
+            /**
+       * Font Feature Settings
+       * @see https://tailwindcss.com/docs/font-feature-settings
+       */ 'font-features': [
+                {
+                    'font-features': [
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Font Variant Numeric
+       * @see https://tailwindcss.com/docs/font-variant-numeric
+       */ 'fvn-normal': [
+                'normal-nums'
+            ],
+            /**
+       * Font Variant Numeric
+       * @see https://tailwindcss.com/docs/font-variant-numeric
+       */ 'fvn-ordinal': [
+                'ordinal'
+            ],
+            /**
+       * Font Variant Numeric
+       * @see https://tailwindcss.com/docs/font-variant-numeric
+       */ 'fvn-slashed-zero': [
+                'slashed-zero'
+            ],
+            /**
+       * Font Variant Numeric
+       * @see https://tailwindcss.com/docs/font-variant-numeric
+       */ 'fvn-figure': [
+                'lining-nums',
+                'oldstyle-nums'
+            ],
+            /**
+       * Font Variant Numeric
+       * @see https://tailwindcss.com/docs/font-variant-numeric
+       */ 'fvn-spacing': [
+                'proportional-nums',
+                'tabular-nums'
+            ],
+            /**
+       * Font Variant Numeric
+       * @see https://tailwindcss.com/docs/font-variant-numeric
+       */ 'fvn-fraction': [
+                'diagonal-fractions',
+                'stacked-fractions'
+            ],
+            /**
+       * Letter Spacing
+       * @see https://tailwindcss.com/docs/letter-spacing
+       */ tracking: [
+                {
+                    tracking: [
+                        themeTracking,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Line Clamp
+       * @see https://tailwindcss.com/docs/line-clamp
+       */ 'line-clamp': [
+                {
+                    'line-clamp': [
+                        isNumber,
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryNumber
+                    ]
+                }
+            ],
+            /**
+       * Line Height
+       * @see https://tailwindcss.com/docs/line-height
+       */ leading: [
+                {
+                    leading: [
+                        /** Deprecated since Tailwind CSS v4.0.0. @see https://github.com/tailwindlabs/tailwindcss.com/issues/2027#issuecomment-2620152757 */ themeLeading,
+                        ...scaleUnambiguousSpacing()
+                    ]
+                }
+            ],
+            /**
+       * List Style Image
+       * @see https://tailwindcss.com/docs/list-style-image
+       */ 'list-image': [
+                {
+                    'list-image': [
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * List Style Position
+       * @see https://tailwindcss.com/docs/list-style-position
+       */ 'list-style-position': [
+                {
+                    list: [
+                        'inside',
+                        'outside'
+                    ]
+                }
+            ],
+            /**
+       * List Style Type
+       * @see https://tailwindcss.com/docs/list-style-type
+       */ 'list-style-type': [
+                {
+                    list: [
+                        'disc',
+                        'decimal',
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Text Alignment
+       * @see https://tailwindcss.com/docs/text-align
+       */ 'text-alignment': [
+                {
+                    text: [
+                        'left',
+                        'center',
+                        'right',
+                        'justify',
+                        'start',
+                        'end'
+                    ]
+                }
+            ],
+            /**
+       * Placeholder Color
+       * @deprecated since Tailwind CSS v3.0.0
+       * @see https://v3.tailwindcss.com/docs/placeholder-color
+       */ 'placeholder-color': [
+                {
+                    placeholder: scaleColor()
+                }
+            ],
+            /**
+       * Text Color
+       * @see https://tailwindcss.com/docs/text-color
+       */ 'text-color': [
+                {
+                    text: scaleColor()
+                }
+            ],
+            /**
+       * Text Decoration
+       * @see https://tailwindcss.com/docs/text-decoration
+       */ 'text-decoration': [
+                'underline',
+                'overline',
+                'line-through',
+                'no-underline'
+            ],
+            /**
+       * Text Decoration Style
+       * @see https://tailwindcss.com/docs/text-decoration-style
+       */ 'text-decoration-style': [
+                {
+                    decoration: [
+                        ...scaleLineStyle(),
+                        'wavy'
+                    ]
+                }
+            ],
+            /**
+       * Text Decoration Thickness
+       * @see https://tailwindcss.com/docs/text-decoration-thickness
+       */ 'text-decoration-thickness': [
+                {
+                    decoration: [
+                        isNumber,
+                        'from-font',
+                        'auto',
+                        isArbitraryVariable,
+                        isArbitraryLength
+                    ]
+                }
+            ],
+            /**
+       * Text Decoration Color
+       * @see https://tailwindcss.com/docs/text-decoration-color
+       */ 'text-decoration-color': [
+                {
+                    decoration: scaleColor()
+                }
+            ],
+            /**
+       * Text Underline Offset
+       * @see https://tailwindcss.com/docs/text-underline-offset
+       */ 'underline-offset': [
+                {
+                    'underline-offset': [
+                        isNumber,
+                        'auto',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Text Transform
+       * @see https://tailwindcss.com/docs/text-transform
+       */ 'text-transform': [
+                'uppercase',
+                'lowercase',
+                'capitalize',
+                'normal-case'
+            ],
+            /**
+       * Text Overflow
+       * @see https://tailwindcss.com/docs/text-overflow
+       */ 'text-overflow': [
+                'truncate',
+                'text-ellipsis',
+                'text-clip'
+            ],
+            /**
+       * Text Wrap
+       * @see https://tailwindcss.com/docs/text-wrap
+       */ 'text-wrap': [
+                {
+                    text: [
+                        'wrap',
+                        'nowrap',
+                        'balance',
+                        'pretty'
+                    ]
+                }
+            ],
+            /**
+       * Text Indent
+       * @see https://tailwindcss.com/docs/text-indent
+       */ indent: [
+                {
+                    indent: scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Vertical Alignment
+       * @see https://tailwindcss.com/docs/vertical-align
+       */ 'vertical-align': [
+                {
+                    align: [
+                        'baseline',
+                        'top',
+                        'middle',
+                        'bottom',
+                        'text-top',
+                        'text-bottom',
+                        'sub',
+                        'super',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Whitespace
+       * @see https://tailwindcss.com/docs/whitespace
+       */ whitespace: [
+                {
+                    whitespace: [
+                        'normal',
+                        'nowrap',
+                        'pre',
+                        'pre-line',
+                        'pre-wrap',
+                        'break-spaces'
+                    ]
+                }
+            ],
+            /**
+       * Word Break
+       * @see https://tailwindcss.com/docs/word-break
+       */ break: [
+                {
+                    break: [
+                        'normal',
+                        'words',
+                        'all',
+                        'keep'
+                    ]
+                }
+            ],
+            /**
+       * Overflow Wrap
+       * @see https://tailwindcss.com/docs/overflow-wrap
+       */ wrap: [
+                {
+                    wrap: [
+                        'break-word',
+                        'anywhere',
+                        'normal'
+                    ]
+                }
+            ],
+            /**
+       * Hyphens
+       * @see https://tailwindcss.com/docs/hyphens
+       */ hyphens: [
+                {
+                    hyphens: [
+                        'none',
+                        'manual',
+                        'auto'
+                    ]
+                }
+            ],
+            /**
+       * Content
+       * @see https://tailwindcss.com/docs/content
+       */ content: [
+                {
+                    content: [
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            // -------------------
+            // --- Backgrounds ---
+            // -------------------
+            /**
+       * Background Attachment
+       * @see https://tailwindcss.com/docs/background-attachment
+       */ 'bg-attachment': [
+                {
+                    bg: [
+                        'fixed',
+                        'local',
+                        'scroll'
+                    ]
+                }
+            ],
+            /**
+       * Background Clip
+       * @see https://tailwindcss.com/docs/background-clip
+       */ 'bg-clip': [
+                {
+                    'bg-clip': [
+                        'border',
+                        'padding',
+                        'content',
+                        'text'
+                    ]
+                }
+            ],
+            /**
+       * Background Origin
+       * @see https://tailwindcss.com/docs/background-origin
+       */ 'bg-origin': [
+                {
+                    'bg-origin': [
+                        'border',
+                        'padding',
+                        'content'
+                    ]
+                }
+            ],
+            /**
+       * Background Position
+       * @see https://tailwindcss.com/docs/background-position
+       */ 'bg-position': [
+                {
+                    bg: scaleBgPosition()
+                }
+            ],
+            /**
+       * Background Repeat
+       * @see https://tailwindcss.com/docs/background-repeat
+       */ 'bg-repeat': [
+                {
+                    bg: scaleBgRepeat()
+                }
+            ],
+            /**
+       * Background Size
+       * @see https://tailwindcss.com/docs/background-size
+       */ 'bg-size': [
+                {
+                    bg: scaleBgSize()
+                }
+            ],
+            /**
+       * Background Image
+       * @see https://tailwindcss.com/docs/background-image
+       */ 'bg-image': [
+                {
+                    bg: [
+                        'none',
+                        {
+                            linear: [
+                                {
+                                    to: [
+                                        't',
+                                        'tr',
+                                        'r',
+                                        'br',
+                                        'b',
+                                        'bl',
+                                        'l',
+                                        'tl'
+                                    ]
+                                },
+                                isInteger,
+                                isArbitraryVariable,
+                                isArbitraryValue
+                            ],
+                            radial: [
+                                '',
+                                isArbitraryVariable,
+                                isArbitraryValue
+                            ],
+                            conic: [
+                                isInteger,
+                                isArbitraryVariable,
+                                isArbitraryValue
+                            ]
+                        },
+                        isArbitraryVariableImage,
+                        isArbitraryImage
+                    ]
+                }
+            ],
+            /**
+       * Background Color
+       * @see https://tailwindcss.com/docs/background-color
+       */ 'bg-color': [
+                {
+                    bg: scaleColor()
+                }
+            ],
+            /**
+       * Gradient Color Stops From Position
+       * @see https://tailwindcss.com/docs/gradient-color-stops
+       */ 'gradient-from-pos': [
+                {
+                    from: scaleGradientStopPosition()
+                }
+            ],
+            /**
+       * Gradient Color Stops Via Position
+       * @see https://tailwindcss.com/docs/gradient-color-stops
+       */ 'gradient-via-pos': [
+                {
+                    via: scaleGradientStopPosition()
+                }
+            ],
+            /**
+       * Gradient Color Stops To Position
+       * @see https://tailwindcss.com/docs/gradient-color-stops
+       */ 'gradient-to-pos': [
+                {
+                    to: scaleGradientStopPosition()
+                }
+            ],
+            /**
+       * Gradient Color Stops From
+       * @see https://tailwindcss.com/docs/gradient-color-stops
+       */ 'gradient-from': [
+                {
+                    from: scaleColor()
+                }
+            ],
+            /**
+       * Gradient Color Stops Via
+       * @see https://tailwindcss.com/docs/gradient-color-stops
+       */ 'gradient-via': [
+                {
+                    via: scaleColor()
+                }
+            ],
+            /**
+       * Gradient Color Stops To
+       * @see https://tailwindcss.com/docs/gradient-color-stops
+       */ 'gradient-to': [
+                {
+                    to: scaleColor()
+                }
+            ],
+            // ---------------
+            // --- Borders ---
+            // ---------------
+            /**
+       * Border Radius
+       * @see https://tailwindcss.com/docs/border-radius
+       */ rounded: [
+                {
+                    rounded: scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Start
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-s': [
+                {
+                    'rounded-s': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius End
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-e': [
+                {
+                    'rounded-e': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Top
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-t': [
+                {
+                    'rounded-t': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Right
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-r': [
+                {
+                    'rounded-r': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Bottom
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-b': [
+                {
+                    'rounded-b': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Left
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-l': [
+                {
+                    'rounded-l': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Start Start
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-ss': [
+                {
+                    'rounded-ss': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Start End
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-se': [
+                {
+                    'rounded-se': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius End End
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-ee': [
+                {
+                    'rounded-ee': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius End Start
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-es': [
+                {
+                    'rounded-es': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Top Left
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-tl': [
+                {
+                    'rounded-tl': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Top Right
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-tr': [
+                {
+                    'rounded-tr': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Bottom Right
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-br': [
+                {
+                    'rounded-br': scaleRadius()
+                }
+            ],
+            /**
+       * Border Radius Bottom Left
+       * @see https://tailwindcss.com/docs/border-radius
+       */ 'rounded-bl': [
+                {
+                    'rounded-bl': scaleRadius()
+                }
+            ],
+            /**
+       * Border Width
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w': [
+                {
+                    border: scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Inline
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-x': [
+                {
+                    'border-x': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Block
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-y': [
+                {
+                    'border-y': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Inline Start
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-s': [
+                {
+                    'border-s': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Inline End
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-e': [
+                {
+                    'border-e': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Block Start
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-bs': [
+                {
+                    'border-bs': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Block End
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-be': [
+                {
+                    'border-be': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Top
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-t': [
+                {
+                    'border-t': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Right
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-r': [
+                {
+                    'border-r': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Bottom
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-b': [
+                {
+                    'border-b': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Border Width Left
+       * @see https://tailwindcss.com/docs/border-width
+       */ 'border-w-l': [
+                {
+                    'border-l': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Divide Width X
+       * @see https://tailwindcss.com/docs/border-width#between-children
+       */ 'divide-x': [
+                {
+                    'divide-x': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Divide Width X Reverse
+       * @see https://tailwindcss.com/docs/border-width#between-children
+       */ 'divide-x-reverse': [
+                'divide-x-reverse'
+            ],
+            /**
+       * Divide Width Y
+       * @see https://tailwindcss.com/docs/border-width#between-children
+       */ 'divide-y': [
+                {
+                    'divide-y': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Divide Width Y Reverse
+       * @see https://tailwindcss.com/docs/border-width#between-children
+       */ 'divide-y-reverse': [
+                'divide-y-reverse'
+            ],
+            /**
+       * Border Style
+       * @see https://tailwindcss.com/docs/border-style
+       */ 'border-style': [
+                {
+                    border: [
+                        ...scaleLineStyle(),
+                        'hidden',
+                        'none'
+                    ]
+                }
+            ],
+            /**
+       * Divide Style
+       * @see https://tailwindcss.com/docs/border-style#setting-the-divider-style
+       */ 'divide-style': [
+                {
+                    divide: [
+                        ...scaleLineStyle(),
+                        'hidden',
+                        'none'
+                    ]
+                }
+            ],
+            /**
+       * Border Color
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color': [
+                {
+                    border: scaleColor()
+                }
+            ],
+            /**
+       * Border Color Inline
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-x': [
+                {
+                    'border-x': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Block
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-y': [
+                {
+                    'border-y': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Inline Start
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-s': [
+                {
+                    'border-s': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Inline End
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-e': [
+                {
+                    'border-e': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Block Start
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-bs': [
+                {
+                    'border-bs': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Block End
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-be': [
+                {
+                    'border-be': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Top
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-t': [
+                {
+                    'border-t': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Right
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-r': [
+                {
+                    'border-r': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Bottom
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-b': [
+                {
+                    'border-b': scaleColor()
+                }
+            ],
+            /**
+       * Border Color Left
+       * @see https://tailwindcss.com/docs/border-color
+       */ 'border-color-l': [
+                {
+                    'border-l': scaleColor()
+                }
+            ],
+            /**
+       * Divide Color
+       * @see https://tailwindcss.com/docs/divide-color
+       */ 'divide-color': [
+                {
+                    divide: scaleColor()
+                }
+            ],
+            /**
+       * Outline Style
+       * @see https://tailwindcss.com/docs/outline-style
+       */ 'outline-style': [
+                {
+                    outline: [
+                        ...scaleLineStyle(),
+                        'none',
+                        'hidden'
+                    ]
+                }
+            ],
+            /**
+       * Outline Offset
+       * @see https://tailwindcss.com/docs/outline-offset
+       */ 'outline-offset': [
+                {
+                    'outline-offset': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Outline Width
+       * @see https://tailwindcss.com/docs/outline-width
+       */ 'outline-w': [
+                {
+                    outline: [
+                        '',
+                        isNumber,
+                        isArbitraryVariableLength,
+                        isArbitraryLength
+                    ]
+                }
+            ],
+            /**
+       * Outline Color
+       * @see https://tailwindcss.com/docs/outline-color
+       */ 'outline-color': [
+                {
+                    outline: scaleColor()
+                }
+            ],
+            // ---------------
+            // --- Effects ---
+            // ---------------
+            /**
+       * Box Shadow
+       * @see https://tailwindcss.com/docs/box-shadow
+       */ shadow: [
+                {
+                    shadow: [
+                        // Deprecated since Tailwind CSS v4.0.0
+                        '',
+                        'none',
+                        themeShadow,
+                        isArbitraryVariableShadow,
+                        isArbitraryShadow
+                    ]
+                }
+            ],
+            /**
+       * Box Shadow Color
+       * @see https://tailwindcss.com/docs/box-shadow#setting-the-shadow-color
+       */ 'shadow-color': [
+                {
+                    shadow: scaleColor()
+                }
+            ],
+            /**
+       * Inset Box Shadow
+       * @see https://tailwindcss.com/docs/box-shadow#adding-an-inset-shadow
+       */ 'inset-shadow': [
+                {
+                    'inset-shadow': [
+                        'none',
+                        themeInsetShadow,
+                        isArbitraryVariableShadow,
+                        isArbitraryShadow
+                    ]
+                }
+            ],
+            /**
+       * Inset Box Shadow Color
+       * @see https://tailwindcss.com/docs/box-shadow#setting-the-inset-shadow-color
+       */ 'inset-shadow-color': [
+                {
+                    'inset-shadow': scaleColor()
+                }
+            ],
+            /**
+       * Ring Width
+       * @see https://tailwindcss.com/docs/box-shadow#adding-a-ring
+       */ 'ring-w': [
+                {
+                    ring: scaleBorderWidth()
+                }
+            ],
+            /**
+       * Ring Width Inset
+       * @see https://v3.tailwindcss.com/docs/ring-width#inset-rings
+       * @deprecated since Tailwind CSS v4.0.0
+       * @see https://github.com/tailwindlabs/tailwindcss/blob/v4.0.0/packages/tailwindcss/src/utilities.ts#L4158
+       */ 'ring-w-inset': [
+                'ring-inset'
+            ],
+            /**
+       * Ring Color
+       * @see https://tailwindcss.com/docs/box-shadow#setting-the-ring-color
+       */ 'ring-color': [
+                {
+                    ring: scaleColor()
+                }
+            ],
+            /**
+       * Ring Offset Width
+       * @see https://v3.tailwindcss.com/docs/ring-offset-width
+       * @deprecated since Tailwind CSS v4.0.0
+       * @see https://github.com/tailwindlabs/tailwindcss/blob/v4.0.0/packages/tailwindcss/src/utilities.ts#L4158
+       */ 'ring-offset-w': [
+                {
+                    'ring-offset': [
+                        isNumber,
+                        isArbitraryLength
+                    ]
+                }
+            ],
+            /**
+       * Ring Offset Color
+       * @see https://v3.tailwindcss.com/docs/ring-offset-color
+       * @deprecated since Tailwind CSS v4.0.0
+       * @see https://github.com/tailwindlabs/tailwindcss/blob/v4.0.0/packages/tailwindcss/src/utilities.ts#L4158
+       */ 'ring-offset-color': [
+                {
+                    'ring-offset': scaleColor()
+                }
+            ],
+            /**
+       * Inset Ring Width
+       * @see https://tailwindcss.com/docs/box-shadow#adding-an-inset-ring
+       */ 'inset-ring-w': [
+                {
+                    'inset-ring': scaleBorderWidth()
+                }
+            ],
+            /**
+       * Inset Ring Color
+       * @see https://tailwindcss.com/docs/box-shadow#setting-the-inset-ring-color
+       */ 'inset-ring-color': [
+                {
+                    'inset-ring': scaleColor()
+                }
+            ],
+            /**
+       * Text Shadow
+       * @see https://tailwindcss.com/docs/text-shadow
+       */ 'text-shadow': [
+                {
+                    'text-shadow': [
+                        'none',
+                        themeTextShadow,
+                        isArbitraryVariableShadow,
+                        isArbitraryShadow
+                    ]
+                }
+            ],
+            /**
+       * Text Shadow Color
+       * @see https://tailwindcss.com/docs/text-shadow#setting-the-shadow-color
+       */ 'text-shadow-color': [
+                {
+                    'text-shadow': scaleColor()
+                }
+            ],
+            /**
+       * Opacity
+       * @see https://tailwindcss.com/docs/opacity
+       */ opacity: [
+                {
+                    opacity: [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Mix Blend Mode
+       * @see https://tailwindcss.com/docs/mix-blend-mode
+       */ 'mix-blend': [
+                {
+                    'mix-blend': [
+                        ...scaleBlendMode(),
+                        'plus-darker',
+                        'plus-lighter'
+                    ]
+                }
+            ],
+            /**
+       * Background Blend Mode
+       * @see https://tailwindcss.com/docs/background-blend-mode
+       */ 'bg-blend': [
+                {
+                    'bg-blend': scaleBlendMode()
+                }
+            ],
+            /**
+       * Mask Clip
+       * @see https://tailwindcss.com/docs/mask-clip
+       */ 'mask-clip': [
+                {
+                    'mask-clip': [
+                        'border',
+                        'padding',
+                        'content',
+                        'fill',
+                        'stroke',
+                        'view'
+                    ]
+                },
+                'mask-no-clip'
+            ],
+            /**
+       * Mask Composite
+       * @see https://tailwindcss.com/docs/mask-composite
+       */ 'mask-composite': [
+                {
+                    mask: [
+                        'add',
+                        'subtract',
+                        'intersect',
+                        'exclude'
+                    ]
+                }
+            ],
+            /**
+       * Mask Image
+       * @see https://tailwindcss.com/docs/mask-image
+       */ 'mask-image-linear-pos': [
+                {
+                    'mask-linear': [
+                        isNumber
+                    ]
+                }
+            ],
+            'mask-image-linear-from-pos': [
+                {
+                    'mask-linear-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-linear-to-pos': [
+                {
+                    'mask-linear-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-linear-from-color': [
+                {
+                    'mask-linear-from': scaleColor()
+                }
+            ],
+            'mask-image-linear-to-color': [
+                {
+                    'mask-linear-to': scaleColor()
+                }
+            ],
+            'mask-image-t-from-pos': [
+                {
+                    'mask-t-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-t-to-pos': [
+                {
+                    'mask-t-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-t-from-color': [
+                {
+                    'mask-t-from': scaleColor()
+                }
+            ],
+            'mask-image-t-to-color': [
+                {
+                    'mask-t-to': scaleColor()
+                }
+            ],
+            'mask-image-r-from-pos': [
+                {
+                    'mask-r-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-r-to-pos': [
+                {
+                    'mask-r-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-r-from-color': [
+                {
+                    'mask-r-from': scaleColor()
+                }
+            ],
+            'mask-image-r-to-color': [
+                {
+                    'mask-r-to': scaleColor()
+                }
+            ],
+            'mask-image-b-from-pos': [
+                {
+                    'mask-b-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-b-to-pos': [
+                {
+                    'mask-b-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-b-from-color': [
+                {
+                    'mask-b-from': scaleColor()
+                }
+            ],
+            'mask-image-b-to-color': [
+                {
+                    'mask-b-to': scaleColor()
+                }
+            ],
+            'mask-image-l-from-pos': [
+                {
+                    'mask-l-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-l-to-pos': [
+                {
+                    'mask-l-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-l-from-color': [
+                {
+                    'mask-l-from': scaleColor()
+                }
+            ],
+            'mask-image-l-to-color': [
+                {
+                    'mask-l-to': scaleColor()
+                }
+            ],
+            'mask-image-x-from-pos': [
+                {
+                    'mask-x-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-x-to-pos': [
+                {
+                    'mask-x-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-x-from-color': [
+                {
+                    'mask-x-from': scaleColor()
+                }
+            ],
+            'mask-image-x-to-color': [
+                {
+                    'mask-x-to': scaleColor()
+                }
+            ],
+            'mask-image-y-from-pos': [
+                {
+                    'mask-y-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-y-to-pos': [
+                {
+                    'mask-y-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-y-from-color': [
+                {
+                    'mask-y-from': scaleColor()
+                }
+            ],
+            'mask-image-y-to-color': [
+                {
+                    'mask-y-to': scaleColor()
+                }
+            ],
+            'mask-image-radial': [
+                {
+                    'mask-radial': [
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            'mask-image-radial-from-pos': [
+                {
+                    'mask-radial-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-radial-to-pos': [
+                {
+                    'mask-radial-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-radial-from-color': [
+                {
+                    'mask-radial-from': scaleColor()
+                }
+            ],
+            'mask-image-radial-to-color': [
+                {
+                    'mask-radial-to': scaleColor()
+                }
+            ],
+            'mask-image-radial-shape': [
+                {
+                    'mask-radial': [
+                        'circle',
+                        'ellipse'
+                    ]
+                }
+            ],
+            'mask-image-radial-size': [
+                {
+                    'mask-radial': [
+                        {
+                            closest: [
+                                'side',
+                                'corner'
+                            ],
+                            farthest: [
+                                'side',
+                                'corner'
+                            ]
+                        }
+                    ]
+                }
+            ],
+            'mask-image-radial-pos': [
+                {
+                    'mask-radial-at': scalePosition()
+                }
+            ],
+            'mask-image-conic-pos': [
+                {
+                    'mask-conic': [
+                        isNumber
+                    ]
+                }
+            ],
+            'mask-image-conic-from-pos': [
+                {
+                    'mask-conic-from': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-conic-to-pos': [
+                {
+                    'mask-conic-to': scaleMaskImagePosition()
+                }
+            ],
+            'mask-image-conic-from-color': [
+                {
+                    'mask-conic-from': scaleColor()
+                }
+            ],
+            'mask-image-conic-to-color': [
+                {
+                    'mask-conic-to': scaleColor()
+                }
+            ],
+            /**
+       * Mask Mode
+       * @see https://tailwindcss.com/docs/mask-mode
+       */ 'mask-mode': [
+                {
+                    mask: [
+                        'alpha',
+                        'luminance',
+                        'match'
+                    ]
+                }
+            ],
+            /**
+       * Mask Origin
+       * @see https://tailwindcss.com/docs/mask-origin
+       */ 'mask-origin': [
+                {
+                    'mask-origin': [
+                        'border',
+                        'padding',
+                        'content',
+                        'fill',
+                        'stroke',
+                        'view'
+                    ]
+                }
+            ],
+            /**
+       * Mask Position
+       * @see https://tailwindcss.com/docs/mask-position
+       */ 'mask-position': [
+                {
+                    mask: scaleBgPosition()
+                }
+            ],
+            /**
+       * Mask Repeat
+       * @see https://tailwindcss.com/docs/mask-repeat
+       */ 'mask-repeat': [
+                {
+                    mask: scaleBgRepeat()
+                }
+            ],
+            /**
+       * Mask Size
+       * @see https://tailwindcss.com/docs/mask-size
+       */ 'mask-size': [
+                {
+                    mask: scaleBgSize()
+                }
+            ],
+            /**
+       * Mask Type
+       * @see https://tailwindcss.com/docs/mask-type
+       */ 'mask-type': [
+                {
+                    'mask-type': [
+                        'alpha',
+                        'luminance'
+                    ]
+                }
+            ],
+            /**
+       * Mask Image
+       * @see https://tailwindcss.com/docs/mask-image
+       */ 'mask-image': [
+                {
+                    mask: [
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            // ---------------
+            // --- Filters ---
+            // ---------------
+            /**
+       * Filter
+       * @see https://tailwindcss.com/docs/filter
+       */ filter: [
+                {
+                    filter: [
+                        // Deprecated since Tailwind CSS v3.0.0
+                        '',
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Blur
+       * @see https://tailwindcss.com/docs/blur
+       */ blur: [
+                {
+                    blur: scaleBlur()
+                }
+            ],
+            /**
+       * Brightness
+       * @see https://tailwindcss.com/docs/brightness
+       */ brightness: [
+                {
+                    brightness: [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Contrast
+       * @see https://tailwindcss.com/docs/contrast
+       */ contrast: [
+                {
+                    contrast: [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Drop Shadow
+       * @see https://tailwindcss.com/docs/drop-shadow
+       */ 'drop-shadow': [
+                {
+                    'drop-shadow': [
+                        // Deprecated since Tailwind CSS v4.0.0
+                        '',
+                        'none',
+                        themeDropShadow,
+                        isArbitraryVariableShadow,
+                        isArbitraryShadow
+                    ]
+                }
+            ],
+            /**
+       * Drop Shadow Color
+       * @see https://tailwindcss.com/docs/filter-drop-shadow#setting-the-shadow-color
+       */ 'drop-shadow-color': [
+                {
+                    'drop-shadow': scaleColor()
+                }
+            ],
+            /**
+       * Grayscale
+       * @see https://tailwindcss.com/docs/grayscale
+       */ grayscale: [
+                {
+                    grayscale: [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Hue Rotate
+       * @see https://tailwindcss.com/docs/hue-rotate
+       */ 'hue-rotate': [
+                {
+                    'hue-rotate': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Invert
+       * @see https://tailwindcss.com/docs/invert
+       */ invert: [
+                {
+                    invert: [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Saturate
+       * @see https://tailwindcss.com/docs/saturate
+       */ saturate: [
+                {
+                    saturate: [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Sepia
+       * @see https://tailwindcss.com/docs/sepia
+       */ sepia: [
+                {
+                    sepia: [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Filter
+       * @see https://tailwindcss.com/docs/backdrop-filter
+       */ 'backdrop-filter': [
+                {
+                    'backdrop-filter': [
+                        // Deprecated since Tailwind CSS v3.0.0
+                        '',
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Blur
+       * @see https://tailwindcss.com/docs/backdrop-blur
+       */ 'backdrop-blur': [
+                {
+                    'backdrop-blur': scaleBlur()
+                }
+            ],
+            /**
+       * Backdrop Brightness
+       * @see https://tailwindcss.com/docs/backdrop-brightness
+       */ 'backdrop-brightness': [
+                {
+                    'backdrop-brightness': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Contrast
+       * @see https://tailwindcss.com/docs/backdrop-contrast
+       */ 'backdrop-contrast': [
+                {
+                    'backdrop-contrast': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Grayscale
+       * @see https://tailwindcss.com/docs/backdrop-grayscale
+       */ 'backdrop-grayscale': [
+                {
+                    'backdrop-grayscale': [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Hue Rotate
+       * @see https://tailwindcss.com/docs/backdrop-hue-rotate
+       */ 'backdrop-hue-rotate': [
+                {
+                    'backdrop-hue-rotate': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Invert
+       * @see https://tailwindcss.com/docs/backdrop-invert
+       */ 'backdrop-invert': [
+                {
+                    'backdrop-invert': [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Opacity
+       * @see https://tailwindcss.com/docs/backdrop-opacity
+       */ 'backdrop-opacity': [
+                {
+                    'backdrop-opacity': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Saturate
+       * @see https://tailwindcss.com/docs/backdrop-saturate
+       */ 'backdrop-saturate': [
+                {
+                    'backdrop-saturate': [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Backdrop Sepia
+       * @see https://tailwindcss.com/docs/backdrop-sepia
+       */ 'backdrop-sepia': [
+                {
+                    'backdrop-sepia': [
+                        '',
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            // --------------
+            // --- Tables ---
+            // --------------
+            /**
+       * Border Collapse
+       * @see https://tailwindcss.com/docs/border-collapse
+       */ 'border-collapse': [
+                {
+                    border: [
+                        'collapse',
+                        'separate'
+                    ]
+                }
+            ],
+            /**
+       * Border Spacing
+       * @see https://tailwindcss.com/docs/border-spacing
+       */ 'border-spacing': [
+                {
+                    'border-spacing': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Border Spacing X
+       * @see https://tailwindcss.com/docs/border-spacing
+       */ 'border-spacing-x': [
+                {
+                    'border-spacing-x': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Border Spacing Y
+       * @see https://tailwindcss.com/docs/border-spacing
+       */ 'border-spacing-y': [
+                {
+                    'border-spacing-y': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Table Layout
+       * @see https://tailwindcss.com/docs/table-layout
+       */ 'table-layout': [
+                {
+                    table: [
+                        'auto',
+                        'fixed'
+                    ]
+                }
+            ],
+            /**
+       * Caption Side
+       * @see https://tailwindcss.com/docs/caption-side
+       */ caption: [
+                {
+                    caption: [
+                        'top',
+                        'bottom'
+                    ]
+                }
+            ],
+            // ---------------------------------
+            // --- Transitions and Animation ---
+            // ---------------------------------
+            /**
+       * Transition Property
+       * @see https://tailwindcss.com/docs/transition-property
+       */ transition: [
+                {
+                    transition: [
+                        '',
+                        'all',
+                        'colors',
+                        'opacity',
+                        'shadow',
+                        'transform',
+                        'none',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Transition Behavior
+       * @see https://tailwindcss.com/docs/transition-behavior
+       */ 'transition-behavior': [
+                {
+                    transition: [
+                        'normal',
+                        'discrete'
+                    ]
+                }
+            ],
+            /**
+       * Transition Duration
+       * @see https://tailwindcss.com/docs/transition-duration
+       */ duration: [
+                {
+                    duration: [
+                        isNumber,
+                        'initial',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Transition Timing Function
+       * @see https://tailwindcss.com/docs/transition-timing-function
+       */ ease: [
+                {
+                    ease: [
+                        'linear',
+                        'initial',
+                        themeEase,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Transition Delay
+       * @see https://tailwindcss.com/docs/transition-delay
+       */ delay: [
+                {
+                    delay: [
+                        isNumber,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Animation
+       * @see https://tailwindcss.com/docs/animation
+       */ animate: [
+                {
+                    animate: [
+                        'none',
+                        themeAnimate,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            // ------------------
+            // --- Transforms ---
+            // ------------------
+            /**
+       * Backface Visibility
+       * @see https://tailwindcss.com/docs/backface-visibility
+       */ backface: [
+                {
+                    backface: [
+                        'hidden',
+                        'visible'
+                    ]
+                }
+            ],
+            /**
+       * Perspective
+       * @see https://tailwindcss.com/docs/perspective
+       */ perspective: [
+                {
+                    perspective: [
+                        themePerspective,
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Perspective Origin
+       * @see https://tailwindcss.com/docs/perspective-origin
+       */ 'perspective-origin': [
+                {
+                    'perspective-origin': scalePositionWithArbitrary()
+                }
+            ],
+            /**
+       * Rotate
+       * @see https://tailwindcss.com/docs/rotate
+       */ rotate: [
+                {
+                    rotate: scaleRotate()
+                }
+            ],
+            /**
+       * Rotate X
+       * @see https://tailwindcss.com/docs/rotate
+       */ 'rotate-x': [
+                {
+                    'rotate-x': scaleRotate()
+                }
+            ],
+            /**
+       * Rotate Y
+       * @see https://tailwindcss.com/docs/rotate
+       */ 'rotate-y': [
+                {
+                    'rotate-y': scaleRotate()
+                }
+            ],
+            /**
+       * Rotate Z
+       * @see https://tailwindcss.com/docs/rotate
+       */ 'rotate-z': [
+                {
+                    'rotate-z': scaleRotate()
+                }
+            ],
+            /**
+       * Scale
+       * @see https://tailwindcss.com/docs/scale
+       */ scale: [
+                {
+                    scale: scaleScale()
+                }
+            ],
+            /**
+       * Scale X
+       * @see https://tailwindcss.com/docs/scale
+       */ 'scale-x': [
+                {
+                    'scale-x': scaleScale()
+                }
+            ],
+            /**
+       * Scale Y
+       * @see https://tailwindcss.com/docs/scale
+       */ 'scale-y': [
+                {
+                    'scale-y': scaleScale()
+                }
+            ],
+            /**
+       * Scale Z
+       * @see https://tailwindcss.com/docs/scale
+       */ 'scale-z': [
+                {
+                    'scale-z': scaleScale()
+                }
+            ],
+            /**
+       * Scale 3D
+       * @see https://tailwindcss.com/docs/scale
+       */ 'scale-3d': [
+                'scale-3d'
+            ],
+            /**
+       * Skew
+       * @see https://tailwindcss.com/docs/skew
+       */ skew: [
+                {
+                    skew: scaleSkew()
+                }
+            ],
+            /**
+       * Skew X
+       * @see https://tailwindcss.com/docs/skew
+       */ 'skew-x': [
+                {
+                    'skew-x': scaleSkew()
+                }
+            ],
+            /**
+       * Skew Y
+       * @see https://tailwindcss.com/docs/skew
+       */ 'skew-y': [
+                {
+                    'skew-y': scaleSkew()
+                }
+            ],
+            /**
+       * Transform
+       * @see https://tailwindcss.com/docs/transform
+       */ transform: [
+                {
+                    transform: [
+                        isArbitraryVariable,
+                        isArbitraryValue,
+                        '',
+                        'none',
+                        'gpu',
+                        'cpu'
+                    ]
+                }
+            ],
+            /**
+       * Transform Origin
+       * @see https://tailwindcss.com/docs/transform-origin
+       */ 'transform-origin': [
+                {
+                    origin: scalePositionWithArbitrary()
+                }
+            ],
+            /**
+       * Transform Style
+       * @see https://tailwindcss.com/docs/transform-style
+       */ 'transform-style': [
+                {
+                    transform: [
+                        '3d',
+                        'flat'
+                    ]
+                }
+            ],
+            /**
+       * Translate
+       * @see https://tailwindcss.com/docs/translate
+       */ translate: [
+                {
+                    translate: scaleTranslate()
+                }
+            ],
+            /**
+       * Translate X
+       * @see https://tailwindcss.com/docs/translate
+       */ 'translate-x': [
+                {
+                    'translate-x': scaleTranslate()
+                }
+            ],
+            /**
+       * Translate Y
+       * @see https://tailwindcss.com/docs/translate
+       */ 'translate-y': [
+                {
+                    'translate-y': scaleTranslate()
+                }
+            ],
+            /**
+       * Translate Z
+       * @see https://tailwindcss.com/docs/translate
+       */ 'translate-z': [
+                {
+                    'translate-z': scaleTranslate()
+                }
+            ],
+            /**
+       * Translate None
+       * @see https://tailwindcss.com/docs/translate
+       */ 'translate-none': [
+                'translate-none'
+            ],
+            // ---------------------
+            // --- Interactivity ---
+            // ---------------------
+            /**
+       * Accent Color
+       * @see https://tailwindcss.com/docs/accent-color
+       */ accent: [
+                {
+                    accent: scaleColor()
+                }
+            ],
+            /**
+       * Appearance
+       * @see https://tailwindcss.com/docs/appearance
+       */ appearance: [
+                {
+                    appearance: [
+                        'none',
+                        'auto'
+                    ]
+                }
+            ],
+            /**
+       * Caret Color
+       * @see https://tailwindcss.com/docs/just-in-time-mode#caret-color-utilities
+       */ 'caret-color': [
+                {
+                    caret: scaleColor()
+                }
+            ],
+            /**
+       * Color Scheme
+       * @see https://tailwindcss.com/docs/color-scheme
+       */ 'color-scheme': [
+                {
+                    scheme: [
+                        'normal',
+                        'dark',
+                        'light',
+                        'light-dark',
+                        'only-dark',
+                        'only-light'
+                    ]
+                }
+            ],
+            /**
+       * Cursor
+       * @see https://tailwindcss.com/docs/cursor
+       */ cursor: [
+                {
+                    cursor: [
+                        'auto',
+                        'default',
+                        'pointer',
+                        'wait',
+                        'text',
+                        'move',
+                        'help',
+                        'not-allowed',
+                        'none',
+                        'context-menu',
+                        'progress',
+                        'cell',
+                        'crosshair',
+                        'vertical-text',
+                        'alias',
+                        'copy',
+                        'no-drop',
+                        'grab',
+                        'grabbing',
+                        'all-scroll',
+                        'col-resize',
+                        'row-resize',
+                        'n-resize',
+                        'e-resize',
+                        's-resize',
+                        'w-resize',
+                        'ne-resize',
+                        'nw-resize',
+                        'se-resize',
+                        'sw-resize',
+                        'ew-resize',
+                        'ns-resize',
+                        'nesw-resize',
+                        'nwse-resize',
+                        'zoom-in',
+                        'zoom-out',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            /**
+       * Field Sizing
+       * @see https://tailwindcss.com/docs/field-sizing
+       */ 'field-sizing': [
+                {
+                    'field-sizing': [
+                        'fixed',
+                        'content'
+                    ]
+                }
+            ],
+            /**
+       * Pointer Events
+       * @see https://tailwindcss.com/docs/pointer-events
+       */ 'pointer-events': [
+                {
+                    'pointer-events': [
+                        'auto',
+                        'none'
+                    ]
+                }
+            ],
+            /**
+       * Resize
+       * @see https://tailwindcss.com/docs/resize
+       */ resize: [
+                {
+                    resize: [
+                        'none',
+                        '',
+                        'y',
+                        'x'
+                    ]
+                }
+            ],
+            /**
+       * Scroll Behavior
+       * @see https://tailwindcss.com/docs/scroll-behavior
+       */ 'scroll-behavior': [
+                {
+                    scroll: [
+                        'auto',
+                        'smooth'
+                    ]
+                }
+            ],
+            /**
+       * Scroll Margin
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-m': [
+                {
+                    'scroll-m': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Inline
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-mx': [
+                {
+                    'scroll-mx': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Block
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-my': [
+                {
+                    'scroll-my': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Inline Start
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-ms': [
+                {
+                    'scroll-ms': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Inline End
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-me': [
+                {
+                    'scroll-me': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Block Start
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-mbs': [
+                {
+                    'scroll-mbs': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Block End
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-mbe': [
+                {
+                    'scroll-mbe': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Top
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-mt': [
+                {
+                    'scroll-mt': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Right
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-mr': [
+                {
+                    'scroll-mr': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Bottom
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-mb': [
+                {
+                    'scroll-mb': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Margin Left
+       * @see https://tailwindcss.com/docs/scroll-margin
+       */ 'scroll-ml': [
+                {
+                    'scroll-ml': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-p': [
+                {
+                    'scroll-p': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Inline
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-px': [
+                {
+                    'scroll-px': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Block
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-py': [
+                {
+                    'scroll-py': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Inline Start
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-ps': [
+                {
+                    'scroll-ps': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Inline End
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pe': [
+                {
+                    'scroll-pe': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Block Start
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pbs': [
+                {
+                    'scroll-pbs': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Block End
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pbe': [
+                {
+                    'scroll-pbe': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Top
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pt': [
+                {
+                    'scroll-pt': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Right
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pr': [
+                {
+                    'scroll-pr': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Bottom
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pb': [
+                {
+                    'scroll-pb': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Padding Left
+       * @see https://tailwindcss.com/docs/scroll-padding
+       */ 'scroll-pl': [
+                {
+                    'scroll-pl': scaleUnambiguousSpacing()
+                }
+            ],
+            /**
+       * Scroll Snap Align
+       * @see https://tailwindcss.com/docs/scroll-snap-align
+       */ 'snap-align': [
+                {
+                    snap: [
+                        'start',
+                        'end',
+                        'center',
+                        'align-none'
+                    ]
+                }
+            ],
+            /**
+       * Scroll Snap Stop
+       * @see https://tailwindcss.com/docs/scroll-snap-stop
+       */ 'snap-stop': [
+                {
+                    snap: [
+                        'normal',
+                        'always'
+                    ]
+                }
+            ],
+            /**
+       * Scroll Snap Type
+       * @see https://tailwindcss.com/docs/scroll-snap-type
+       */ 'snap-type': [
+                {
+                    snap: [
+                        'none',
+                        'x',
+                        'y',
+                        'both'
+                    ]
+                }
+            ],
+            /**
+       * Scroll Snap Type Strictness
+       * @see https://tailwindcss.com/docs/scroll-snap-type
+       */ 'snap-strictness': [
+                {
+                    snap: [
+                        'mandatory',
+                        'proximity'
+                    ]
+                }
+            ],
+            /**
+       * Touch Action
+       * @see https://tailwindcss.com/docs/touch-action
+       */ touch: [
+                {
+                    touch: [
+                        'auto',
+                        'none',
+                        'manipulation'
+                    ]
+                }
+            ],
+            /**
+       * Touch Action X
+       * @see https://tailwindcss.com/docs/touch-action
+       */ 'touch-x': [
+                {
+                    'touch-pan': [
+                        'x',
+                        'left',
+                        'right'
+                    ]
+                }
+            ],
+            /**
+       * Touch Action Y
+       * @see https://tailwindcss.com/docs/touch-action
+       */ 'touch-y': [
+                {
+                    'touch-pan': [
+                        'y',
+                        'up',
+                        'down'
+                    ]
+                }
+            ],
+            /**
+       * Touch Action Pinch Zoom
+       * @see https://tailwindcss.com/docs/touch-action
+       */ 'touch-pz': [
+                'touch-pinch-zoom'
+            ],
+            /**
+       * User Select
+       * @see https://tailwindcss.com/docs/user-select
+       */ select: [
+                {
+                    select: [
+                        'none',
+                        'text',
+                        'all',
+                        'auto'
+                    ]
+                }
+            ],
+            /**
+       * Will Change
+       * @see https://tailwindcss.com/docs/will-change
+       */ 'will-change': [
+                {
+                    'will-change': [
+                        'auto',
+                        'scroll',
+                        'contents',
+                        'transform',
+                        isArbitraryVariable,
+                        isArbitraryValue
+                    ]
+                }
+            ],
+            // -----------
+            // --- SVG ---
+            // -----------
+            /**
+       * Fill
+       * @see https://tailwindcss.com/docs/fill
+       */ fill: [
+                {
+                    fill: [
+                        'none',
+                        ...scaleColor()
+                    ]
+                }
+            ],
+            /**
+       * Stroke Width
+       * @see https://tailwindcss.com/docs/stroke-width
+       */ 'stroke-w': [
+                {
+                    stroke: [
+                        isNumber,
+                        isArbitraryVariableLength,
+                        isArbitraryLength,
+                        isArbitraryNumber
+                    ]
+                }
+            ],
+            /**
+       * Stroke
+       * @see https://tailwindcss.com/docs/stroke
+       */ stroke: [
+                {
+                    stroke: [
+                        'none',
+                        ...scaleColor()
+                    ]
+                }
+            ],
+            // ---------------------
+            // --- Accessibility ---
+            // ---------------------
+            /**
+       * Forced Color Adjust
+       * @see https://tailwindcss.com/docs/forced-color-adjust
+       */ 'forced-color-adjust': [
+                {
+                    'forced-color-adjust': [
+                        'auto',
+                        'none'
+                    ]
+                }
+            ]
+        },
+        conflictingClassGroups: {
+            overflow: [
+                'overflow-x',
+                'overflow-y'
+            ],
+            overscroll: [
+                'overscroll-x',
+                'overscroll-y'
+            ],
+            inset: [
+                'inset-x',
+                'inset-y',
+                'inset-bs',
+                'inset-be',
+                'start',
+                'end',
+                'top',
+                'right',
+                'bottom',
+                'left'
+            ],
+            'inset-x': [
+                'right',
+                'left'
+            ],
+            'inset-y': [
+                'top',
+                'bottom'
+            ],
+            flex: [
+                'basis',
+                'grow',
+                'shrink'
+            ],
+            gap: [
+                'gap-x',
+                'gap-y'
+            ],
+            p: [
+                'px',
+                'py',
+                'ps',
+                'pe',
+                'pbs',
+                'pbe',
+                'pt',
+                'pr',
+                'pb',
+                'pl'
+            ],
+            px: [
+                'pr',
+                'pl'
+            ],
+            py: [
+                'pt',
+                'pb'
+            ],
+            m: [
+                'mx',
+                'my',
+                'ms',
+                'me',
+                'mbs',
+                'mbe',
+                'mt',
+                'mr',
+                'mb',
+                'ml'
+            ],
+            mx: [
+                'mr',
+                'ml'
+            ],
+            my: [
+                'mt',
+                'mb'
+            ],
+            size: [
+                'w',
+                'h'
+            ],
+            'font-size': [
+                'leading'
+            ],
+            'fvn-normal': [
+                'fvn-ordinal',
+                'fvn-slashed-zero',
+                'fvn-figure',
+                'fvn-spacing',
+                'fvn-fraction'
+            ],
+            'fvn-ordinal': [
+                'fvn-normal'
+            ],
+            'fvn-slashed-zero': [
+                'fvn-normal'
+            ],
+            'fvn-figure': [
+                'fvn-normal'
+            ],
+            'fvn-spacing': [
+                'fvn-normal'
+            ],
+            'fvn-fraction': [
+                'fvn-normal'
+            ],
+            'line-clamp': [
+                'display',
+                'overflow'
+            ],
+            rounded: [
+                'rounded-s',
+                'rounded-e',
+                'rounded-t',
+                'rounded-r',
+                'rounded-b',
+                'rounded-l',
+                'rounded-ss',
+                'rounded-se',
+                'rounded-ee',
+                'rounded-es',
+                'rounded-tl',
+                'rounded-tr',
+                'rounded-br',
+                'rounded-bl'
+            ],
+            'rounded-s': [
+                'rounded-ss',
+                'rounded-es'
+            ],
+            'rounded-e': [
+                'rounded-se',
+                'rounded-ee'
+            ],
+            'rounded-t': [
+                'rounded-tl',
+                'rounded-tr'
+            ],
+            'rounded-r': [
+                'rounded-tr',
+                'rounded-br'
+            ],
+            'rounded-b': [
+                'rounded-br',
+                'rounded-bl'
+            ],
+            'rounded-l': [
+                'rounded-tl',
+                'rounded-bl'
+            ],
+            'border-spacing': [
+                'border-spacing-x',
+                'border-spacing-y'
+            ],
+            'border-w': [
+                'border-w-x',
+                'border-w-y',
+                'border-w-s',
+                'border-w-e',
+                'border-w-bs',
+                'border-w-be',
+                'border-w-t',
+                'border-w-r',
+                'border-w-b',
+                'border-w-l'
+            ],
+            'border-w-x': [
+                'border-w-r',
+                'border-w-l'
+            ],
+            'border-w-y': [
+                'border-w-t',
+                'border-w-b'
+            ],
+            'border-color': [
+                'border-color-x',
+                'border-color-y',
+                'border-color-s',
+                'border-color-e',
+                'border-color-bs',
+                'border-color-be',
+                'border-color-t',
+                'border-color-r',
+                'border-color-b',
+                'border-color-l'
+            ],
+            'border-color-x': [
+                'border-color-r',
+                'border-color-l'
+            ],
+            'border-color-y': [
+                'border-color-t',
+                'border-color-b'
+            ],
+            translate: [
+                'translate-x',
+                'translate-y',
+                'translate-none'
+            ],
+            'translate-none': [
+                'translate',
+                'translate-x',
+                'translate-y',
+                'translate-z'
+            ],
+            'scroll-m': [
+                'scroll-mx',
+                'scroll-my',
+                'scroll-ms',
+                'scroll-me',
+                'scroll-mbs',
+                'scroll-mbe',
+                'scroll-mt',
+                'scroll-mr',
+                'scroll-mb',
+                'scroll-ml'
+            ],
+            'scroll-mx': [
+                'scroll-mr',
+                'scroll-ml'
+            ],
+            'scroll-my': [
+                'scroll-mt',
+                'scroll-mb'
+            ],
+            'scroll-p': [
+                'scroll-px',
+                'scroll-py',
+                'scroll-ps',
+                'scroll-pe',
+                'scroll-pbs',
+                'scroll-pbe',
+                'scroll-pt',
+                'scroll-pr',
+                'scroll-pb',
+                'scroll-pl'
+            ],
+            'scroll-px': [
+                'scroll-pr',
+                'scroll-pl'
+            ],
+            'scroll-py': [
+                'scroll-pt',
+                'scroll-pb'
+            ],
+            touch: [
+                'touch-x',
+                'touch-y',
+                'touch-pz'
+            ],
+            'touch-x': [
+                'touch'
+            ],
+            'touch-y': [
+                'touch'
+            ],
+            'touch-pz': [
+                'touch'
+            ]
+        },
+        conflictingClassGroupModifiers: {
+            'font-size': [
+                'leading'
+            ]
+        },
+        orderSensitiveModifiers: [
+            '*',
+            '**',
+            'after',
+            'backdrop',
+            'before',
+            'details-content',
+            'file',
+            'first-letter',
+            'first-line',
+            'marker',
+            'placeholder',
+            'selection'
+        ]
+    };
+};
+/**
+ * @param baseConfig Config where other config will be merged into. This object will be mutated.
+ * @param configExtension Partial config to merge into the `baseConfig`.
+ */ const mergeConfigs = (baseConfig, { cacheSize, prefix, experimentalParseClassName, extend = {}, override = {} })=>{
+    overrideProperty(baseConfig, 'cacheSize', cacheSize);
+    overrideProperty(baseConfig, 'prefix', prefix);
+    overrideProperty(baseConfig, 'experimentalParseClassName', experimentalParseClassName);
+    overrideConfigProperties(baseConfig.theme, override.theme);
+    overrideConfigProperties(baseConfig.classGroups, override.classGroups);
+    overrideConfigProperties(baseConfig.conflictingClassGroups, override.conflictingClassGroups);
+    overrideConfigProperties(baseConfig.conflictingClassGroupModifiers, override.conflictingClassGroupModifiers);
+    overrideProperty(baseConfig, 'orderSensitiveModifiers', override.orderSensitiveModifiers);
+    mergeConfigProperties(baseConfig.theme, extend.theme);
+    mergeConfigProperties(baseConfig.classGroups, extend.classGroups);
+    mergeConfigProperties(baseConfig.conflictingClassGroups, extend.conflictingClassGroups);
+    mergeConfigProperties(baseConfig.conflictingClassGroupModifiers, extend.conflictingClassGroupModifiers);
+    mergeArrayProperties(baseConfig, extend, 'orderSensitiveModifiers');
+    return baseConfig;
+};
+const overrideProperty = (baseObject, overrideKey, overrideValue)=>{
+    if (overrideValue !== undefined) {
+        baseObject[overrideKey] = overrideValue;
+    }
+};
+const overrideConfigProperties = (baseObject, overrideObject)=>{
+    if (overrideObject) {
+        for(const key in overrideObject){
+            overrideProperty(baseObject, key, overrideObject[key]);
+        }
+    }
+};
+const mergeConfigProperties = (baseObject, mergeObject)=>{
+    if (mergeObject) {
+        for(const key in mergeObject){
+            mergeArrayProperties(baseObject, mergeObject, key);
+        }
+    }
+};
+const mergeArrayProperties = (baseObject, mergeObject, key)=>{
+    const mergeValue = mergeObject[key];
+    if (mergeValue !== undefined) {
+        baseObject[key] = baseObject[key] ? baseObject[key].concat(mergeValue) : mergeValue;
+    }
+};
+const extendTailwindMerge = (configExtension, ...createConfig)=>typeof configExtension === 'function' ? createTailwindMerge(getDefaultConfig, configExtension, ...createConfig) : createTailwindMerge(()=>mergeConfigs(getDefaultConfig(), configExtension), ...createConfig);
+const twMerge = /*#__PURE__*/ createTailwindMerge(getDefaultConfig);
+;
+ //# sourceMappingURL=bundle-mjs.mjs.map
+}),
+];
+
+//# sourceMappingURL=f13aa_c12c012f._.js.map

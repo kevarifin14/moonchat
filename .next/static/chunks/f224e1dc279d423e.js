@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,564208,i=>{"use strict";var t=i.i(851971);i.s([],637613),i.i(637613),i.s(["Mermaid",()=>t.l],564208)}]);
